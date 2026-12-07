@@ -34,16 +34,47 @@ function header(current) {
 }
 
 /* ---------- Audio (synthèse vocale du navigateur) ---------- */
-function speak(text, rate = 0.95) {
-  if (!('speechSynthesis' in window)) { alert("Ton navigateur ne gère pas la synthèse vocale."); return; }
+function loadVoices() {
+  return new Promise(res => {
+    const v = speechSynthesis.getVoices();
+    if (v.length) return res(v);
+    const done = () => res(speechSynthesis.getVoices());
+    speechSynthesis.addEventListener('voiceschanged', done, { once: true });
+    setTimeout(done, 1500);
+  });
+}
+function pickEnglishVoice(voices) {
+  const en = voices.filter(x => x.lang.replace('_', '-').toLowerCase().startsWith('en'));
+  const rank = x => {
+    const l = x.lang.replace('_', '-');
+    let r = ['en-NZ', 'en-AU', 'en-GB', 'en-US'].indexOf(l);
+    if (r < 0) r = 9;
+    if (/natural|online|google/i.test(x.name)) r -= 5;
+    return r;
+  };
+  return en.sort((a, b) => rank(a) - rank(b))[0] || null;
+}
+function notice(html) {
+  let n = $('#vnotice');
+  if (!n) {
+    n = el('div', { id: 'vnotice', class: 'fb bad', style: 'position:fixed;left:12px;right:12px;bottom:70px;z-index:70;max-width:640px;margin:auto;box-shadow:0 4px 16px rgba(0,0,0,.25)' });
+    document.body.append(n);
+  }
+  n.innerHTML = html + ' <button class="chip" type="button" onclick="this.parentNode.remove()">Fermer</button>';
+}
+async function speak(text, rate = 0.95) {
+  if (!('speechSynthesis' in window)) { notice('Ton navigateur ne gère pas la synthèse vocale.'); return; }
   speechSynthesis.cancel();
+  const v = pickEnglishVoice(await loadVoices());
+  if (!v) {
+    const one = /^[A-Za-z'’-]+$/.test(text.trim());
+    notice('🔇 Aucune <b>voix anglaise</b> n’est installée sur cet appareil (seules des voix d’une autre langue sont disponibles, elles prononceraient l’anglais « à la française »). ' +
+      'Essaie <b>Chrome</b> ou <b>Edge</b> (ils proposent des voix anglaises en ligne), ou installe une voix : Windows → Paramètres → Heure et langue → Langue et région → Ajouter « English (United Kingdom) » avec la synthèse vocale.' +
+      (one ? ' En attendant, <a target="_blank" rel="noopener" href="https://dictionary.cambridge.org/dictionary/english/' + encodeURIComponent(text.trim().toLowerCase()) + '">écoute ce mot sur Cambridge ↗</a>.' : ''));
+    return;
+  }
   const u = new SpeechSynthesisUtterance(text);
-  const voices = speechSynthesis.getVoices();
-  let v = null;
-  for (const l of ['en-NZ', 'en-AU', 'en-GB', 'en-US']) { v = voices.find(x => x.lang.replace('_', '-') === l); if (v) break; }
-  if (!v) v = voices.find(x => x.lang.toLowerCase().startsWith('en'));
-  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
-  u.rate = rate;
+  u.voice = v; u.lang = v.lang; u.rate = rate;
   curUtt = u;
   u.onend = u.onerror = () => { if (curUtt === u) stopBar(false); };
   stopBar(true);
