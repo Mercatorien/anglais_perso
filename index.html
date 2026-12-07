@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anglais perso</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <h1>Mon anglais, jour après jour</h1>
+  <p class="muted">Une séance d'environ 20 minutes chaque matin. Choisis un jour ci-dessous.</p>
+  <div class="bigbtns">
+    <a href="vocab.html">📚 Tout le vocabulaire</a>
+    <a class="alt" href="tenses.html">⏳ Les temps (frise)</a>
+  </div>
+  <h2>Les séances</h2>
+  <div id="list" class="daylist"><p class="muted">Chargement…</p></div>
+</main>
+<script src="js/app.js"></script>
+<script>
+header('days');
+getJSON('data/index.json').then(idx => {
+  const list = $('#list'); list.replaceChildren();
+  const days = [...idx.days].sort((a, b) => b.date.localeCompare(a.date));
+  if (!days.length) list.append(el('p', { class: 'muted' }, 'Aucune séance pour le moment.'));
+  for (const d of days) {
+    list.append(el('a', { class: 'daybtn', href: 'day.html?d=' + d.date },
+      el('div', { class: 'd' }, fmtDate(d.date)),
+      el('div', { class: 't' }, d.theme || ''),
+      d.pronunciation ? el('div', { class: 't' }, '🗣️ ' + d.pronunciation) : null));
+  }
+}).catch(e => { $('#list').textContent = 'Erreur de chargement : ' + e.message; });
+</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les temps en anglais</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <h1>Les temps en anglais</h1>
+  <p class="muted">Commence par le <b style="color:var(--l1)">niveau 1</b> : ces 5 temps couvrent la grande majorité de ce que tu diras au quotidien. Passe au niveau 2 quand ils te semblent naturels, puis au niveau 3.</p>
+  <div class="legend">
+    <span><i style="background:var(--l1)"></i>Niveau 1 : la base</span>
+    <span><i style="background:var(--l2)"></i>Niveau 2 : pour aller plus loin</span>
+    <span><i style="background:var(--l3)"></i>Niveau 3 : avancé</span>
+  </div>
+
+  <section class="card">
+    <h2>La frise chronologique</h2>
+    <p class="muted">La ligne rouge = <b>maintenant</b>. Le passé est à gauche, le futur à droite. Un point = un moment précis ; une barre = une durée ; des points répétés = une habitude ; un rond vide = un autre événement de référence.</p>
+    <div class="frieze" id="frieze"></div>
+  </section>
+
+  <section class="card">
+    <h2>Comment choisir ? (guide rapide)</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Tu veux dire…</th><th>Temps</th></tr></thead>
+      <tbody>
+        <tr><td>Une habitude, un fait, un horaire</td><td>Present simple</td></tr>
+        <tr><td>Ce qui se passe en ce moment / une situation temporaire</td><td>Present continuous</td></tr>
+        <tr><td>Une action terminée à un moment précis du passé</td><td>Past simple</td></tr>
+        <tr><td>Une décision spontanée, une promesse, une prédiction</td><td>will</td></tr>
+        <tr><td>Un projet, une intention, quelque chose de prévisible</td><td>be going to</td></tr>
+        <tr><td>Un lien entre le passé et maintenant (expérience, durée, résultat)</td><td>Present perfect</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <div id="cards"></div>
+</main>
+<script src="js/app.js"></script>
+<script>
+header('tenses');
+
+const COL = { 1: 'var(--l1)', 2: 'var(--l2)', 3: 'var(--l3)' };
+
+/* x : 0..100 sur la frise ; 50 = maintenant */
+const T = [
+  { lvl: 1, id: 'present-simple', name: 'Present simple', short: 'Present simple',
+    marks: [{ t: 'dots', a: 18, b: 82 }],
+    form: ['<b>+</b> I / you / we / they <b>work</b> · he / she / it <b>works</b>', '<b>−</b> I <b>don\'t</b> work · she <b>doesn\'t</b> work', '<b>?</b> <b>Do</b> you work here ? · <b>Does</b> she work here ?'],
+    uses: ['Les habitudes et routines', 'Les faits et vérités générales', 'Les horaires et programmes fixes'],
+    signals: 'always, usually, often, sometimes, never, every day, on Mondays',
+    ex: ['I start work at 8 a.m.', 'She doesn\'t drink coffee.', 'The train leaves at 9:15.'],
+    pit: 'N\'oublie pas le <b>-s</b> à la 3e personne (<i>she works</i>) et ne dis pas « I am work » : « am » ne s\'utilise pas avec un verbe d\'action.' },
+  { lvl: 1, id: 'present-continuous', name: 'Present continuous', short: 'Present continuous',
+    marks: [{ t: 'span', a: 40, b: 60 }],
+    form: ['<b>+</b> I <b>am</b> / you <b>are</b> / she <b>is</b> + verbe<b>-ing</b>', '<b>−</b> She <b>isn\'t</b> working', '<b>?</b> <b>Are</b> you working ?'],
+    uses: ['Ce qui se passe en ce moment', 'Une situation temporaire', 'Un arrangement pour un futur proche (rendez-vous prévu)'],
+    signals: 'now, right now, at the moment, today, this week, currently',
+    ex: ['I\'m writing an email.', 'He\'s staying at a hotel this week.', 'We\'re meeting the client tomorrow at 10.'],
+    pit: 'Les verbes d\'état (<i>know, like, want, need, understand</i>) ne se mettent pas en -ing : « I know », pas « I am knowing ».' },
+  { lvl: 1, id: 'past-simple', name: 'Past simple', short: 'Past simple',
+    marks: [{ t: 'point', x: 24 }],
+    form: ['<b>+</b> verbe<b>-ed</b> (<i>worked</i>) ou forme irrégulière (<i>went, saw, had</i>)', '<b>−</b> I <b>didn\'t</b> + verbe de base', '<b>?</b> <b>Did</b> you + verbe de base ?'],
+    uses: ['Une action terminée à un moment précis du passé', 'Une suite d\'actions passées (récit)'],
+    signals: 'yesterday, last week, in 2023, two days ago, when I was young',
+    ex: ['I started this job two years ago.', 'She moved to Auckland in 2023.', 'Did you see the email yesterday ?'],
+    pit: 'Après <i>did</i>, le verbe reste à la forme de base : « Did you <b>go</b> ? », pas « Did you went ? ». Apprends les verbes irréguliers par petits groupes.' },
+  { lvl: 1, id: 'future', name: 'Futur : will / be going to', short: 'Futur (will / going to)',
+    marks: [{ t: 'point', x: 76 }],
+    form: ['<b>will</b> + verbe de base : I <b>will</b> call you (I\'ll call you)', '<b>be going to</b> + verbe de base : I <b>am going to</b> apply', '<b>−</b> I <b>won\'t</b> ... / I\'m <b>not</b> going to ...'],
+    uses: ['<b>will</b> : décision prise sur le moment, promesse, offre, prédiction/opinion', '<b>be going to</b> : projet déjà décidé, intention, quelque chose qu\'on voit venir'],
+    signals: 'tomorrow, next week, soon, in two days, I think… / Look at those clouds!',
+    ex: ['I\'ll help you with that. (décision spontanée)', 'I\'m going to apply for that job. (projet)', 'It\'s going to rain. (on voit les nuages)'],
+    pit: 'Après <i>if</i>, <i>when</i>, <i>as soon as</i>, on utilise le <b>présent</b>, pas will : « If it rains, we <b>will stay</b> home » (pas « if it will rain »).' },
+  { lvl: 1, id: 'present-perfect', name: 'Present perfect', short: 'Present perfect',
+    marks: [{ t: 'point', x: 30 }, { t: 'link', a: 30, b: 50 }],
+    form: ['<b>+</b> have / has + participe passé : I <b>have worked</b>', '<b>−</b> I <b>haven\'t</b> worked · she <b>hasn\'t</b> worked', '<b>?</b> <b>Have</b> you worked here ?'],
+    uses: ['Un lien entre le passé et maintenant', 'Une expérience de vie (sans dire quand)', 'Une situation qui dure depuis un moment (avec <i>for / since</i>)', 'Un résultat visible maintenant'],
+    signals: 'ever, never, already, yet, just, recently, for + durée, since + point de départ',
+    ex: ['I\'ve worked here for two years.', 'Have you ever been to Wellington ?', 'She\'s just left the office.'],
+    pit: 'Pas de « since two years » : <b>for</b> two years / <b>since</b> 2024. Et jamais avec une date précise : « I <b>saw</b> him yesterday » (past simple).' },
+
+  { lvl: 2, id: 'past-continuous', name: 'Past continuous', short: 'Past continuous',
+    marks: [{ t: 'span', a: 16, b: 34 }, { t: 'ref', x: 25 }],
+    form: ['<b>+</b> was / were + verbe<b>-ing</b>', '<b>−</b> I <b>wasn\'t</b> working', '<b>?</b> <b>Were</b> you working ?'],
+    uses: ['Une action en cours à un moment du passé', 'Le décor d\'une scène, souvent interrompu par un past simple'],
+    signals: 'while, when, at 8 o\'clock last night, all morning',
+    ex: ['I was cooking when she called.', 'At 9 p.m. yesterday, we were still working.'],
+    pit: '<i>When</i> + past simple = l\'événement qui interrompt ; past continuous = ce qui était en cours.' },
+  { lvl: 2, id: 'past-perfect', name: 'Past perfect', short: 'Past perfect',
+    marks: [{ t: 'point', x: 12 }, { t: 'ref', x: 30 }],
+    form: ['<b>+</b> had + participe passé : she <b>had left</b>', '<b>−</b> she <b>hadn\'t</b> left', '<b>?</b> <b>Had</b> she left ?'],
+    uses: ['Une action passée qui s\'est produite <b>avant</b> une autre action passée'],
+    signals: 'before, after, by the time, already, when',
+    ex: ['When I arrived, the meeting had already started.', 'He told me he had never been to Asia.'],
+    pit: 'On l\'utilise seulement quand il y a deux événements passés dont on veut clarifier l\'ordre. Sinon, le past simple suffit.' },
+  { lvl: 2, id: 'present-perfect-continuous', name: 'Present perfect continuous', short: 'Present perfect continuous',
+    marks: [{ t: 'span', a: 20, b: 50 }],
+    form: ['<b>+</b> have / has <b>been</b> + verbe<b>-ing</b>', '<b>−</b> I <b>haven\'t been</b> working', '<b>?</b> <b>Have</b> you <b>been</b> working ?'],
+    uses: ['Une action qui a commencé dans le passé et continue (ou vient de s\'arrêter), en insistant sur la <b>durée</b>'],
+    signals: 'for, since, all day, lately, recently, how long',
+    ex: ['I\'ve been learning English for six months.', 'How long have you been waiting ?'],
+    pit: 'Pour insister sur le <b>résultat</b> : present perfect (« I\'ve written 3 emails »). Pour insister sur la <b>durée</b> : continuous (« I\'ve been writing emails all morning »).' },
+
+  { lvl: 3, id: 'future-continuous', name: 'Future continuous', short: 'Future continuous',
+    marks: [{ t: 'span', a: 66, b: 86 }, { t: 'ref', x: 76 }],
+    form: ['<b>+</b> will <b>be</b> + verbe<b>-ing</b>'],
+    uses: ['Une action qui sera en cours à un moment précis du futur'],
+    signals: 'this time tomorrow, at 5 p.m. on Friday, next week',
+    ex: ['This time tomorrow, I\'ll be flying to Auckland.', 'Don\'t call at 8, we\'ll be having dinner.'],
+    pit: 'Très utile pour être poli : « Will you be using the car tonight ? » est plus doux que « Will you use… ».' },
+  { lvl: 3, id: 'future-perfect', name: 'Future perfect', short: 'Future perfect',
+    marks: [{ t: 'point', x: 64 }, { t: 'ref', x: 84 }],
+    form: ['<b>+</b> will <b>have</b> + participe passé'],
+    uses: ['Une action qui sera terminée <b>avant</b> un moment précis du futur'],
+    signals: 'by + date, by the time, before',
+    ex: ['By Friday, I will have finished the report.', 'By the time you arrive, we will have left.'],
+    pit: '<i>By</i> + date signifie « au plus tard à cette date ». Ne pas confondre avec <i>until</i> (« jusqu\'à »).' },
+  { lvl: 3, id: 'past-perfect-continuous', name: 'Past perfect continuous', short: 'Past perfect continuous',
+    marks: [{ t: 'span', a: 8, b: 26 }, { t: 'ref', x: 30 }],
+    form: ['<b>+</b> had <b>been</b> + verbe<b>-ing</b>'],
+    uses: ['Une action qui durait depuis un moment <b>avant</b> un autre événement passé (souvent pour expliquer une cause)'],
+    signals: 'for, since, all day, before',
+    ex: ['She was tired because she had been working all day.', 'They had been waiting for an hour when the bus came.'],
+    pit: 'Temps rare à l\'oral : ne le travaille qu\'une fois les niveaux 1 et 2 maîtrisés.' }
+];
+
+/* ---- dessin d'une ligne de frise ---- */
+const NS = 'http://www.w3.org/2000/svg';
+function s(tag, attrs, parent) { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.append(n); return n; }
+function drawRow(svg, t, x0, w, y, color) {
+  const X = v => x0 + w * v / 100;
+  s('line', { x1: X(0), x2: X(100), y1: y, y2: y, class: 'ax', 'stroke-width': 2 }, svg);
+  for (const m of t.marks) {
+    if (m.t === 'span') s('rect', { x: X(m.a), y: y - 7, width: X(m.b) - X(m.a), height: 14, rx: 7, fill: color }, svg);
+    else if (m.t === 'point') s('circle', { cx: X(m.x), cy: y, r: 8, fill: color }, svg);
+    else if (m.t === 'ref') s('circle', { cx: X(m.x), cy: y, r: 7, fill: 'var(--card)', stroke: color, 'stroke-width': 3 }, svg);
+    else if (m.t === 'link') s('line', { x1: X(m.a), x2: X(m.b), y1: y, y2: y, stroke: color, 'stroke-width': 4, 'stroke-dasharray': '2 6', 'stroke-linecap': 'round' }, svg);
+    else if (m.t === 'dots') for (let v = m.a; v <= m.b; v += 9) s('circle', { cx: X(v), cy: y, r: 5, fill: color }, svg);
+  }
+}
+function frieze() {
+  const W = 780, rowH = 34, top = 56, left = 210, w = W - left - 20;
+  const H = top + T.length * rowH + 20 + 32;
+  const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', style: 'min-width:680px;display:block' });
+  const nowX = left + w / 2;
+  const t1 = s('text', { x: left + 6, y: 20, class: 'lbl', 'font-size': 14, 'font-weight': 700 }, svg); t1.textContent = '← PASSÉ';
+  const t2 = s('text', { x: left + w - 6, y: 20, class: 'lbl', 'font-size': 14, 'font-weight': 700, 'text-anchor': 'end' }, svg); t2.textContent = 'FUTUR →';
+  const tn = s('text', { x: nowX, y: 20, 'text-anchor': 'middle', 'font-size': 14, 'font-weight': 700, fill: 'var(--bad)' }, svg); tn.textContent = 'MAINTENANT';
+  s('line', { x1: nowX, x2: nowX, y1: 28, y2: H - 8, class: 'now', 'stroke-width': 2 }, svg);
+  let lastLvl = 0;
+  T.forEach((t, i) => {
+    const y = top + i * rowH + 14 + (t.lvl - 1) * 16;
+    if (t.lvl !== lastLvl) { lastLvl = t.lvl; const g = s('text', { x: 8, y: y - 17, 'font-size': 11, 'font-weight': 700, fill: COL[t.lvl] }, svg); g.textContent = 'NIVEAU ' + t.lvl; }
+    const a = s('a', { href: '#' + t.id }, svg);
+    const lab = s('text', { x: 8, y: y + 5, class: 'lbl', 'font-size': 14 }, a); lab.textContent = t.short;
+    drawRow(svg, t, left, w, y, COL[t.lvl]);
+  });
+  $('#frieze').append(svg);
+}
+frieze();
+
+/* ---- fiches ---- */
+const cards = $('#cards');
+let lastLvl = 0;
+const titles = { 1: 'Niveau 1 : la base', 2: 'Niveau 2 : pour aller plus loin', 3: 'Niveau 3 : avancé' };
+for (const t of T) {
+  if (t.lvl !== lastLvl) { lastLvl = t.lvl; cards.append(el('h2', { style: 'margin-top:28px;color:' + COL[t.lvl] }, titles[t.lvl])); }
+  const mini = s('svg', { viewBox: '0 0 360 34', width: '100%', style: 'max-width:420px' });
+  s('line', { x1: 180, x2: 180, y1: 2, y2: 32, class: 'now', 'stroke-width': 2 }, mini);
+  drawRow(mini, t, 10, 340, 17, COL[t.lvl]);
+  const card = el('section', { class: 'card tense l' + t.lvl, id: t.id },
+    el('h3', {}, t.name),
+    el('div', {}, mini),
+    el('div', { class: 'muted', style: 'font-size:13px;margin-top:-2px' }, 'passé ← | ligne rouge = maintenant | → futur'),
+    el('h4', { style: 'margin:.8em 0 .2em' }, 'Formation'),
+    ...t.form.map(f => el('div', { class: 'form', html: f })),
+    el('h4', { style: 'margin:.8em 0 .2em' }, 'Quand l\'utiliser'),
+    el('ul', {}, t.uses.map(u => el('li', { html: u }))),
+    el('div', {}, el('b', {}, 'Mots-signaux : '), t.signals),
+    el('h4', { style: 'margin:.8em 0 .2em' }, 'Exemples'),
+    el('ul', {}, t.ex.map(e => el('li', { class: 'ex' }, e, speakBtn(e.replace(/\(.*\)/, ''))))),
+    el('div', { class: 'pit', html: '⚠️ ' + t.pit }));
+  cards.append(card);
+}
+</script>
+</body>
+</html>

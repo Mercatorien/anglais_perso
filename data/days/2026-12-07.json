@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-07",
+  "title": "Premier jour : un premier texte et le present perfect",
+  "theme": "Au travail en Nouvelle-Zélande : lecture et present perfect",
+  "pronunciation_focus": "",
+  "review": {
+    "intro": "C'est le tout premier jour : il n'y a pas encore de contenu à réviser. Profites-en pour un mini-diagnostic : réponds à l'oral, en anglais, à ces deux questions (il n'y a pas de bonne réponse, juste un point de départ).",
+    "questions": [
+      { "type": "short", "q": "What do you do (or what would you like to do) for work?", "answer": "I'm a software developer. / I'd like to work in an office / on a farm / in hospitality…", "explanation": "Réponds avec tes propres mots, à l'oral ou par écrit." },
+      { "type": "short", "q": "Why do you want to work in New Zealand?", "answer": "I'd like to work in New Zealand for the lifestyle and the career opportunities.", "explanation": "Réponse type, la tienne sera différente." }
+    ]
+  },
+  "vocab": [],
+  "reading": {
+    "title": "My first week at a Kiwi workplace",
+    "text": "When Léa started her new job in an Auckland office, she wasn't sure what to expect. On Monday morning, her manager greeted her with a warm \"Kia ora!\" and introduced her to the team, who he called his whānau. Everyone wore casual clothes, and nobody used titles like Mr or Ms. At ten o'clock, a colleague asked, \"Are you coming to smoko?\" Léa thought it was a smoking break, but it was just tea and biscuits in the kitchen.\n\nOn Wednesday, the team shared kai for lunch, and each person brought a dish. Léa made a quiche and was surprised that her colleagues finished it in five minutes. \"Sweet as, that was delicious!\" said one of them.\n\nOn Thursday, she made a small mistake in a spreadsheet and felt anxious. Her manager just smiled and said, \"She'll be right. Let's have a quick korero and fix it together.\" Léa realised that kiwi workplaces value honesty, teamwork and a relaxed attitude. By Friday, she felt much more confident. She had even started saying \"ka pai\" to her colleagues!",
+    "glossary": {
+      "Kia ora": "salut / bonjour (salutation māorie courante en Nouvelle-Zélande)",
+      "whānau": "famille élargie ; ici, une équipe soudée",
+      "smoko": "pause thé/café (argot néo-zélandais et australien)",
+      "kai": "nourriture, repas (mot māori)",
+      "Sweet as": "super, génial (argot kiwi)",
+      "She'll be right": "ça va aller, pas de panique (expression kiwi)",
+      "korero": "discussion, petite conversation (mot māori)",
+      "ka pai": "bien joué, bravo (mot māori)",
+      "greeted": { "ipa": "/ˈɡriːtɪd/", "fr": "a salué, a accueilli" },
+      "casual": { "ipa": "/ˈkæʒuəl/", "fr": "décontracté" },
+      "colleague": { "ipa": "/ˈkɒliːɡ/", "fr": "collègue" },
+      "colleagues": { "ipa": "/ˈkɒliːɡz/", "fr": "collègues" },
+      "titles": "titres (Mr, Ms, Dr…)",
+      "biscuits": "biscuits (en anglais britannique / néo-zélandais ; « cookies » en américain)",
+      "dish": "plat (cuisiné)",
+      "quiche": { "ipa": "/kiːʃ/", "fr": "quiche" },
+      "mistake": { "ipa": "/mɪˈsteɪk/", "fr": "erreur" },
+      "spreadsheet": "tableur (ex. Excel)",
+      "anxious": { "ipa": "/ˈæŋkʃəs/", "fr": "anxieux, inquiet" },
+      "relaxed": "détendu",
+      "attitude": { "ipa": "/ˈætɪtjuːd/", "fr": "attitude, état d'esprit" },
+      "value": "accordent de l'importance à, valorisent",
+      "confident": { "ipa": "/ˈkɒnfɪdənt/", "fr": "confiant, sûr de soi" },
+      "realised": "s'est rendu compte",
+      "honesty": "honnêteté",
+      "teamwork": "travail d'équipe"
+    },
+    "questions": [
+      { "type": "tf", "q": "Léa's manager called the team his whānau.", "answer": true, "explanation": "\"...introduced her to the team, who he called his whānau.\"" },
+      { "type": "tf", "q": "Colleagues use titles like Mr or Ms in this office.", "answer": false, "explanation": "\"...nobody used titles like Mr or Ms.\"" },
+      { "type": "mcq", "q": "What is \"smoko\" in the text?", "options": ["a cigarette break", "a tea break", "a team meeting"], "answer": 1, "explanation": "Léa thought it was a smoking break, but it was just tea and biscuits." },
+      { "type": "short", "q": "What did Léa bring for lunch on Wednesday?", "answer": "A quiche." },
+      { "type": "short", "q": "How did the manager react to her mistake?", "answer": "He smiled, said \"She'll be right\" and offered to fix it together with her (a quick korero)." }
+    ]
+  },
+  "grammar": {
+    "title": "Present perfect vs past simple",
+    "explanation_html": "<p><b>En français</b>, on utilise souvent le présent pour une situation qui dure encore : « Je travaille ici depuis deux ans ». <b>En anglais</b>, il faut le <b>present perfect</b> (have/has + participe passé) avec <b>for</b> (durée) ou <b>since</b> (point de départ) :</p><ul><li><i>I have worked here for two years.</i> (et je travaille toujours ici)</li><li><i>I have worked here since 2024.</i></li></ul><p>On utilise le <b>past simple</b> pour une action terminée à un moment précis du passé (avec <i>yesterday, last week, in 2023, ago…</i>) :</p><ul><li><i>I started this job two years ago.</i></li><li><i>She moved to Auckland in 2023.</i></li></ul><p><b>Piège :</b> ne dis jamais « I am working here since two years ». Et ne mélange pas : « I have started last week » est faux → « I started last week ».</p>",
+    "exercises": [
+      { "type": "fill", "q": "I ______ (work) in this company for three years. (je travaille toujours ici)", "answer": ["have worked", "'ve worked"], "explanation": "Situation qui dure encore + for → present perfect." },
+      { "type": "fill", "q": "She ______ (arrive) in Wellington last Monday.", "answer": ["arrived"], "explanation": "last Monday = moment précis → past simple." },
+      { "type": "fill", "q": "Corrige en réécrivant la phrase entière : \"I am living in Auckland since March.\"", "answer": ["I have lived in Auckland since March", "I've lived in Auckland since March", "I have been living in Auckland since March", "I've been living in Auckland since March"], "explanation": "since + point de départ → present perfect (ou present perfect continuous)." },
+      { "type": "fill", "q": "They ______ (not finish) the report yet.", "answer": ["haven't finished", "have not finished"], "explanation": "yet → present perfect." },
+      { "type": "fill", "q": "Corrige en réécrivant la phrase entière : \"We have met the client yesterday.\"", "answer": ["We met the client yesterday"], "explanation": "yesterday = moment précis → past simple." },
+      { "type": "fill", "q": "How long ______ you known your manager? (1 mot)", "answer": ["have"], "explanation": "How long + durée jusqu'à maintenant → have you known." },
+      { "type": "fill", "q": "I ______ (see) that film in 2022.", "answer": ["saw"], "explanation": "2022 = date précise → past simple." },
+      { "type": "fill", "q": "Corrige en réécrivant la phrase entière : \"He is in New Zealand for six months.\" (il y est toujours)", "answer": ["He has been in New Zealand for six months", "He's been in New Zealand for six months"], "explanation": "Situation qui dure encore + for → present perfect." }
+    ]
+  },
+  "production": {
+    "type": "translate",
+    "intro": "Traduis du français vers l'anglais. Écris dans les cases, ou dis-le à voix haute, puis compare avec le modèle.",
+    "items": [
+      { "prompt": "Bonjour à tous, merci d'être venus à la réunion.", "model": "Hello everyone, thanks for coming to the meeting." },
+      { "prompt": "Bon boulot sur ce projet, l'équipe !", "model": "Great work on this project, team!" },
+      { "prompt": "Je vais prendre une pause café ; tu veux venir ?", "model": "I'm going to have a coffee break. Do you want to come?" },
+      { "prompt": "« Tu veux un autre café ? » — « Non merci, ça va. »", "model": "\"Want another coffee?\" — \"No thanks, I'm fine.\"" },
+      { "prompt": "Ne t'inquiète pas, ça va aller, on en discute rapidement.", "model": "Don't worry, it'll be fine. Let's talk about it quickly." }
+    ]
+  }
+}
