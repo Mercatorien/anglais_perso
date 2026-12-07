@@ -8,7 +8,7 @@
     for (const d of days.sort((a, b) => a.date.localeCompare(b.date))) for (const v of d.vocab) all.push({ ...v, date: d.date });
   } catch (e) { $('#count').textContent = 'Erreur de chargement : ' + e.message; return; }
 
-  const state = { hideEn: false, hideFr: false, hideEx: false, q: '', day: '' };
+  const state = { hideEn: false, hideFr: false, hideEx: false, q: '', day: '', adv: false };
   const ctl = $('#ctl');
   const mk = (label, key) => {
     const b = el('button', { class: 'chip', type: 'button', onclick: () => { state[key] = !state[key]; b.classList.toggle('on', state[key]); draw(); } }, label);
@@ -19,7 +19,7 @@
     el('option', { value: '' }, 'Tous les jours'), ...[...new Set(all.map(v => v.date))].sort().reverse().map(d => el('option', { value: d }, fmtDate(d))));
   let shuffled = false, order = all.map((_, i) => i);
   const shuf = el('button', { class: 'chip', type: 'button', onclick: () => { shuffled = !shuffled; shuf.classList.toggle('on', shuffled); order = all.map((_, i) => i); if (shuffled) for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; } draw(); } }, '🔀 Mélanger');
-  ctl.append(mk('Masquer l\'anglais', 'hideEn'), mk('Masquer les traductions', 'hideFr'), mk('Masquer les exemples', 'hideEx'), shuf, sel, search);
+  ctl.append(mk('Avancés seulement', 'adv'), mk('Masquer l\'anglais', 'hideEn'), mk('Masquer les traductions', 'hideFr'), mk('Masquer les exemples', 'hideEx'), shuf, sel, search);
 
   const cell = (content, hidden) => {
     const td = el('td');
@@ -35,10 +35,11 @@
     for (const i of order) {
       const v = all[i];
       if (state.day && v.date !== state.day) continue;
+      if (state.adv && v.level !== 'avancé') continue;
       if (state.q && !(v.word + ' ' + v.fr + ' ' + v.example).toLowerCase().includes(state.q)) continue;
       n++;
       rows.append(el('tr', {},
-        cell([el('b', {}, v.word), v.ipa ? el('span', { class: 'ipa' }, v.ipa) : null], state.hideEn),
+        cell([el('b', {}, v.word), v.level === 'avancé' ? el('span', { class: 'badge' }, 'avancé') : null, v.ipa ? el('span', { class: 'ipa' }, v.ipa) : null], state.hideEn),
         cell([v.fr], state.hideFr),
         cell([v.example], state.hideEx),
         el('td', { class: 'muted' }, el('a', { href: 'day.html?d=' + v.date }, v.date.slice(5)))));

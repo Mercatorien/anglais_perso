@@ -48,6 +48,17 @@ def check_questions(f, where, qs):
                 err(f, f"{w}: 'answer' manquant")
 
 
+# mots déjà vus (pour détecter les doublons)
+seen = {}
+for p in sorted(DAYS.glob("*.json")):
+    try:
+        for v in json.loads(p.read_text(encoding="utf-8")).get("vocab", []):
+            seen.setdefault(v.get("word", "").strip().lower(), set()).add(p.name)
+    except Exception:
+        pass
+
+STRICT_FROM = "2026-12-09"  # à partir de cette date : 20 mots, niveaux, pas de doublons
+
 index = []
 for p in sorted(DAYS.glob("*.json")):
     f = p.name
@@ -65,10 +76,25 @@ for p in sorted(DAYS.glob("*.json")):
     for k in ("theme",):
         if not d.get(k):
             err(f, f"champ '{k}' manquant")
-    for i, v in enumerate(d.get("vocab", []), 1):
+    vocab = d.get("vocab", [])
+    for i, v in enumerate(vocab, 1):
         for k in ("word", "fr", "example"):
             if not v.get(k):
                 err(f, f"vocab[{i}]: champ '{k}' manquant")
+    if date >= STRICT_FROM:
+        if len(vocab) != 20:
+            err(f, f"vocab doit contenir exactement 20 entrées (actuellement {len(vocab)})")
+        for i, v in enumerate(vocab, 1):
+            if v.get("level") not in ("courant", "avancé"):
+                err(f, f"vocab[{i}]: 'level' doit valoir 'courant' ou 'avancé'")
+            if not v.get("ipa"):
+                err(f, f"vocab[{i}]: 'ipa' manquant")
+            others = seen.get(v.get("word", "").strip().lower(), set()) - {f}
+            if others:
+                err(f, f"vocab[{i}] '{v.get('word')}' déjà vu dans {sorted(others)}")
+        n_adv = sum(1 for v in vocab if v.get("level") == "avancé")
+        if vocab and not (5 <= n_adv <= 9):
+            err(f, f"{n_adv} mots 'avancé' : il en faut entre 6 et 8")
     if "review" in d:
         check_questions(f, "review.questions", d["review"].get("questions", []))
     if "reading" in d:

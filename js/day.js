@@ -35,7 +35,7 @@
     const tbody = el('tbody');
     for (const v of day.vocab) {
       tbody.append(el('tr', {},
-        el('td', { class: 'en' }, el('b', {}, v.word), speakBtn(v.word), v.ipa ? el('span', { class: 'ipa' }, v.ipa) : null),
+        el('td', { class: 'en' }, el('b', {}, v.word), speakBtn(v.word), v.level === 'avancé' ? el('span', { class: 'badge' }, 'avancé') : null, v.ipa ? el('span', { class: 'ipa' }, v.ipa) : null),
         el('td', {}, el('span', { class: 'fr' }, v.fr)),
         el('td', {}, v.example, speakBtn(v.example))));
     }

@@ -23,7 +23,8 @@ Le texte des champs `*_html` accepte du HTML simple (`<p> <b> <i> <ul> <li>`). L
   },
 
   "vocab": [
-    { "word": "deadline", "ipa": "/ˈdedlaɪn/", "fr": "date limite", "example": "The deadline is next Friday." }
+    { "word": "deadline", "ipa": "/ˈdedlaɪn/", "fr": "date limite", "example": "The deadline is next Friday.", "level": "courant" },
+    { "word": "scrutinise", "ipa": "/ˈskruːtənaɪz/", "fr": "examiner minutieusement", "example": "The auditors scrutinised every invoice.", "level": "avancé" }
   ],
   "vocab_note": "Optionnel : une ligne sur un faux-ami ou un piège.",
 
@@ -66,9 +67,16 @@ Le texte des champs `*_html` accepte du HTML simple (`<p> <b> <i> <ul> <li>`). L
 
 Toutes les sections sont optionnelles, mais en pratique toutes doivent être présentes
 (`review`, `vocab`, `pronunciation`, `reading`, `grammar`, `production`).
-Pour `vocab` : 8 entrées. Chacune a **exactement** `word`, `ipa` (avec ˈ avant la syllabe accentuée), `fr`
-(courte), `example` (UNE phrase). Ce vocabulaire alimente aussi la page `vocab.html` : ne pas répéter un mot déjà présent
-dans un autre fichier de `data/days/`.
+Pour `vocab` : **exactement 20 entrées** par jour, qui mélangent :
+- **12 à 14 mots/expressions « courants »** (`"level": "courant"`) : de vrais mots et expressions qu'on entend ou lit réellement tous les jours
+  (conversation, travail, commerces, e-mails, médias) : mots fréquents, phrasal verbs usuels, collocations, expressions idiomatiques courantes
+  (ex. *run out of*, *catch up*, *sort out*, *get back to someone*, *it's up to you*) ;
+- **6 à 8 mots plus complexes** (`"level": "avancé"`, niveau B2-C1) mais réellement utilisés (presse, réunions, e-mails pro) :
+  pas de mots rares, archaïques ou purement littéraires.
+Chaque entrée a **exactement** `word`, `ipa` (avec ˈ avant la syllabe accentuée), `fr` (courte), `example` (UNE phrase naturelle), `level`.
+La plupart des mots tournent autour du thème du jour ; quelques mots très fréquents hors thème sont bienvenus.
+Ce vocabulaire alimente aussi la page `vocab.html` : ne jamais répéter un mot déjà présent dans un autre fichier de `data/days/`
+(le script de validation le vérifie).
 
 ## Types de questions (`review.questions`, `reading.questions`, `grammar.exercises`)
 
