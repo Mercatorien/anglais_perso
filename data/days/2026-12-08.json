@@ -20,7 +20,7 @@
     { "word": "qualification", "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/", "fr": "diplôme, qualification", "example": "Do you have any qualifications in project management?" },
     { "word": "strength", "ipa": "/streŋθ/", "fr": "point fort", "example": "One of my strengths is staying calm under pressure." },
     { "word": "availability", "ipa": "/əˌveɪləˈbɪləti/", "fr": "disponibilité", "example": "Please tell us your availability for next week." },
-    { "word": "follow up", "ipa": "/ˈfɒləʊ ʌp/", "fr": "relancer, assurer le suivi", "example": "I will follow up with you by email on Friday." },
+    { "word": "follow up", "ipa": "/ˌfɒləʊ ˈʌp/", "fr": "relancer, assurer le suivi", "example": "I will follow up with you by email on Friday." },
     { "word": "offer", "ipa": "/ˈɒfə/", "fr": "offre (d'emploi), proposition", "example": "She accepted the offer and starts in January." }
   ],
   "vocab_note": "Attention : « reference » ne veut pas dire « référence bibliographique » ici, mais la personne qui peut te recommander. Et « candidate » s'accentue sur la 1re syllabe.",
@@ -93,7 +93,7 @@
   },
   "grammar": {
     "title": "Le past simple : verbes réguliers, irréguliers, négation et questions",
-    "explanation_html": "<p>Le <b>past simple</b> exprime une action terminée à un moment précis du passé (yesterday, last week, in 2023, two days ago).</p><ul><li><b>Affirmation</b> : verbe + -ed (<i>applied, worked</i>) ou forme irrégulière (<i>go → went, buy → bought, see → saw, write → wrote</i>).</li><li><b>Négation</b> : <i>did not / didn't</i> + verbe de <b>base</b> : <i>I didn't go.</i></li><li><b>Question</b> : <i>Did</i> + sujet + verbe de <b>base</b> : <i>Did you see it?</i></li></ul><p><b>Piège fréquent</b> : une fois que <i>did / didn't</i> est là, le verbe reste à la base. Dis « He didn't go », jamais « He didn't went » ; « Did you finish ? », jamais « Did you finished ? ».</p>",
+    "explanation_html": "<p>Le <b>past simple</b> exprime une action terminée à un moment précis du passé (yesterday, last week, in 2023, two days ago).</p><ul><li><b>Affirmation</b> : verbe + -ed (<i>applied, worked</i>) ou forme irrégulière (<i>go → went, buy → bought, see → saw, write → wrote</i>).</li><li><b>Négation</b> : <i>did not / didn't</i> + verbe de <b>base</b> : <i>I didn't go.</i></li><li><b>Question</b> : <i>Did</i> + sujet + verbe de <b>base</b> : <i>Did you see it?</i></li></ul><p><b>Piège fréquent</b> : une fois que <i>did / didn't</i> est là, le verbe reste à la base. Dis « He didn't go », jamais « He didn't went » ; « Did you finish? », jamais « Did you finished? ».</p>",
     "exercises": [
       { "type": "fill", "q": "Yesterday I ______ (go) to an interview.", "answer": ["went"], "explanation": "go est irrégulier : went." },
       { "type": "fill", "q": "She ______ (not/send) her CV last week.", "answer": ["didn't send", "did not send"], "explanation": "didn't + verbe de base." },
@@ -108,7 +108,7 @@
     "intro": "Tu viens de passer un entretien. Écris un court e-mail de remerciement (3 à 5 phrases) au recruteur, puis compare avec le modèle.",
     "checklist": [
       "Remercier pour l'entretien",
-      "Mentionner un point précis dont vous avez parlé",
+      "Mentionner un point précis dont tu as parlé",
       "Dire que le poste t'intéresse toujours",
       "Proposer de donner plus d'informations",
       "Formule de politesse (Kind regards)"

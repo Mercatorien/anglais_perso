@@ -44,8 +44,20 @@ function speak(text, rate = 0.95) {
   if (!v) v = voices.find(x => x.lang.toLowerCase().startsWith('en'));
   if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
   u.rate = rate;
+  curUtt = u;
+  u.onend = u.onerror = () => { if (curUtt === u) stopBar(false); };
+  stopBar(true);
   speechSynthesis.speak(u);
 }
+let curUtt = null, stopBtn = null;
+function stopBar(show) {
+  if (!stopBtn) {
+    stopBtn = el('button', { id: 'stopaudio', class: 'btn', type: 'button', onclick: () => { curUtt = null; speechSynthesis.cancel(); stopBar(false); } }, '⏹ Stop audio');
+    document.body.append(stopBtn);
+  }
+  stopBtn.style.display = show ? 'block' : 'none';
+}
+window.addEventListener('pagehide', () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); });
 if ('speechSynthesis' in window) speechSynthesis.getVoices();
 function speakBtn(text, slow = false) {
   return el('button', { class: 'sp', type: 'button', title: slow ? 'Écouter lentement' : 'Écouter', 'aria-label': 'Écouter', onclick: () => speak(text, slow ? 0.6 : 0.95) }, slow ? '🐢' : '🔊');
