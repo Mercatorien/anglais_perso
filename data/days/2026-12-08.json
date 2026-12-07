@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-08",
+  "title": "L'entretien d'embauche et les terminaisons -ed",
+  "theme": "Recherche d'emploi : candidature et entretien",
+  "pronunciation_focus": "Terminaisons -ed : /t/, /d/ et /ɪd/",
+  "review": {
+    "intro": "5 questions sur hier : le present perfect et le past simple.",
+    "questions": [
+      { "type": "mcq", "q": "Choose the correct sentence: « Je travaille ici depuis 2024. »", "options": ["I work here since 2024.", "I have worked here since 2024.", "I worked here since 2024."], "answer": 1, "explanation": "Situation qui dure encore + since → present perfect." },
+      { "type": "fill", "q": "She ______ (move) to Auckland in 2023.", "answer": ["moved"], "explanation": "in 2023 = date précise → past simple." },
+      { "type": "tf", "q": "\"I have started this job last week\" is correct.", "answer": false, "explanation": "last week = moment précis → \"I started this job last week.\"" },
+      { "type": "fill", "q": "How long ______ you lived in this city? (1 mot)", "answer": ["have"], "explanation": "How long + durée jusqu'à maintenant → have you lived." },
+      { "type": "short", "q": "Dis en anglais : « Je travaille ici depuis deux ans. »", "answer": "I have worked here for two years. / I've worked here for two years.", "explanation": "for + durée, avec le present perfect." }
+    ]
+  },
+  "vocab": [
+    { "word": "candidate", "ipa": "/ˈkændɪdət/", "fr": "candidat(e)", "example": "We interviewed five candidates for the position." },
+    { "word": "shortlist", "ipa": "/ˈʃɔːtlɪst/", "fr": "liste restreinte (de candidats)", "example": "I'm happy to say you are on the shortlist." },
+    { "word": "reference", "ipa": "/ˈrefrəns/", "fr": "référence (personne qui recommande)", "example": "My previous manager agreed to be my reference." },
+    { "word": "qualification", "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/", "fr": "diplôme, qualification", "example": "Do you have any qualifications in project management?" },
+    { "word": "strength", "ipa": "/streŋθ/", "fr": "point fort", "example": "One of my strengths is staying calm under pressure." },
+    { "word": "availability", "ipa": "/əˌveɪləˈbɪləti/", "fr": "disponibilité", "example": "Please tell us your availability for next week." },
+    { "word": "follow up", "ipa": "/ˈfɒləʊ ʌp/", "fr": "relancer, assurer le suivi", "example": "I will follow up with you by email on Friday." },
+    { "word": "offer", "ipa": "/ˈɒfə/", "fr": "offre (d'emploi), proposition", "example": "She accepted the offer and starts in January." }
+  ],
+  "vocab_note": "Attention : « reference » ne veut pas dire « référence bibliographique » ici, mais la personne qui peut te recommander. Et « candidate » s'accentue sur la 1re syllabe.",
+  "pronunciation": {
+    "title": "Les terminaisons -ed : /t/, /d/ ou /ɪd/",
+    "explanation_html": "<p>En anglais, la terminaison <b>-ed</b> du passé ne se prononce <b>presque jamais « ed »</b>. Elle a trois prononciations, selon le dernier son du verbe :</p><ul><li><b>/t/</b> après un son sourd (p, k, f, s, ʃ, tʃ) : <i>worked /wɜːkt/, asked /ɑːskt/, finished /ˈfɪnɪʃt/</i>. Tu ajoutes juste un « t » bref, sans voyelle.</li><li><b>/d/</b> après un son voisé (voyelles, l, n, v, m, b, g, dʒ…) : <i>called /kɔːld/, arrived /əˈraɪvd/, learned /lɜːnd/</i>. Tu ajoutes un « d » bref, les cordes vocales vibrent encore.</li><li><b>/ɪd/</b> seulement après t ou d : <i>wanted /ˈwɒntɪd/, decided /dɪˈsaɪdɪd/</i>. Ici, la terminaison forme une syllabe de plus.</li></ul><p>Astuce : <b>ne compte pas de syllabe en plus</b> sauf après t / d. <i>worked</i> = 1 syllabe, pas 2. Pose la main sur la gorge : pour /d/ tu sens la vibration, pour /t/ non.</p>",
+    "french_pitfall": "Les francophones lisent le « e » et disent « wor-ked », « call-ed » ou « arri-ved » avec une syllabe en plus. Autre piège : prononcer /t/ au lieu de /d/ (« calt » pour called).",
+    "pairs": [
+      { "a": "worked", "a_ipa": "/wɜːkt/", "b": "wanted", "b_ipa": "/ˈwɒntɪd/" },
+      { "a": "asked", "a_ipa": "/ɑːskt/", "b": "needed", "b_ipa": "/ˈniːdɪd/" },
+      { "a": "finished", "a_ipa": "/ˈfɪnɪʃt/", "b": "decided", "b_ipa": "/dɪˈsaɪdɪd/" },
+      { "a": "called", "a_ipa": "/kɔːld/", "b": "waited", "b_ipa": "/ˈweɪtɪd/" },
+      { "a": "arrived", "a_ipa": "/əˈraɪvd/", "b": "started", "b_ipa": "/ˈstɑːtɪd/" },
+      { "a": "learned", "a_ipa": "/lɜːnd/", "b": "invited", "b_ipa": "/ɪnˈvaɪtɪd/" }
+    ],
+    "words": [
+      { "word": "applied", "ipa": "/əˈplaɪd/" },
+      { "word": "helped", "ipa": "/helpt/" }
+    ],
+    "sentences": [
+      { "text": "I applied, and they called me the next day.", "note": "applied /d/, called /d/ : une seule syllabe." },
+      { "text": "She worked hard, finished early and asked for feedback.", "note": "Trois /t/ : worked, finished, asked. Enchaîne avec le mot suivant." },
+      { "text": "He wanted the job, so he decided to follow up.", "note": "wanted et decided = /ɪd/, deux syllabes pleines." },
+      { "text": "We waited, then she arrived and started the interview.", "note": "waited /ɪd/, arrived /d/, started /ɪd/ : alterne les trois sons." }
+    ],
+    "tongue_twister": { "text": "She stopped, asked, and waited as he walked and talked.", "tip": "Ne prononce pas de « e » dans stopped, asked, walked, talked : juste un /t/ rapide." },
+    "protocol_html": "<p>1) Lis les 4 phrases à voix haute en t'enregistrant avec ton téléphone. 2) Cherche chaque verbe sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's</b> et écoute la forme passée. 3) Compare : as-tu ajouté une syllabe en trop ? as-tu bien fait vibrer le /d/ ? 4) Recommence en ralentissant, puis à vitesse normale.</p>"
+  },
+  "reading": {
+    "title": "Sam's job interview",
+    "text": "Last month, Sam applied for a marketing job in Christchurch. He updated his CV, wrote a short cover letter and asked a former manager to be his reference. A week later, the company called him: he was on the shortlist of five candidates.\n\nOn the day of the interview, Sam arrived early and smiled at everyone. The panel asked about his qualifications and his main strengths. He talked about a project he managed last year and explained how his team reached its goal. When they asked about his availability, he said he needed one month's notice at his current job.\n\nAfter the interview, Sam waited patiently. He followed up with a short thank-you email the next morning. Two days later, he received an offer. He negotiated the salary politely, accepted the job and started the following month. \"I learned one thing,\" he said. \"Prepare well, stay calm and don't give up.\"",
+    "glossary": {
+      "applied for": "a postulé à",
+      "apply": "postuler",
+      "updated": { "ipa": "/ʌpˈdeɪtɪd/", "fr": "a mis à jour" },
+      "cover letter": "lettre de motivation",
+      "former": { "ipa": "/ˈfɔːmə/", "fr": "ancien, précédent" },
+      "reference": { "ipa": "/ˈrefrəns/", "fr": "référence (personne qui recommande)" },
+      "shortlist": { "ipa": "/ˈʃɔːtlɪst/", "fr": "liste restreinte" },
+      "candidates": { "ipa": "/ˈkændɪdəts/", "fr": "candidats" },
+      "candidate": { "ipa": "/ˈkændɪdət/", "fr": "candidat(e)" },
+      "panel": "jury (groupe de personnes qui mène l'entretien)",
+      "qualifications": { "ipa": "/ˌkwɒlɪfɪˈkeɪʃnz/", "fr": "diplômes, qualifications" },
+      "strengths": { "ipa": "/streŋθs/", "fr": "points forts" },
+      "managed": { "ipa": "/ˈmænɪdʒd/", "fr": "a dirigé, a géré" },
+      "reached its goal": "a atteint son objectif",
+      "availability": { "ipa": "/əˌveɪləˈbɪləti/", "fr": "disponibilité" },
+      "notice": "préavis",
+      "current": "actuel",
+      "waited": "a attendu",
+      "patiently": { "ipa": "/ˈpeɪʃntli/", "fr": "avec patience" },
+      "followed up": "a relancé, a fait le suivi",
+      "thank-you email": "e-mail de remerciement",
+      "received": { "ipa": "/rɪˈsiːvd/", "fr": "a reçu" },
+      "offer": { "ipa": "/ˈɒfə/", "fr": "offre (d'emploi)" },
+      "negotiated": { "ipa": "/nɪˈɡəʊʃieɪtɪd/", "fr": "a négocié" },
+      "salary": { "ipa": "/ˈsæləri/", "fr": "salaire" },
+      "politely": { "ipa": "/pəˈlaɪtli/", "fr": "poliment" },
+      "accepted": "a accepté",
+      "following": "suivant",
+      "stay calm": "rester calme",
+      "give up": "abandonner"
+    },
+    "questions": [
+      { "type": "mcq", "q": "Who gave Sam a reference?", "options": ["his former manager", "the interview panel", "a friend at the company"], "answer": 0, "explanation": "\"...asked a former manager to be his reference.\"" },
+      { "type": "tf", "q": "Sam was one of ten candidates on the shortlist.", "answer": false, "explanation": "The shortlist had five candidates." },
+      { "type": "short", "q": "What did Sam say about his availability?", "answer": "He needed one month's notice at his current job." },
+      { "type": "short", "q": "What did Sam do the morning after the interview?", "answer": "He sent a short thank-you email (he followed up)." }
+    ]
+  },
+  "grammar": {
+    "title": "Le past simple : verbes réguliers, irréguliers, négation et questions",
+    "explanation_html": "<p>Le <b>past simple</b> exprime une action terminée à un moment précis du passé (yesterday, last week, in 2023, two days ago).</p><ul><li><b>Affirmation</b> : verbe + -ed (<i>applied, worked</i>) ou forme irrégulière (<i>go → went, buy → bought, see → saw, write → wrote</i>).</li><li><b>Négation</b> : <i>did not / didn't</i> + verbe de <b>base</b> : <i>I didn't go.</i></li><li><b>Question</b> : <i>Did</i> + sujet + verbe de <b>base</b> : <i>Did you see it?</i></li></ul><p><b>Piège fréquent</b> : une fois que <i>did / didn't</i> est là, le verbe reste à la base. Dis « He didn't go », jamais « He didn't went » ; « Did you finish ? », jamais « Did you finished ? ».</p>",
+    "exercises": [
+      { "type": "fill", "q": "Yesterday I ______ (go) to an interview.", "answer": ["went"], "explanation": "go est irrégulier : went." },
+      { "type": "fill", "q": "She ______ (not/send) her CV last week.", "answer": ["didn't send", "did not send"], "explanation": "didn't + verbe de base." },
+      { "type": "fill", "q": "______ you see the job advert on Monday? (1 mot)", "answer": ["Did"], "explanation": "Question au passé : Did + sujet + base." },
+      { "type": "fill", "q": "Corrige en réécrivant la phrase entière : \"He didn't went to the meeting.\"", "answer": ["He didn't go to the meeting", "He did not go to the meeting"], "explanation": "Après didn't, le verbe est à la base." },
+      { "type": "fill", "q": "We ______ (buy) a new laptop in 2024.", "answer": ["bought"], "explanation": "buy est irrégulier : bought." },
+      { "type": "fill", "q": "Corrige en réécrivant la phrase entière : \"Did you finished the report?\"", "answer": ["Did you finish the report"], "explanation": "Après did, le verbe est à la base." }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Tu viens de passer un entretien. Écris un court e-mail de remerciement (3 à 5 phrases) au recruteur, puis compare avec le modèle.",
+    "checklist": [
+      "Remercier pour l'entretien",
+      "Mentionner un point précis dont vous avez parlé",
+      "Dire que le poste t'intéresse toujours",
+      "Proposer de donner plus d'informations",
+      "Formule de politesse (Kind regards)"
+    ],
+    "items": [
+      {
+        "prompt": "E-mail de remerciement après un entretien pour un poste de marketing.",
+        "model": "Dear Ms Taylor,\n\nThank you for meeting me yesterday. I really enjoyed our discussion about your upcoming campaigns. The role sounds exciting and I am still very interested in joining your team. Please let me know if you need any more information.\n\nKind regards,\nSam"
+      }
+    ]
+  }
+}
