@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-09",
+  "title": "Chercher un logement et les sons th /θ/ et /ð/",
+  "theme": "Vie quotidienne : logement et location",
+  "pronunciation_focus": "th : /θ/ (think) et /ð/ (this)",
+  "review": {
+    "intro": "7 questions sur hier (entretien d'embauche, -ed, past simple) et sur le present perfect du premier jour.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Dans quel mot la terminaison -ed se prononce-t-elle /ɪd/ (une syllabe de plus) ?",
+        "options": ["worked", "needed", "called"],
+        "answer": 1,
+        "explanation": "Après t ou d, -ed = /ɪd/ : needed /ˈniːdɪd/. Worked = /wɜːkt/, called = /kɔːld/."
+      },
+      {
+        "type": "tf",
+        "q": "\"Asked\" /ɑːskt/ a deux syllabes.",
+        "answer": false,
+        "explanation": "Une seule syllabe : le -ed se réduit à un /t/ bref."
+      },
+      {
+        "type": "fill",
+        "q": "She ______ (resign) last Friday.",
+        "answer": ["resigned"],
+        "explanation": "Moment précis (last Friday) → past simple : resigned /rɪˈzaɪnd/."
+      },
+      {
+        "type": "fill",
+        "q": "Did they ______ (accept) your offer? (1 mot)",
+        "answer": ["accept"],
+        "explanation": "Après did, le verbe reste à la base."
+      },
+      {
+        "type": "mcq",
+        "q": "Which sentence is correct?",
+        "options": [
+          "I will follow up with you tomorrow.",
+          "I will to follow up with you tomorrow.",
+          "I follow up with you tomorrow yet."
+        ],
+        "answer": 0,
+        "explanation": "Après will, on met le verbe à la base, sans « to »."
+      },
+      {
+        "type": "short",
+        "q": "Dis en anglais : « Je n'ai pas postulé au poste de manager. » (past simple)",
+        "answer": "I didn't apply for the manager position. / I did not apply for the manager job.",
+        "explanation": "didn't + verbe de base ; on dit « apply for »."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du jour 1) I ______ (live) in this city for three years.",
+        "answer": ["have lived", "'ve lived"],
+        "explanation": "for + durée, situation qui continue → present perfect."
+      }
+    ]
+  },
+  "vocab": [
+    { "word": "rent", "ipa": "/rent/", "fr": "loyer ; louer", "example": "The rent is due on the first of every month.", "level": "courant" },
+    { "word": "landlord", "ipa": "/ˈlændlɔːd/", "fr": "propriétaire (qui loue)", "example": "My landlord lives in the flat upstairs.", "level": "courant" },
+    { "word": "tenant", "ipa": "/ˈtenənt/", "fr": "locataire", "example": "The new tenant moves in next week.", "level": "courant" },
+    { "word": "deposit", "ipa": "/dɪˈpɒzɪt/", "fr": "caution, acompte", "example": "I paid a deposit of two weeks' rent.", "level": "courant" },
+    { "word": "furnished", "ipa": "/ˈfɜːnɪʃt/", "fr": "meublé", "example": "We're looking for a furnished flat near the station.", "level": "courant" },
+    { "word": "neighbourhood", "ipa": "/ˈneɪbəhʊd/", "fr": "quartier", "example": "It's a quiet neighbourhood with a lot of parks.", "level": "courant" },
+    { "word": "move in", "ipa": "/ˌmuːv ˈɪn/", "fr": "emménager", "example": "We move in on Saturday morning.", "level": "courant" },
+    { "word": "move out", "ipa": "/ˌmuːv ˈaʊt/", "fr": "déménager (quitter un logement)", "example": "She has to move out by the end of the month.", "level": "courant" },
+    { "word": "look around", "ipa": "/ˌlʊk əˈraʊnd/", "fr": "visiter, jeter un coup d'œil", "example": "Can I look around the flat before I decide?", "level": "courant" },
+    { "word": "sort out", "ipa": "/ˌsɔːt ˈaʊt/", "fr": "régler, résoudre", "example": "I'll sort out the problem with the heater today.", "level": "courant" },
+    { "word": "run out of", "ipa": "/ˌrʌn ˈaʊt əv/", "fr": "ne plus avoir de, être à court de", "example": "We've run out of milk again.", "level": "courant" },
+    { "word": "fill in", "ipa": "/ˌfɪl ˈɪn/", "fr": "remplir (un formulaire)", "example": "Please fill in this form and sign at the bottom.", "level": "courant" },
+    { "word": "pay back", "ipa": "/ˌpeɪ ˈbæk/", "fr": "rembourser", "example": "I'll pay you back on Friday.", "level": "courant" },
+    { "word": "it's up to you", "ipa": "/ɪts ˈʌp tə juː/", "fr": "c'est à toi de décider", "example": "We can eat in or out. It's up to you.", "level": "courant" },
+    { "word": "lease", "ipa": "/liːs/", "fr": "bail", "example": "The lease runs for twelve months.", "level": "avancé" },
+    { "word": "tenancy agreement", "ipa": "/ˈtenənsi əˌɡriːmənt/", "fr": "contrat de location", "example": "Read the tenancy agreement carefully before you sign it.", "level": "avancé" },
+    { "word": "utilities", "ipa": "/juːˈtɪlətiz/", "fr": "charges (eau, électricité, gaz)", "example": "Utilities are not included in the rent.", "level": "avancé" },
+    { "word": "maintenance", "ipa": "/ˈmeɪntənəns/", "fr": "entretien, réparations", "example": "The landlord is responsible for maintenance.", "level": "avancé" },
+    { "word": "inspection", "ipa": "/ɪnˈspekʃn/", "fr": "visite de contrôle, inspection", "example": "There will be an inspection of the flat next month.", "level": "avancé" },
+    { "word": "vacate", "ipa": "/vəˈkeɪt/", "fr": "libérer (les lieux)", "example": "Tenants must vacate the property by 10 a.m.", "level": "avancé" }
+  ],
+  "vocab_note": "Faux-ami : « location » en anglais désigne un lieu (endroit), pas la location d'un logement. Pour louer : « to rent ». Et « furnished » se prononce /ˈfɜːnɪʃt/ : -ed = /t/ comme hier.",
+  "pronunciation": {
+    "title": "Le « th » : /θ/ (think) et /ð/ (this)",
+    "explanation_html": "<p>Le français n'a pas ces deux sons. Pour les deux, place le <b>bout de la langue entre les dents</b> (ou juste contre les dents du haut) et laisse l'air passer. Les lèvres restent détendues, la mâchoire légèrement ouverte.</p><ul><li><b>/θ/ (sourd)</b> : think, three, month, bath. Tu souffles seulement de l'air, sans vibration. Pose la main sur la gorge : rien ne vibre.</li><li><b>/ð/ (voisé)</b> : this, that, they, brother, breathe. Même position de langue, mais tu fais <b>vibrer la gorge</b> (comme un « z » avec la langue dehors).</li></ul><p>Règle pratique : les petits mots grammaticaux (the, this, that, they, them, than, with) = /ð/ ; les mots de contenu (think, three, thank, thing, month) = /θ/ en général.</p><p>Variante : <i>with</i> est /wɪð/ ou /wɪθ/ selon l'accent ; les deux sont compris. En anglais britannique et néo-zélandais, rather = /ˈrɑːðə/ (américain : /ˈræðər/).</p>",
+    "french_pitfall": "Les francophones remplacent /θ/ par /s/ ou /f/ (« sink » pour think, « free » pour three) et /ð/ par /z/ ou /d/ (« zis » ou « dis » pour this). Si ta langue reste derrière les dents, tu fais un /s/ ou /z/ : avance-la, tu dois la voir dans un miroir.",
+    "pairs": [
+      { "a": "think", "a_ipa": "/θɪŋk/", "b": "sink", "b_ipa": "/sɪŋk/" },
+      { "a": "three", "a_ipa": "/θriː/", "b": "free", "b_ipa": "/friː/" },
+      { "a": "thank", "a_ipa": "/θæŋk/", "b": "tank", "b_ipa": "/tæŋk/" },
+      { "a": "then", "a_ipa": "/ðen/", "b": "den", "b_ipa": "/den/" },
+      { "a": "they", "a_ipa": "/ðeɪ/", "b": "day", "b_ipa": "/deɪ/" },
+      { "a": "breath", "a_ipa": "/breθ/", "b": "breathe", "b_ipa": "/briːð/" }
+    ],
+    "words": [
+      { "word": "month", "ipa": "/mʌnθ/" },
+      { "word": "thirty", "ipa": "/ˈθɜːti/" },
+      { "word": "rather", "ipa": "/ˈrɑːðə/" },
+      { "word": "weather", "ipa": "/ˈweðə/" }
+    ],
+    "sentences": [
+      { "text": "Thank you, I think that's the third one.", "note": "Thank, think, third = /θ/ ; that, the = /ð/." },
+      { "text": "They thought the weather was better this month.", "note": "They, the, weather, this = /ð/ ; thought, month = /θ/." },
+      { "text": "My brother and I rather like this neighbourhood.", "note": "brother, rather, this = /ð/." },
+      { "text": "Thursday the thirteenth is the fourth day of their holiday.", "note": "Plusieurs /θ/ d'affilée : garde la langue légère et rapide." }
+    ],
+    "tongue_twister": {
+      "text": "Three thin thieves thought they thrilled the throng.",
+      "tip": "Commence lentement : la langue sort à chaque th, mais sans effort. Ne remplace pas par un « s » ni un « f »."
+    },
+    "protocol_html": "<p>1) Fais d'abord la paire <i>think / sink</i> devant un miroir : vérifie que tu vois ta langue pour think. 2) Enregistre-toi avec ton téléphone en lisant les 4 phrases. 3) Cherche <i>think</i>, <i>this</i> et <i>month</i> sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's</b>, écoute (UK) et compare. 4) Réécoute ton enregistrement : entends-tu un « s » ou un « z » ? Recommence en exagérant, puis à vitesse normale.</p>"
+  },
+  "reading": {
+    "title": "Maya looks for a flat",
+    "text": "Last week, Maya started looking for a flat in Wellington. She wanted a furnished place in a quiet neighbourhood, close to a bus stop. Her budget was tight, so the rent had to be reasonable.\n\nOn Thursday, she looked around a two-bedroom flat. The landlord was friendly and showed her the kitchen, the bathroom and the garden. Then he explained the lease: it lasted twelve months, and the tenant had to pay a deposit of two weeks' rent. Utilities were not included, so she would pay the bills separately. Maya liked the flat, but the heating was weak. \"I'll think about it,\" she said, \"but could you sort out the heater first?\"\n\nThe landlord thought for a moment. \"That's fair,\" he said. \"Maintenance is my job. I'll get it fixed this week.\" Maya was pleased. She filled in the form and said she would move in at the start of March.",
+    "glossary": {
+      "flat": { "ipa": "/flæt/", "fr": "appartement" },
+      "furnished": { "ipa": "/ˈfɜːnɪʃt/", "fr": "meublé" },
+      "neighbourhood": { "ipa": "/ˈneɪbəhʊd/", "fr": "quartier" },
+      "quiet": { "ipa": "/ˈkwaɪət/", "fr": "calme" },
+      "bus stop": "arrêt de bus",
+      "budget": { "ipa": "/ˈbʌdʒɪt/", "fr": "budget" },
+      "tight": "serré, limité",
+      "rent": "loyer",
+      "reasonable": { "ipa": "/ˈriːznəbl/", "fr": "raisonnable, correct (prix)" },
+      "looked around": "a visité",
+      "two-bedroom": "de deux chambres",
+      "landlord": "propriétaire (qui loue)",
+      "lease": { "ipa": "/liːs/", "fr": "bail" },
+      "lasted": "a duré",
+      "tenant": "locataire",
+      "deposit": { "ipa": "/dɪˈpɒzɪt/", "fr": "caution" },
+      "utilities": { "ipa": "/juːˈtɪlətiz/", "fr": "charges (eau, électricité, gaz)" },
+      "included": "compris, inclus",
+      "bills": "factures",
+      "separately": { "ipa": "/ˈseprətli/", "fr": "séparément" },
+      "heating": "chauffage",
+      "weak": "faible",
+      "heater": { "ipa": "/ˈhiːtə/", "fr": "radiateur, chauffage d'appoint" },
+      "sort out": "régler, résoudre",
+      "thought": { "ipa": "/θɔːt/", "fr": "a pensé, a réfléchi" },
+      "fair": "juste, raisonnable",
+      "maintenance": { "ipa": "/ˈmeɪntənəns/", "fr": "entretien, réparations" },
+      "fixed": "réparé",
+      "pleased": "content",
+      "filled in": "a rempli",
+      "form": "formulaire",
+      "move in": "emménager"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "How long was the lease?",
+        "options": ["six months", "twelve months", "two weeks"],
+        "answer": 1,
+        "explanation": "\"...it lasted twelve months.\""
+      },
+      {
+        "type": "tf",
+        "q": "The rent included the utilities.",
+        "answer": false,
+        "explanation": "\"Utilities were not included\" : Maya paid the bills separately."
+      },
+      {
+        "type": "short",
+        "q": "What problem did Maya notice in the flat?",
+        "answer": "The heating was weak.",
+        "explanation": "\"...but the heating was weak.\""
+      },
+      {
+        "type": "short",
+        "q": "What did the landlord promise to do?",
+        "answer": "He promised to get the heater fixed this week.",
+        "explanation": "\"Maintenance is my job. I'll get it fixed this week.\""
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Le futur : will ou going to ?",
+    "explanation_html": "<p>Deux façons principales de parler du futur :</p><ul><li><b>will</b> (+ base verbale) : décision prise <b>sur le moment</b>, promesse, offre, prédiction/opinion (<i>I think it will be fine</i>). Ex. : <i>The phone's ringing. I'll answer it.</i></li><li><b>be going to</b> (+ base verbale) : <b>projet déjà décidé</b> ou prédiction basée sur ce qu'on voit maintenant. Ex. : <i>We're going to move in March.</i> / <i>Look at those clouds! It's going to rain.</i></li></ul><p><b>Pièges</b> : après will, pas de « to » (« She will to come » est faux) et pas de -s à la 3e personne (« He will goes » est faux). Contraction : <i>I'll, she'll, we'll</i>. Négation : <i>won't</i> (= will not).</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "Look at those black clouds! It ______ rain. (going to, 3 mots)",
+        "answer": ["is going to", "'s going to"],
+        "explanation": "Prédiction basée sur ce qu'on voit → be going to."
+      },
+      {
+        "type": "fill",
+        "q": "The phone is ringing. I ______ answer it. (1 mot)",
+        "answer": ["will", "'ll"],
+        "explanation": "Décision sur le moment → will."
+      },
+      {
+        "type": "fill",
+        "q": "We have signed the lease, so we ______ (move) next month. (going to)",
+        "answer": ["are going to move", "'re going to move"],
+        "explanation": "Projet déjà décidé → be going to."
+      },
+      {
+        "type": "fill",
+        "q": "I think the new neighbourhood ______ (be) great. (will)",
+        "answer": ["will be", "'ll be"],
+        "explanation": "Opinion / prédiction → will."
+      },
+      {
+        "type": "fill",
+        "q": "Corrige en réécrivant la phrase entière : \"She will to move out in June.\"",
+        "answer": ["She will move out in June", "She'll move out in June", "She is going to move out in June", "She's going to move out in June"],
+        "explanation": "Après will, pas de « to » : verbe à la base."
+      },
+      {
+        "type": "fill",
+        "q": "I haven't got any milk. I ______ (go) to the shop. (will)",
+        "answer": ["will go", "'ll go"],
+        "explanation": "Décision spontanée → will."
+      }
+    ]
+  },
+  "production": {
+    "type": "speak",
+    "intro": "Réponse orale de 60 secondes. Enregistre-toi avec ton téléphone : décris ton logement idéal (ou ton logement actuel) et ton quartier. Parle sans t'arrêter, puis compare avec le modèle et réécoute-toi (th !).",
+    "checklist": [
+      "Type de logement (flat, house) et nombre de pièces",
+      "Quartier : calme ou animé, transports, commerces",
+      "Un point que tu aimes et un point à améliorer",
+      "Un projet : \"I'm going to...\" ou \"I'll...\""
+    ],
+    "seconds": 60,
+    "items": [
+      {
+        "prompt": "Décris ton logement idéal et ton quartier.",
+        "model": "I'd like to live in a bright two-bedroom flat in a quiet neighbourhood. It would be furnished, with a small balcony. I'd like to be close to a bus stop and a few shops, so I wouldn't need a car. The rent shouldn't be more than a third of my salary. At the moment, my flat is small and a bit noisy, but I like my neighbours. Next year, I'm going to look around for a bigger place, and I think I'll move in the spring."
+      }
+    ]
+  }
+}
