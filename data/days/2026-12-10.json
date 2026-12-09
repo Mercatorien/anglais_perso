@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-10",
+  "title": "Réunions et e-mails au travail ; voyelles /ɪ/ et /iː/",
+  "theme": "Anglais professionnel : réunions et e-mails",
+  "pronunciation_focus": "/ɪ/ (ship) et /iː/ (sheep)",
+  "review": {
+    "intro": "7 questions sur hier (logement, th, will / going to) et un rappel du jour 1.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "« J'ai déjà décidé : je déménage en juin. » Choisis la bonne phrase.",
+        "options": [
+          "I'll move out in June.",
+          "I'm going to move out in June.",
+          "I move out in June now."
+        ],
+        "answer": 1,
+        "explanation": "Décision déjà prise avant de parler → going to : I'm going to move out in June."
+      },
+      {
+        "type": "fill",
+        "q": "The phone is ringing. I ______ (answer) it!",
+        "answer": [
+          "'ll answer",
+          "will answer"
+        ],
+        "explanation": "Décision spontanée, au moment de parler → will : I'll answer it."
+      },
+      {
+        "type": "mcq",
+        "q": "Dans quel mot le « th » se prononce-t-il /ð/ (voisé) ?",
+        "options": [
+          "thanks",
+          "three",
+          "these"
+        ],
+        "answer": 2,
+        "explanation": "these /ðiːz/ : la gorge vibre. Thanks /θæŋks/ et three /θriː/ sont sourds."
+      },
+      {
+        "type": "tf",
+        "q": "« Utilities » désigne les meubles d'un appartement.",
+        "answer": false,
+        "explanation": "Utilities = les charges (eau, électricité, gaz). Les meubles = furniture."
+      },
+      {
+        "type": "fill",
+        "q": "Can I ______ around the flat before I decide?",
+        "answer": [
+          "look"
+        ],
+        "explanation": "look around = visiter, jeter un coup d'œil."
+      },
+      {
+        "type": "short",
+        "q": "Dis en anglais : « On n'a plus de lait. » (avec run out of)",
+        "answer": "We've run out of milk. / We have run out of milk.",
+        "explanation": "run out of + nom ; present perfect car le résultat compte maintenant."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du jour 1) She ______ (live) here since 2020.",
+        "answer": [
+          "has lived",
+          "'s lived"
+        ],
+        "explanation": "since + point de départ, situation qui continue → present perfect."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "agenda",
+      "ipa": "/əˈdʒendə/",
+      "fr": "ordre du jour",
+      "example": "The agenda for today's meeting has four items.",
+      "level": "courant"
+    },
+    {
+      "word": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "fr": "date limite",
+      "example": "We need to meet the deadline on Friday.",
+      "level": "courant"
+    },
+    {
+      "word": "attachment",
+      "ipa": "/əˈtætʃmənt/",
+      "fr": "pièce jointe",
+      "example": "Please see the attachment for the full details.",
+      "level": "courant"
+    },
+    {
+      "word": "reschedule",
+      "ipa": "/ˌriːˈʃedjuːl/",
+      "fr": "reporter, déplacer (un rendez-vous)",
+      "example": "Could we reschedule our call to Thursday?",
+      "level": "courant"
+    },
+    {
+      "word": "catch up",
+      "ipa": "/ˌkætʃ ˈʌp/",
+      "fr": "se mettre à jour, rattraper",
+      "example": "Let's catch up over coffee next week.",
+      "level": "courant"
+    },
+    {
+      "word": "bring up",
+      "ipa": "/ˌbrɪŋ ˈʌp/",
+      "fr": "aborder, soulever (un sujet)",
+      "example": "She brought up the budget at the end of the meeting.",
+      "level": "courant"
+    },
+    {
+      "word": "set up",
+      "ipa": "/ˌset ˈʌp/",
+      "fr": "organiser, mettre en place",
+      "example": "I'll set up a meeting with the whole team.",
+      "level": "courant"
+    },
+    {
+      "word": "take notes",
+      "ipa": "/ˌteɪk ˈnəʊts/",
+      "fr": "prendre des notes",
+      "example": "Can you take notes while I talk to the client?",
+      "level": "courant"
+    },
+    {
+      "word": "keep someone posted",
+      "ipa": "/ˌkiːp ˈsʌmwʌn ˈpəʊstɪd/",
+      "fr": "tenir quelqu'un au courant",
+      "example": "I'll keep you posted as soon as I hear anything.",
+      "level": "courant"
+    },
+    {
+      "word": "on track",
+      "ipa": "/ɒn ˈtræk/",
+      "fr": "dans les temps, sur la bonne voie",
+      "example": "The project is on track for the end of the month.",
+      "level": "courant"
+    },
+    {
+      "word": "heads-up",
+      "ipa": "/ˈhedz ʌp/",
+      "fr": "avertissement, info en avance",
+      "example": "Thanks for the heads-up about the schedule change.",
+      "level": "courant"
+    },
+    {
+      "word": "run through",
+      "ipa": "/ˌrʌn ˈθruː/",
+      "fr": "passer en revue, répéter",
+      "example": "Let's run through the main points before we start.",
+      "level": "courant"
+    },
+    {
+      "word": "look into",
+      "ipa": "/ˈlʊk ɪntuː/",
+      "fr": "se renseigner sur, examiner",
+      "example": "I'll look into it and let you know tomorrow.",
+      "level": "courant"
+    },
+    {
+      "word": "prioritise",
+      "ipa": "/praɪˈɒrətaɪz/",
+      "fr": "donner la priorité à, hiérarchiser",
+      "example": "We need to prioritise the most urgent tasks.",
+      "level": "avancé"
+    },
+    {
+      "word": "delegate",
+      "ipa": "/ˈdeləɡeɪt/",
+      "fr": "déléguer",
+      "example": "A good manager knows when to delegate.",
+      "level": "avancé"
+    },
+    {
+      "word": "stakeholder",
+      "ipa": "/ˈsteɪkhəʊldə/",
+      "fr": "partie prenante",
+      "example": "We must keep every stakeholder informed.",
+      "level": "avancé"
+    },
+    {
+      "word": "bandwidth",
+      "ipa": "/ˈbændwɪdθ/",
+      "fr": "disponibilité, capacité (de travail)",
+      "example": "I don't have the bandwidth to take on another project.",
+      "level": "avancé"
+    },
+    {
+      "word": "streamline",
+      "ipa": "/ˈstriːmlaɪn/",
+      "fr": "simplifier, rationaliser",
+      "example": "The new system will streamline the approval process.",
+      "level": "avancé"
+    },
+    {
+      "word": "outline",
+      "ipa": "/ˈaʊtlaɪn/",
+      "fr": "présenter les grandes lignes ; plan",
+      "example": "Could you outline your proposal in a few words?",
+      "level": "avancé"
+    },
+    {
+      "word": "escalate",
+      "ipa": "/ˈeskəleɪt/",
+      "fr": "faire remonter (à la hiérarchie)",
+      "example": "If the issue isn't solved, we'll escalate it to senior management.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Faux-ami : « agenda » en anglais, c'est l'ordre du jour d'une réunion ; ton agenda personnel se dit « diary » ou « planner ».",
+  "pronunciation": {
+    "title": "Voyelles courtes et longues : /ɪ/ (ship) et /iː/ (sheep)",
+    "explanation_html": "<p>Le français n'a qu'un seul « i ». L'anglais en a deux, et la différence change le sens du mot.</p><ul><li><b>/ɪ/ (ship)</b> : son <b>court et détendu</b>. Mâchoire à peine ouverte, lèvres neutres, langue un peu plus basse et plus en arrière que pour le « i » français. Pense à un son entre « i » et « é » très bref.</li><li><b>/iː/ (sheep)</b> : son <b>long et tendu</b>. Lèvres étirées comme pour un sourire, langue haute et en avant, et tu tiens le son environ deux fois plus longtemps. Le « i » français est proche, mais plus court.</li></ul><p>Astuce : allonge vraiment /iː/ (« shiiiip » = sheep) et raccourcis /ɪ/ sans le serrer. Cette distinction compte aussi pour <i>live</i> /lɪv/ (habiter) et <i>leave</i> /liːv/ (partir).</p>",
+    "french_pitfall": "Prononcer les deux comme un seul « i » français : ship et sheep, sit et seat deviennent identiques, et l'interlocuteur peut hésiter sur le mot. Pense longueur ET tension.",
+    "pairs": [
+      {
+        "a": "ship",
+        "a_ipa": "/ʃɪp/",
+        "b": "sheep",
+        "b_ipa": "/ʃiːp/"
+      },
+      {
+        "a": "live",
+        "a_ipa": "/lɪv/",
+        "b": "leave",
+        "b_ipa": "/liːv/"
+      },
+      {
+        "a": "sit",
+        "a_ipa": "/sɪt/",
+        "b": "seat",
+        "b_ipa": "/siːt/"
+      },
+      {
+        "a": "bit",
+        "a_ipa": "/bɪt/",
+        "b": "beat",
+        "b_ipa": "/biːt/"
+      },
+      {
+        "a": "fill",
+        "a_ipa": "/fɪl/",
+        "b": "feel",
+        "b_ipa": "/fiːl/"
+      },
+      {
+        "a": "hit",
+        "a_ipa": "/hɪt/",
+        "b": "heat",
+        "b_ipa": "/hiːt/"
+      },
+      {
+        "a": "chip",
+        "a_ipa": "/tʃɪp/",
+        "b": "cheap",
+        "b_ipa": "/tʃiːp/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "Please leave the sheep in the ship.",
+        "note": "Alterne long (leave, sheep) et court (ship, in)."
+      },
+      {
+        "text": "I feel I will be sitting in this seat this week.",
+        "note": "feel, seat, this, week : /iː/ et /ɪ/ se mélangent ; reste régulier."
+      },
+      {
+        "text": "We need a cheap meeting room with a big screen.",
+        "note": "cheap, need, meeting, screen = /iː/ ; with, big = /ɪ/."
+      },
+      {
+        "text": "Did he really live in Singapore, or did he leave in the winter?",
+        "note": "live /lɪv/ et leave /liːv/ dans la même phrase."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Fifteen cheap sheep sleep in a ship, and each sheep is a bit sick of the trip.",
+      "tip": "Lis lentement d'abord : sheep, cheap, sleep, each = longs ; ship, bit, sick, trip = courts."
+    },
+    "protocol_html": "<p>1) Écoute chaque paire sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (version britannique 🇬🇧) et répète. 2) Enregistre-toi avec ton téléphone en lisant les 7 paires, puis les 4 phrases. 3) Compare : tes voyelles longues durent-elles vraiment plus longtemps ? 4) Refais la phrase 4 jusqu'à ce que <i>live</i> et <i>leave</i> sonnent clairement différents. Variante américaine : même opposition, un peu moins marquée en durée, mais la tension reste différente.</p>"
+  },
+  "reading": {
+    "title": "A busy Monday",
+    "text": "Maya works in a small marketing team. On Monday morning, her manager Tom sent an email with the agenda for a team meeting. He added an attachment with a short report and asked everyone to read it first.\n\nAt ten o'clock, the team met in the meeting room. Tom explained that the main goal this month is to keep the project on track. Maya brought up a problem: the client wants the deadline moved to next week, but the team is already very busy.\n\nTom listened carefully and agreed to delegate some of the work. \"Please keep me posted if anything changes,\" he said. Maya took notes during the meeting. Afterwards, she made a cup of tea, sat down at her desk and started to prioritise her list. She decided to finish the three most important jobs first, then reply to the client.",
+    "glossary": {
+      "marketing": {
+        "fr": "marketing",
+        "ipa": "/ˈmɑːkɪtɪŋ/"
+      },
+      "manager": {
+        "fr": "responsable, chef",
+        "ipa": "/ˈmænɪdʒə/"
+      },
+      "agenda": {
+        "fr": "ordre du jour",
+        "ipa": "/əˈdʒendə/"
+      },
+      "sent": "a envoyé (send)",
+      "added": "a ajouté",
+      "attachment": {
+        "fr": "pièce jointe",
+        "ipa": "/əˈtætʃmənt/"
+      },
+      "report": "rapport",
+      "o'clock": {
+        "fr": "heures (pile)",
+        "ipa": "/əˈklɒk/"
+      },
+      "explained": "a expliqué",
+      "main": "principal",
+      "goal": "objectif, but",
+      "on track": "dans les temps",
+      "project": {
+        "fr": "projet",
+        "ipa": "/ˈprɒdʒekt/"
+      },
+      "brought up": "a abordé, a soulevé (bring up)",
+      "client": {
+        "fr": "client",
+        "ipa": "/ˈklaɪənt/"
+      },
+      "deadline": {
+        "fr": "date limite",
+        "ipa": "/ˈdedlaɪn/"
+      },
+      "moved": "déplacé",
+      "busy": {
+        "fr": "occupé",
+        "ipa": "/ˈbɪzi/"
+      },
+      "carefully": {
+        "fr": "attentivement",
+        "ipa": "/ˈkeəfəli/"
+      },
+      "agreed": "a accepté, était d'accord",
+      "delegate": {
+        "fr": "déléguer",
+        "ipa": "/ˈdeləɡeɪt/"
+      },
+      "keep me posted": "tiens-moi au courant",
+      "anything": "quelque chose, rien",
+      "changes": "change",
+      "took notes": "a pris des notes (take notes)",
+      "during": {
+        "fr": "pendant",
+        "ipa": "/ˈdjʊərɪŋ/"
+      },
+      "afterwards": {
+        "fr": "ensuite, après",
+        "ipa": "/ˈɑːftəwədz/"
+      },
+      "sat down": "s'est assise (sit down)",
+      "desk": "bureau (meuble)",
+      "prioritise": {
+        "fr": "hiérarchiser, donner la priorité à",
+        "ipa": "/praɪˈɒrətaɪz/"
+      },
+      "list": "liste",
+      "decided": {
+        "fr": "a décidé",
+        "ipa": "/dɪˈsaɪdɪd/"
+      },
+      "important": {
+        "fr": "important",
+        "ipa": "/ɪmˈpɔːtənt/"
+      },
+      "jobs": "tâches, travaux",
+      "reply": {
+        "fr": "répondre",
+        "ipa": "/rɪˈplaɪ/"
+      },
+      "listened": {
+        "fr": "a écouté",
+        "ipa": "/ˈlɪsnd/"
+      },
+      "work": "travail",
+      "everyone": "tout le monde",
+      "first": "d'abord, en premier"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What did Tom send on Monday morning?",
+        "options": [
+          "A report about the client",
+          "An email with the agenda",
+          "A list of jobs for Maya"
+        ],
+        "answer": 1,
+        "explanation": "« sent an email with the agenda » : il a envoyé un e-mail avec l'ordre du jour (et une pièce jointe)."
+      },
+      {
+        "type": "tf",
+        "q": "The client wants the deadline to be earlier.",
+        "answer": false,
+        "explanation": "Le client veut que la date limite soit repoussée à la semaine suivante (moved to next week)."
+      },
+      {
+        "type": "short",
+        "q": "What does Tom ask Maya to do?",
+        "answer": "He asks her to keep him posted if anything changes.",
+        "explanation": "« Please keep me posted if anything changes. »"
+      },
+      {
+        "type": "mcq",
+        "q": "What did Maya do after the meeting?",
+        "options": [
+          "She went home",
+          "She sent the report",
+          "She started to prioritise her list"
+        ],
+        "answer": 2,
+        "explanation": "Elle a fait un thé, s'est assise et a commencé à hiérarchiser sa liste."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Present simple ou present continuous ?",
+    "explanation_html": "<p><b>Present simple</b> = habitudes, faits, vérités générales : <i>She takes the bus every day.</i> Mots utiles : always, usually, often, every week.</p><p><b>Present continuous</b> (am/is/are + -ing) = ce qui se passe <b>en ce moment</b> ou une situation temporaire : <i>He is speaking to a client now. I'm working from home this week.</i> Mots utiles : now, at the moment, this week, today.</p><p>Pièges pour francophones : le français utilise le même présent pour les deux. Et les verbes d'état (know, like, want, need, understand) ne se mettent presque jamais en -ing : <i>I know</i>, pas <i>I'm knowing</i>. Aux questions et négations du present simple : do/does + verbe de base (<i>Do you work on Fridays?</i>).</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "She usually ______ (take) the bus to work.",
+        "answer": [
+          "takes"
+        ],
+        "explanation": "Habitude (usually) → present simple, 3e personne : takes."
+      },
+      {
+        "type": "fill",
+        "q": "Be quiet! The manager ______ (speak) on the phone.",
+        "answer": [
+          "is speaking",
+          "'s speaking"
+        ],
+        "explanation": "Action en cours, en ce moment → is speaking."
+      },
+      {
+        "type": "mcq",
+        "q": "Which sentence is correct?",
+        "options": [
+          "I'm knowing the answer.",
+          "I know the answer.",
+          "I am know the answer."
+        ],
+        "answer": 1,
+        "explanation": "Know est un verbe d'état : present simple, jamais en -ing."
+      },
+      {
+        "type": "fill",
+        "q": "______ you usually work on Fridays? (1 mot)",
+        "answer": [
+          "Do"
+        ],
+        "explanation": "Question au present simple : Do you...?"
+      },
+      {
+        "type": "fill",
+        "q": "Look! It ______ (rain) outside.",
+        "answer": [
+          "is raining",
+          "'s raining"
+        ],
+        "explanation": "Look! → action visible maintenant → present continuous."
+      },
+      {
+        "type": "fill",
+        "q": "He ______ (work) from home this week because the office is closed.",
+        "answer": [
+          "is working",
+          "'s working"
+        ],
+        "explanation": "Situation temporaire (this week) → present continuous."
+      }
+    ]
+  },
+  "production": {
+    "type": "translate",
+    "intro": "Traduis ces 4 phrases de réunion en anglais, puis compare avec le modèle. Attention : present simple ou continuous ?",
+    "items": [
+      {
+        "prompt": "Je t'envoie l'ordre du jour avec une pièce jointe.",
+        "model": "I'm sending you the agenda with an attachment."
+      },
+      {
+        "prompt": "Nous nous réunissons tous les lundis à dix heures.",
+        "model": "We meet every Monday at ten o'clock."
+      },
+      {
+        "prompt": "Peux-tu me tenir au courant si la date limite change ?",
+        "model": "Can you keep me posted if the deadline changes?"
+      },
+      {
+        "prompt": "Je ne peux pas déléguer ce travail en ce moment : j'ai trop à faire.",
+        "model": "I can't delegate this work at the moment: I'm very busy."
+      }
+    ]
+  }
+}
