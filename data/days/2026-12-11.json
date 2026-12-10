@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-11",
+  "title": "Chez le médecin et à la pharmacie ; l'accent de mot",
+  "theme": "Vie quotidienne : santé, médecin et pharmacie",
+  "pronunciation_focus": "Accent de mot (syllabe accentuée, -tion, nom/verbe)",
+  "review": {
+    "intro": "5 questions sur hier (réunions, present simple/continuous, /ɪ/ et /iː/) et 2 rappels de la séance du 8 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Que signifie « agenda » dans « Here is the agenda for the meeting » ?",
+        "options": ["Mon agenda personnel", "L'ordre du jour", "Le compte rendu"],
+        "answer": 1,
+        "explanation": "agenda = ordre du jour. Ton agenda personnel se dit diary ou planner."
+      },
+      {
+        "type": "fill",
+        "q": "Let's run ______ the main points before the client arrives.",
+        "answer": ["through"],
+        "explanation": "run through = passer en revue, répéter."
+      },
+      {
+        "type": "mcq",
+        "q": "Right now, Sara ______ a report in her office.",
+        "options": ["writes", "is writing", "write"],
+        "answer": 1,
+        "explanation": "Action en cours en ce moment (right now) → present continuous : is writing."
+      },
+      {
+        "type": "mcq",
+        "q": "Quel mot contient la voyelle LONGUE /iː/ ?",
+        "options": ["ship", "sit", "seat"],
+        "answer": 2,
+        "explanation": "seat /siːt/ est long ; ship /ʃɪp/ et sit /sɪt/ sont courts."
+      },
+      {
+        "type": "fill",
+        "q": "I ______ (not / know) the answer.",
+        "answer": ["don't know", "do not know"],
+        "explanation": "Know est un verbe d'état : present simple, négation avec don't."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 8 décembre) Comment se prononce la terminaison -ed dans « wanted » ?",
+        "options": ["/t/", "/d/", "/ɪd/"],
+        "answer": 2,
+        "explanation": "Après un son /t/ ou /d/, -ed se prononce /ɪd/ : wanted /ˈwɒntɪd/."
+      },
+      {
+        "type": "short",
+        "q": "(Rappel du 8 décembre) Dis en anglais : « Je te répondrai demain. » (avec get back to)",
+        "answer": "I'll get back to you tomorrow.",
+        "explanation": "get back to someone = répondre à quelqu'un plus tard. Décision/promesse spontanée → I'll."
+      }
+    ]
+  },
+  "vocab": [
+    {"word": "appointment", "ipa": "/əˈpɔɪntmənt/", "fr": "rendez-vous (médecin, administration)", "example": "I have a doctor's appointment at three o'clock.", "level": "courant"},
+    {"word": "prescription", "ipa": "/prɪˈskrɪpʃn/", "fr": "ordonnance", "example": "You need a prescription to buy this medicine.", "level": "courant"},
+    {"word": "pharmacy", "ipa": "/ˈfɑːməsi/", "fr": "pharmacie", "example": "The pharmacy is open until nine tonight.", "level": "courant"},
+    {"word": "symptom", "ipa": "/ˈsɪmptəm/", "fr": "symptôme", "example": "A cough and a fever are common symptoms of the flu.", "level": "courant"},
+    {"word": "check-up", "ipa": "/ˈtʃek ʌp/", "fr": "bilan de santé, contrôle", "example": "I go to the dentist for a check-up every year.", "level": "courant"},
+    {"word": "sore throat", "ipa": "/ˌsɔː ˈθrəʊt/", "fr": "mal de gorge", "example": "I woke up with a sore throat this morning.", "level": "courant"},
+    {"word": "under the weather", "ipa": "/ˌʌndə ðə ˈweðə/", "fr": "pas en forme, un peu malade", "example": "I'm feeling a bit under the weather today.", "level": "courant"},
+    {"word": "come down with", "ipa": "/ˌkʌm ˈdaʊn wɪð/", "fr": "attraper (une maladie)", "example": "Half the office has come down with a cold.", "level": "courant"},
+    {"word": "get over", "ipa": "/ˌget ˈəʊvə/", "fr": "se remettre de, surmonter", "example": "It took me a week to get over the flu.", "level": "courant"},
+    {"word": "side effect", "ipa": "/ˈsaɪd ɪˌfekt/", "fr": "effet secondaire", "example": "This medicine can have side effects, such as sleepiness.", "level": "courant"},
+    {"word": "allergic to", "ipa": "/əˈlɜːdʒɪk tuː/", "fr": "allergique à", "example": "I'm allergic to penicillin.", "level": "courant"},
+    {"word": "take it easy", "ipa": "/ˌteɪk ɪt ˈiːzi/", "fr": "y aller doucement, se reposer", "example": "The doctor told me to take it easy for a few days.", "level": "courant"},
+    {"word": "cut down on", "ipa": "/ˌkʌt ˈdaʊn ɒn/", "fr": "réduire (sa consommation de)", "example": "I'm trying to cut down on sugar.", "level": "courant"},
+    {"word": "chronic", "ipa": "/ˈkrɒnɪk/", "fr": "chronique", "example": "She suffers from chronic back pain.", "level": "avancé"},
+    {"word": "referral", "ipa": "/rɪˈfɜːrəl/", "fr": "lettre d'orientation (vers un spécialiste)", "example": "My GP gave me a referral to see a specialist.", "level": "avancé"},
+    {"word": "diagnosis", "ipa": "/ˌdaɪəɡˈnəʊsɪs/", "fr": "diagnostic", "example": "The doctor needs more tests before making a diagnosis.", "level": "avancé"},
+    {"word": "contagious", "ipa": "/kənˈteɪdʒəs/", "fr": "contagieux", "example": "Stay home while you're contagious.", "level": "avancé"},
+    {"word": "dosage", "ipa": "/ˈdəʊsɪdʒ/", "fr": "posologie, dose", "example": "Always follow the recommended dosage on the box.", "level": "avancé"},
+    {"word": "consultation", "ipa": "/ˌkɒnsəlˈteɪʃn/", "fr": "consultation", "example": "The first consultation lasts about twenty minutes.", "level": "avancé"},
+    {"word": "precaution", "ipa": "/prɪˈkɔːʃn/", "fr": "précaution", "example": "As a precaution, she wore a mask at work.", "level": "avancé"}
+  ],
+  "vocab_note": "Faux-ami : « medicine » désigne le médicament (ou la médecine) ; « drug » peut évoquer une drogue. « Pharmacy » ou « chemist » = pharmacie ; ne dis pas « drugstore » (américain).",
+  "pronunciation": {
+    "title": "L'accent de mot : où poser la force ?",
+    "explanation_html": "<p>En français, chaque mot est à peu près « plat » et l'accent tombe sur la <b>dernière syllabe</b> du groupe. En anglais, chaque mot a <b>une syllabe accentuée</b> qui est plus <b>forte, plus longue et plus haute</b>, alors que les autres sont courtes et souvent réduites (schwa /ə/). Si tu accentues la mauvaise syllabe, le mot devient difficile à reconnaître, même avec de bons sons.</p><ul><li>Mots en <b>-tion / -sion</b> : l'accent est sur la syllabe <b>juste avant</b> : pre<b>SCRIP</b>tion, medi<b>CA</b>tion, consul<b>TA</b>tion.</li><li>Mots en <b>-ic</b> : l'accent est sur la syllabe juste avant, sauf mots très courts : pho<b>TO</b>graphic, eco<b>NO</b>mic, <b>CHRO</b>nic (2 syllabes : accent sur la première).</li><li><b>Nom / verbe</b> : beaucoup de mots à 2 syllabes s'accentuent en <b>premier</b> comme noms et en <b>second</b> comme verbes : a <b>RE</b>cord, to re<b>CORD</b>.</li></ul><p>Astuce : frappe le rythme avec la main sur la syllabe forte, et prononce les autres très vite et faiblement.</p>",
+    "french_pitfall": "Accentuer la dernière syllabe par réflexe français : « prescripTION », « phaRMAcy », « diagNOsis » au lieu de preSCRIPtion, PHARmacy, diagNOsis. Résultat : le mot est mal compris.",
+    "pairs": [
+      {"a": "a record (nom)", "a_ipa": "/ˈrekɔːd/", "b": "to record (verbe)", "b_ipa": "/rɪˈkɔːd/"},
+      {"a": "a present (nom)", "a_ipa": "/ˈprezənt/", "b": "to present (verbe)", "b_ipa": "/prɪˈzent/"},
+      {"a": "an increase (nom)", "a_ipa": "/ˈɪnkriːs/", "b": "to increase (verbe)", "b_ipa": "/ɪnˈkriːs/"},
+      {"a": "a permit (nom)", "a_ipa": "/ˈpɜːmɪt/", "b": "to permit (verbe)", "b_ipa": "/pəˈmɪt/"}
+    ],
+    "words": [
+      {"word": "photograph", "ipa": "/ˈfəʊtəɡrɑːf/"},
+      {"word": "photographer", "ipa": "/fəˈtɒɡrəfə/"},
+      {"word": "photographic", "ipa": "/ˌfəʊtəˈɡræfɪk/"},
+      {"word": "medication", "ipa": "/ˌmedɪˈkeɪʃn/"}
+    ],
+    "sentences": [
+      {"text": "I need a prescription from the doctor.", "note": "preSCRIPtion, DOCtor : une syllabe forte par mot important."},
+      {"text": "Please record the meeting and send me the record.", "note": "to reCORD (verbe), the REcord (nom)."},
+      {"text": "The consultation about my medication is on Monday.", "note": "consulTAtion, mediCAtion : accent juste avant -tion."},
+      {"text": "There was an increase in sales, so we need to increase the budget.", "note": "an INcrease (nom), to inCREASE (verbe)."}
+    ],
+    "tongue_twister": {
+      "text": "The photographer took a photograph of the pharmacy's pharmacist.",
+      "tip": "Marque nettement PHO-to-graph / pho-TO-gra-pher et PHAR-ma-cy, en réduisant les syllabes faibles."
+    },
+    "protocol_html": "<p>1) Cherche chaque mot sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (version 🇬🇧) : le symbole ˈ précède la syllabe forte. 2) Répète en tapant du doigt sur la table à chaque syllabe forte. 3) Enregistre-toi avec ton téléphone en lisant les 4 phrases. 4) Compare avec l'audio du dictionnaire : ta syllabe forte est-elle plus longue et plus haute que les autres ? Variante américaine : même accent pour ces mots (sauf quelques exceptions comme <i>laboratory</i>).</p>"
+  },
+  "reading": {
+    "title": "A visit to the doctor",
+    "text": "Last week, Ben came down with a cold. On Monday he felt under the weather, and by Tuesday he had a sore throat and a high temperature. He called his GP and booked an appointment for the same afternoon.\n\nThe doctor asked about his symptoms and checked his throat. She also asked, \"Are you allergic to any medication?\" Ben said no. She did not think it was serious, but she wrote him a prescription for some tablets and explained the dosage: two tablets, three times a day.\n\nBen walked to the pharmacy on the corner and gave the prescription to the pharmacist. She told him about possible side effects and said, \"Drink plenty of water and take it easy.\" He went home, rested for three days and slowly got over his cold. By Friday he felt much better and went back to work.",
+    "glossary": {
+      "came down with": "a attrapé (come down with)",
+      "cold": "rhume",
+      "under the weather": "pas en forme",
+      "sore throat": "mal de gorge",
+      "high temperature": "forte fièvre, température élevée",
+      "temperature": {"fr": "température, fièvre", "ipa": "/ˈtemprətʃə/"},
+      "GP": {"fr": "médecin généraliste", "ipa": "/ˌdʒiː ˈpiː/", "en": "general practitioner"},
+      "called": "a appelé",
+      "booked": "a réservé, a pris (rendez-vous)",
+      "appointment": {"fr": "rendez-vous", "ipa": "/əˈpɔɪntmənt/"},
+      "afternoon": {"fr": "après-midi", "ipa": "/ˌɑːftəˈnuːn/"},
+      "doctor": "médecin",
+      "symptoms": {"fr": "symptômes", "ipa": "/ˈsɪmptəmz/"},
+      "checked": "a examiné, a vérifié",
+      "throat": {"fr": "gorge", "ipa": "/θrəʊt/"},
+      "allergic": {"fr": "allergique", "ipa": "/əˈlɜːdʒɪk/"},
+      "medication": {"fr": "médicament(s), traitement", "ipa": "/ˌmedɪˈkeɪʃn/"},
+      "serious": {"fr": "grave, sérieux", "ipa": "/ˈsɪəriəs/"},
+      "wrote": "a écrit (write)",
+      "prescription": {"fr": "ordonnance", "ipa": "/prɪˈskrɪpʃn/"},
+      "tablets": "comprimés",
+      "explained": "a expliqué",
+      "dosage": {"fr": "posologie", "ipa": "/ˈdəʊsɪdʒ/"},
+      "three times a day": "trois fois par jour",
+      "pharmacy": {"fr": "pharmacie", "ipa": "/ˈfɑːməsi/"},
+      "corner": "coin (de la rue)",
+      "pharmacist": {"fr": "pharmacien(ne)", "ipa": "/ˈfɑːməsɪst/"},
+      "possible": "possible",
+      "side effects": "effets secondaires",
+      "plenty of": "beaucoup de, plein de",
+      "take it easy": "va doucement, repose-toi",
+      "rested": "s'est reposé",
+      "slowly": "lentement, peu à peu",
+      "got over": "s'est remis de (get over)",
+      "went back to": "est retourné à (go back to)",
+      "felt": "s'est senti (feel)",
+      "much better": "beaucoup mieux",
+      "drink": "bois, boire",
+      "water": "eau"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "When did Ben book his appointment?",
+        "options": ["For the same afternoon", "For next week", "For Friday morning"],
+        "answer": 0,
+        "explanation": "« booked an appointment for the same afternoon » : pour l'après-midi même."
+      },
+      {
+        "type": "tf",
+        "q": "Ben is allergic to some medication.",
+        "answer": false,
+        "explanation": "La médecin demande s'il est allergique et Ben répond « no »."
+      },
+      {
+        "type": "short",
+        "q": "What did the pharmacist tell Ben to do?",
+        "answer": "She told him to drink plenty of water and take it easy.",
+        "explanation": "« Drink plenty of water and take it easy. » Elle lui a aussi parlé des effets secondaires."
+      },
+      {
+        "type": "mcq",
+        "q": "How many days did Ben rest at home?",
+        "options": ["One", "Three", "Five"],
+        "answer": 1,
+        "explanation": "« rested for three days »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Le past simple : actions terminées dans le passé",
+    "explanation_html": "<p><b>Past simple</b> = action <b>terminée</b> à un moment du passé, souvent avec un repère : <i>yesterday, last week, in 2020, two days ago</i>.</p><ul><li><b>Verbes réguliers</b> : verbe + -ed : <i>I called the doctor.</i></li><li><b>Verbes irréguliers</b> : forme à apprendre : go → went, come → came, have → had, write → wrote, see → saw.</li><li><b>Négation</b> : <i>did not (didn't)</i> + verbe de BASE : <i>She didn't go to work.</i> (pas « didn't went »).</li><li><b>Question</b> : <i>Did</i> + sujet + verbe de BASE : <i>Did you see the doctor?</i></li></ul><p>Piège : avec un repère de temps terminé (yesterday, last week), on n'emploie pas le present perfect comme en français (« J'ai vu le médecin hier » = <i>I saw the doctor yesterday</i>).</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "Yesterday I ______ (go) to the pharmacy.",
+        "answer": ["went"],
+        "explanation": "go est irrégulier : went."
+      },
+      {
+        "type": "fill",
+        "q": "She ______ (not / see) the doctor last week.",
+        "answer": ["didn't see", "did not see"],
+        "explanation": "Négation : didn't + verbe de base (see), pas « didn't saw »."
+      },
+      {
+        "type": "fill",
+        "q": "______ you call the clinic this morning? (1 mot)",
+        "answer": ["Did"],
+        "explanation": "Question au past simple : Did + sujet + verbe de base."
+      },
+      {
+        "type": "mcq",
+        "q": "Which sentence is correct?",
+        "options": ["He didn't went to work.", "He didn't go to work.", "He not went to work."],
+        "answer": 1,
+        "explanation": "Après didn't, on utilise le verbe de base : go."
+      },
+      {
+        "type": "fill",
+        "q": "Ben ______ (come) down with a cold last week.",
+        "answer": ["came"],
+        "explanation": "come est irrégulier : came."
+      },
+      {
+        "type": "fill",
+        "q": "We ______ (wait) for an hour at the clinic two days ago.",
+        "answer": ["waited"],
+        "explanation": "Verbe régulier : wait + -ed = waited (prononcé /ˈweɪtɪd/)."
+      }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Tu es malade et tu dois annuler un rendez-vous chez le médecin. Écris un court e-mail (3 à 5 phrases) à la clinique.",
+    "checklist": [
+      "Salue poliment et donne ton nom",
+      "Dis que tu as un rendez-vous et ne peux pas venir (et pourquoi)",
+      "Demande à reporter le rendez-vous (reschedule) à une autre date",
+      "Remercie et termine poliment"
+    ],
+    "items": [
+      {
+        "prompt": "E-mail à la clinique pour reporter ton rendez-vous du mardi",
+        "model": "Hello, my name is Alex Martin and I have an appointment with Dr Lee on Tuesday at 10 a.m. Unfortunately, I've come down with a cold and I'm feeling under the weather, so I can't come. Could we reschedule it for next week, please? Thank you very much for your help. Kind regards, Alex Martin"
+      }
+    ]
+  }
+}
