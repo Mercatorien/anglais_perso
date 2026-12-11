@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-12",
+  "title": "Expressions courantes de tous les jours ; le son /h/",
+  "theme": "Expressions idiomatiques courantes",
+  "pronunciation_focus": "Le son /h/ (h aspiré, h muet)",
+  "review": {
+    "intro": "5 questions sur hier (santé, past simple, accent de mot) et 2 rappels de la séance du 8 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Sur quelle syllabe tombe l'accent dans « prescription » ?",
+        "options": [
+          "pre-",
+          "-scrip-",
+          "-tion"
+        ],
+        "answer": 1,
+        "explanation": "Mots en -tion : accent juste avant → preSCRIPtion /prɪˈskrɪpʃn/."
+      },
+      {
+        "type": "fill",
+        "q": "I ______ (see) my GP last Monday.",
+        "answer": [
+          "saw"
+        ],
+        "explanation": "see est irrégulier : saw. « Last Monday » → past simple."
+      },
+      {
+        "type": "mcq",
+        "q": "« I'm feeling under the weather » signifie :",
+        "options": [
+          "Il pleut",
+          "Je ne suis pas en forme",
+          "Je suis en retard"
+        ],
+        "answer": 1,
+        "explanation": "under the weather = un peu malade, pas en forme."
+      },
+      {
+        "type": "tf",
+        "q": "« Did she went to the clinic? » est une phrase correcte.",
+        "answer": false,
+        "explanation": "Après did, le verbe reste à la base : Did she go to the clinic?"
+      },
+      {
+        "type": "mcq",
+        "q": "Dans « Please record the meeting » (verbe), où est l'accent ?",
+        "options": [
+          "REcord (1re syllabe)",
+          "reCORD (2e syllabe)"
+        ],
+        "answer": 1,
+        "explanation": "Verbe → reCORD /rɪˈkɔːd/ ; nom → a REcord /ˈrekɔːd/."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 8 décembre) Please hand ______ your form by Friday.",
+        "answer": [
+          "in"
+        ],
+        "explanation": "hand in = remettre, rendre (un document)."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 8 décembre) Comment se prononce -ed dans « asked » ?",
+        "options": [
+          "/t/",
+          "/d/",
+          "/ɪd/"
+        ],
+        "answer": 0,
+        "explanation": "Après un son sourd (/k/), -ed = /t/ : asked /ɑːskt/."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "hang on",
+      "ipa": "/ˌhæŋ ˈɒn/",
+      "fr": "attends un instant",
+      "example": "Hang on, I'll just check my diary.",
+      "level": "courant"
+    },
+    {
+      "word": "no worries",
+      "ipa": "/ˌnəʊ ˈwʌriz/",
+      "fr": "pas de souci",
+      "example": "\"Sorry I'm late.\" \"No worries, we've only just started.\"",
+      "level": "courant"
+    },
+    {
+      "word": "make sense",
+      "ipa": "/ˌmeɪk ˈsens/",
+      "fr": "avoir du sens, être logique",
+      "example": "Your plan makes sense to me.",
+      "level": "courant"
+    },
+    {
+      "word": "figure out",
+      "ipa": "/ˌfɪɡə ˈaʊt/",
+      "fr": "comprendre, trouver la solution",
+      "example": "I can't figure out how this app works.",
+      "level": "courant"
+    },
+    {
+      "word": "end up",
+      "ipa": "/ˌend ˈʌp/",
+      "fr": "finir par, se retrouver",
+      "example": "We missed the bus and ended up walking home.",
+      "level": "courant"
+    },
+    {
+      "word": "give it a go",
+      "ipa": "/ˌɡɪv ɪt ə ˈɡəʊ/",
+      "fr": "essayer, tenter le coup",
+      "example": "I've never tried surfing, but I'll give it a go.",
+      "level": "courant"
+    },
+    {
+      "word": "a piece of cake",
+      "ipa": "/ə ˌpiːs əv ˈkeɪk/",
+      "fr": "un jeu d'enfant",
+      "example": "The exam was a piece of cake.",
+      "level": "courant"
+    },
+    {
+      "word": "hit the road",
+      "ipa": "/ˌhɪt ðə ˈrəʊd/",
+      "fr": "se mettre en route, partir",
+      "example": "It's getting late, so we should hit the road.",
+      "level": "courant"
+    },
+    {
+      "word": "in a hurry",
+      "ipa": "/ɪn ə ˈhʌri/",
+      "fr": "pressé",
+      "example": "Sorry, I can't talk now. I'm in a hurry.",
+      "level": "courant"
+    },
+    {
+      "word": "keep an eye on",
+      "ipa": "/ˌkiːp ən ˈaɪ ɒn/",
+      "fr": "surveiller, garder un œil sur",
+      "example": "Could you keep an eye on my bag for a minute?",
+      "level": "courant"
+    },
+    {
+      "word": "make up your mind",
+      "ipa": "/ˌmeɪk ʌp jɔː ˈmaɪnd/",
+      "fr": "se décider",
+      "example": "You need to make up your mind by Friday.",
+      "level": "courant"
+    },
+    {
+      "word": "by the way",
+      "ipa": "/ˌbaɪ ðə ˈweɪ/",
+      "fr": "au fait, à propos",
+      "example": "By the way, did you get my email?",
+      "level": "courant"
+    },
+    {
+      "word": "give someone a hand",
+      "ipa": "/ˌɡɪv sʌmwʌn ə ˈhænd/",
+      "fr": "donner un coup de main à quelqu'un",
+      "example": "Can you give me a hand with these boxes?",
+      "level": "courant"
+    },
+    {
+      "word": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "fr": "réticent, peu enclin",
+      "example": "He was reluctant to share his opinion in the meeting.",
+      "level": "avancé"
+    },
+    {
+      "word": "straightforward",
+      "ipa": "/ˌstreɪtˈfɔːwəd/",
+      "fr": "simple, sans complication",
+      "example": "The application process is quite straightforward.",
+      "level": "avancé"
+    },
+    {
+      "word": "overwhelmed",
+      "ipa": "/ˌəʊvəˈwelmd/",
+      "fr": "submergé, dépassé",
+      "example": "I feel overwhelmed by all the emails in my inbox.",
+      "level": "avancé"
+    },
+    {
+      "word": "inevitable",
+      "ipa": "/ɪnˈevɪtəbl/",
+      "fr": "inévitable",
+      "example": "Some delays are inevitable on a big project.",
+      "level": "avancé"
+    },
+    {
+      "word": "genuine",
+      "ipa": "/ˈdʒenjuɪn/",
+      "fr": "sincère, authentique",
+      "example": "She showed genuine interest in the job.",
+      "level": "avancé"
+    },
+    {
+      "word": "hesitate",
+      "ipa": "/ˈhezɪteɪt/",
+      "fr": "hésiter",
+      "example": "Don't hesitate to call me if you have any questions.",
+      "level": "avancé"
+    },
+    {
+      "word": "overlook",
+      "ipa": "/ˌəʊvəˈlʊk/",
+      "fr": "négliger, ne pas remarquer",
+      "example": "It's easy to overlook a small mistake in a long document.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Piège : « I'm in a hurry » = je suis pressé ; ne dis pas « I'm pressed ». Et « no worries » est très courant à l'oral, mais reste informel à l'écrit.",
+  "pronunciation": {
+    "title": "Le son /h/ : le souffle de « hello »",
+    "explanation_html": "<p>Le français a perdu le /h/ : dans « homme » ou « hôtel », le h ne se prononce pas. En anglais, /h/ est un <b>vrai son</b> : un simple <b>souffle d'air</b> sorti de la gorge, la bouche déjà en position pour la voyelle suivante.</p><ul><li>Imagine que tu <b>souffles sur ta main</b> ou que tu fais de la buée sur une vitre : « hhh-air ».</li><li>La langue, les lèvres et la mâchoire <b>ne bougent pas</b> : seul l'air passe, sans vibration de la voix.</li><li>Garde le souffle <b>léger</b> : ne racle pas la gorge (ce n'est pas le « ch » allemand ou espagnol).</li></ul><p><b>Attention</b> : certains mots gardent un h muet : <i>hour, honest, honour, heir</i>. On dit <i>an hour</i> /ən ˈaʊə/. Et dans les mots courants comme <i>him, her, have, his</i>, le h disparaît souvent dans le discours rapide (« I saw 'im »).</p>",
+    "french_pitfall": "Supprimer le h : « 'air » pour hair, « 'otel » pour hotel, « 'appy » pour happy. Résultat : hair devient air, heart devient art. Inversement, ne prononce pas le h de hour ou honest.",
+    "pairs": [
+      {
+        "a": "hair",
+        "a_ipa": "/heə/",
+        "b": "air",
+        "b_ipa": "/eə/"
+      },
+      {
+        "a": "hat",
+        "a_ipa": "/hæt/",
+        "b": "at",
+        "b_ipa": "/æt/"
+      },
+      {
+        "a": "heart",
+        "a_ipa": "/hɑːt/",
+        "b": "art",
+        "b_ipa": "/ɑːt/"
+      },
+      {
+        "a": "hall",
+        "a_ipa": "/hɔːl/",
+        "b": "all",
+        "b_ipa": "/ɔːl/"
+      },
+      {
+        "a": "high",
+        "a_ipa": "/haɪ/",
+        "b": "eye",
+        "b_ipa": "/aɪ/"
+      },
+      {
+        "a": "hold",
+        "a_ipa": "/həʊld/",
+        "b": "old",
+        "b_ipa": "/əʊld/"
+      },
+      {
+        "a": "hear",
+        "a_ipa": "/hɪə/",
+        "b": "ear",
+        "b_ipa": "/ɪə/"
+      }
+    ],
+    "words": [
+      {
+        "word": "hotel",
+        "ipa": "/həʊˈtel/"
+      },
+      {
+        "word": "behind",
+        "ipa": "/bɪˈhaɪnd/"
+      },
+      {
+        "word": "hour (h muet)",
+        "ipa": "/ˈaʊə/"
+      },
+      {
+        "word": "honest (h muet)",
+        "ipa": "/ˈɒnɪst/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "Hang on, I'll help him with his homework.",
+        "note": "Le h de Hang, help, homework est soufflé ; dans « him » et « his » il peut s'alléger."
+      },
+      {
+        "text": "Harry hid his hat behind the house.",
+        "note": "Six h : souffle léger, sans bruit de gorge."
+      },
+      {
+        "text": "The hotel is an hour away, so let's hit the road.",
+        "note": "Hotel et hit : /h/ soufflé. « An hour » : h muet, donc « an »."
+      },
+      {
+        "text": "Have you heard? Helen's husband is happy in his new home.",
+        "note": "Variante américaine : « home » /hoʊm/ ; le /h/ reste le même."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Henry's happy hens hide behind his huge hedge.",
+      "tip": "Ne force pas : un souffle court et doux à chaque h, sans ralentir."
+    },
+    "protocol_html": "<p>1) Place la main devant ta bouche et dis « hair » : tu dois sentir un souffle chaud, puis « air » : presque aucun souffle. 2) Cherche <b>hair</b> / <b>air</b> et <b>heart</b> / <b>art</b> sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> et écoute les deux versions. 3) Enregistre-toi avec ton téléphone en lisant les 4 phrases. 4) Compare : entends-tu clairement la différence entre tes paires ? Le h de « hotel » est-il présent ?</p>"
+  },
+  "reading": {
+    "title": "A day out on the trail",
+    "text": "Last Saturday, Maya and her friend Tom wanted to go hiking. At first, Maya was reluctant because she was tired, but Tom said, \"Come on, give it a go!\" She made up her mind and agreed.\n\nPlanning the trip was straightforward. By the way, Tom had forgotten the map, so they had to figure out the route on his phone. \"Hang on,\" said Maya, \"this doesn't make sense. The path ends at a river.\" They kept an eye on the signs and found another trail.\n\nAt the top, they felt a genuine sense of achievement. \"Was it hard?\" asked Tom. \"It was a piece of cake,\" Maya joked, although her legs were sore. When it started to get dark, they decided to hit the road. They ended up getting home late, but they were happy. \"No worries,\" said Tom, \"we'll hike again next month.\"",
+    "glossary": {
+      "hiking": {
+        "fr": "randonnée (à pied)",
+        "ipa": "/ˈhaɪkɪŋ/"
+      },
+      "hike": {
+        "fr": "faire une randonnée",
+        "ipa": "/haɪk/"
+      },
+      "reluctant": {
+        "fr": "réticente, peu enthousiaste",
+        "ipa": "/rɪˈlʌktənt/"
+      },
+      "tired": {
+        "fr": "fatiguée",
+        "ipa": "/ˈtaɪəd/"
+      },
+      "Come on": "allez, vas-y",
+      "give it a go": "tente le coup, essaie",
+      "made up her mind": "s'est décidée (make up your mind)",
+      "agreed": "a accepté, est tombée d'accord",
+      "planning": "préparer, planifier",
+      "trip": "sortie, voyage",
+      "straightforward": {
+        "fr": "simple, sans complication",
+        "ipa": "/ˌstreɪtˈfɔːwəd/"
+      },
+      "By the way": "au fait",
+      "forgotten": "oublié (forget)",
+      "map": "carte",
+      "figure out": "trouver, comprendre",
+      "route": {
+        "fr": "itinéraire",
+        "ipa": "/ruːt/"
+      },
+      "Hang on": "attends un instant",
+      "make sense": "avoir du sens",
+      "doesn't make sense": "n'a pas de sens, n'est pas logique",
+      "path": {
+        "fr": "sentier, chemin",
+        "ipa": "/pɑːθ/"
+      },
+      "river": {
+        "fr": "rivière",
+        "ipa": "/ˈrɪvə/"
+      },
+      "kept an eye on": "a surveillé (keep an eye on)",
+      "signs": "panneaux",
+      "found": "ont trouvé (find)",
+      "trail": {
+        "fr": "sentier de randonnée",
+        "ipa": "/treɪl/"
+      },
+      "top": "sommet",
+      "felt": "ont ressenti (feel)",
+      "genuine": {
+        "fr": "sincère, réel",
+        "ipa": "/ˈdʒenjuɪn/"
+      },
+      "sense of achievement": "sentiment d'accomplissement",
+      "achievement": {
+        "fr": "réussite, accomplissement",
+        "ipa": "/əˈtʃiːvmənt/"
+      },
+      "a piece of cake": "un jeu d'enfant",
+      "joked": "a plaisanté",
+      "although": {
+        "fr": "bien que",
+        "ipa": "/ɔːlˈðəʊ/"
+      },
+      "sore": "endolories, douloureuses",
+      "legs": "jambes",
+      "get dark": "tomber (la nuit), faire sombre",
+      "decided": "ont décidé",
+      "hit the road": "se mettre en route",
+      "ended up": "ont fini par (end up)",
+      "late": "tard",
+      "No worries": "pas de souci",
+      "month": {
+        "fr": "mois",
+        "ipa": "/mʌnθ/"
+      },
+      "next month": "le mois prochain"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why was Maya reluctant at first?",
+        "options": [
+          "She was tired",
+          "She had no map",
+          "She didn't like Tom"
+        ],
+        "answer": 0,
+        "explanation": "« Maya was reluctant because she was tired »."
+      },
+      {
+        "type": "tf",
+        "q": "Tom remembered to bring the map.",
+        "answer": false,
+        "explanation": "Tom had forgotten the map, so they used his phone."
+      },
+      {
+        "type": "short",
+        "q": "What did Maya notice about the path?",
+        "answer": "It ended at a river, so it didn't make sense.",
+        "explanation": "« this doesn't make sense. The path ends at a river. » Ils ont alors suivi les panneaux."
+      },
+      {
+        "type": "mcq",
+        "q": "What does Maya mean by « It was a piece of cake »?",
+        "options": [
+          "It was very easy",
+          "It was very sweet",
+          "It was very short"
+        ],
+        "answer": 0,
+        "explanation": "a piece of cake = un jeu d'enfant, très facile (même si ses jambes étaient endolories, elle plaisante)."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Le present perfect : for, since, ever, never, just, already, yet",
+    "explanation_html": "<p><b>Present perfect</b> = <i>have / has</i> + participe passé (<i>lived, worked, been, seen</i>). On l'utilise quand le passé a un <b>lien avec le présent</b> : durée jusqu'à maintenant, expérience de vie, résultat récent.</p><ul><li><b>for</b> + durée : <i>I've lived here <b>for</b> three years.</i> (≠ français « depuis »)</li><li><b>since</b> + point de départ : <i>I've worked here <b>since</b> 2022.</i></li><li><b>ever / never</b> (expérience) : <i>Have you ever tried sushi?</i> / <i>I've never been to Wellington.</i></li><li><b>just / already / yet</b> : <i>She has just left. I've already eaten. Have you finished yet?</i> (yet : questions et négations)</li></ul><p><b>Piège</b> : avec un repère de temps terminé (<i>yesterday, last week, in 2020</i>), on utilise le <b>past simple</b>, pas le present perfect : <i>I saw him yesterday.</i></p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "I ______ (live) in Auckland for three years.",
+        "answer": [
+          "have lived",
+          "'ve lived"
+        ],
+        "explanation": "Durée jusqu'à maintenant → present perfect : have lived."
+      },
+      {
+        "type": "fill",
+        "q": "She ______ (not / finish) the report yet.",
+        "answer": [
+          "hasn't finished",
+          "has not finished"
+        ],
+        "explanation": "she → has ; négation : hasn't finished."
+      },
+      {
+        "type": "mcq",
+        "q": "We have worked here ______ 2022.",
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "answer": 1,
+        "explanation": "2022 est un point de départ → since. (for + durée : for two years)"
+      },
+      {
+        "type": "fill",
+        "q": "______ you ever tried sushi? (1 mot)",
+        "answer": [
+          "Have"
+        ],
+        "explanation": "Question d'expérience : Have you ever + participe passé ?"
+      },
+      {
+        "type": "mcq",
+        "q": "Which sentence is correct?",
+        "options": [
+          "I have seen him yesterday.",
+          "I saw him yesterday.",
+          "I have saw him yesterday."
+        ],
+        "answer": 1,
+        "explanation": "« Yesterday » est un repère terminé → past simple : I saw him."
+      },
+      {
+        "type": "fill",
+        "q": "He has just ______ (arrive).",
+        "answer": [
+          "arrived"
+        ],
+        "explanation": "Participe passé régulier : arrived."
+      }
+    ]
+  },
+  "production": {
+    "type": "speak",
+    "intro": "Enregistre-toi avec ton téléphone pendant environ 45 secondes. Raconte la dernière fois que tu as essayé quelque chose de nouveau (un sport, un plat, une activité). Utilise au moins 3 expressions du jour (give it a go, end up, figure out, hesitate…). Ensuite, réécoute-toi : entends-tu bien le /h/ ?",
+    "seconds": 45,
+    "items": [
+      {
+        "prompt": "Parle de la dernière fois que tu as essayé quelque chose de nouveau.",
+        "model": "Last month, I decided to give rock climbing a go. At first I was reluctant because I'm afraid of heights, but my friend said it would be a piece of cake. I ended up really enjoying it. We had to figure out the best route to the top, and I was happy when I got there. By the end of the day, I had made up my mind: I want to go again. If you hesitate, you never try new things."
+      }
+    ]
+  }
+}
