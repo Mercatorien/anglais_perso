@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-13",
+  "title": "À la banque et dans les démarches ; les sons /ʃ/, /tʃ/ et /dʒ/",
+  "theme": "Vie quotidienne : banque, argent et démarches",
+  "pronunciation_focus": "/ʃ/ (she), /tʃ/ (cheque) et /dʒ/ (judge)",
+  "review": {
+    "intro": "5 questions sur hier (expressions courantes, /h/, present perfect) et 2 rappels de la séance du 8 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Dans quel mot le h se prononce-t-il (/h/) ?",
+        "options": [
+          "hour",
+          "honest",
+          "hotel"
+        ],
+        "answer": 2,
+        "explanation": "hotel /həʊˈtel/ : h soufflé. Dans hour et honest, le h est muet."
+      },
+      {
+        "type": "fill",
+        "q": "I've lived in this city ______ five years.",
+        "answer": [
+          "for"
+        ],
+        "explanation": "for + durée (five years) ; since + point de départ."
+      },
+      {
+        "type": "tf",
+        "q": "« I've worked here since three years » est correct.",
+        "answer": false,
+        "explanation": "Trois ans est une durée : I've worked here for three years."
+      },
+      {
+        "type": "mcq",
+        "q": "« Hang on » signifie :",
+        "options": [
+          "Attends un instant",
+          "Raccroche",
+          "Dépêche-toi"
+        ],
+        "answer": 0,
+        "explanation": "Hang on = attends un instant (informel)."
+      },
+      {
+        "type": "fill",
+        "q": "Your explanation doesn't make ______.",
+        "answer": [
+          "sense"
+        ],
+        "explanation": "make sense = avoir du sens, être logique."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 8 décembre) I'm looking forward ______ meeting the team.",
+        "answer": [
+          "to"
+        ],
+        "explanation": "look forward to + verbe en -ing ou nom."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 8 décembre) « They turned down my offer » signifie :",
+        "options": [
+          "Ils ont accepté mon offre",
+          "Ils ont refusé mon offre",
+          "Ils ont baissé mon offre"
+        ],
+        "answer": 1,
+        "explanation": "turn down = refuser (une offre, une invitation)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "bank account",
+      "ipa": "/ˌbæŋk əˈkaʊnt/",
+      "fr": "compte bancaire",
+      "example": "I need to open a bank account this week.",
+      "level": "courant"
+    },
+    {
+      "word": "cash",
+      "ipa": "/kæʃ/",
+      "fr": "argent liquide",
+      "example": "Do you take cash, or only cards?",
+      "level": "courant"
+    },
+    {
+      "word": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "fr": "reçu, ticket de caisse",
+      "example": "Keep the receipt in case you want to return it.",
+      "level": "courant"
+    },
+    {
+      "word": "fee",
+      "ipa": "/fiː/",
+      "fr": "frais, tarif",
+      "example": "There is a small monthly fee for this account.",
+      "level": "courant"
+    },
+    {
+      "word": "queue",
+      "ipa": "/kjuː/",
+      "fr": "file d'attente ; faire la queue",
+      "example": "We had to queue for twenty minutes at the post office.",
+      "level": "courant"
+    },
+    {
+      "word": "bill",
+      "ipa": "/bɪl/",
+      "fr": "facture ; addition",
+      "example": "The electricity bill arrives every two months.",
+      "level": "courant"
+    },
+    {
+      "word": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "fr": "remboursement",
+      "example": "I asked for a refund because the jacket was too small.",
+      "level": "courant"
+    },
+    {
+      "word": "opening hours",
+      "ipa": "/ˈəʊpnɪŋ ˌaʊəz/",
+      "fr": "horaires d'ouverture",
+      "example": "What are the bank's opening hours on Saturday?",
+      "level": "courant"
+    },
+    {
+      "word": "sign up for",
+      "ipa": "/ˌsaɪn ˈʌp fə/",
+      "fr": "s'inscrire à",
+      "example": "I signed up for online banking yesterday.",
+      "level": "courant"
+    },
+    {
+      "word": "top up",
+      "ipa": "/ˌtɒp ˈʌp/",
+      "fr": "recharger, compléter",
+      "example": "I need to top up my phone before I leave.",
+      "level": "courant"
+    },
+    {
+      "word": "in advance",
+      "ipa": "/ɪn ədˈvɑːns/",
+      "fr": "à l'avance",
+      "example": "It's cheaper if you book your ticket in advance.",
+      "level": "courant"
+    },
+    {
+      "word": "keep track of",
+      "ipa": "/ˌkiːp ˈtræk əv/",
+      "fr": "suivre, garder le fil de",
+      "example": "I use an app to keep track of my spending.",
+      "level": "courant"
+    },
+    {
+      "word": "pay off",
+      "ipa": "/ˌpeɪ ˈɒf/",
+      "fr": "rembourser entièrement (une dette)",
+      "example": "She finally paid off her student loan.",
+      "level": "courant"
+    },
+    {
+      "word": "withdraw",
+      "ipa": "/wɪðˈdrɔː/",
+      "fr": "retirer (de l'argent)",
+      "example": "You can withdraw up to 500 dollars a day.",
+      "level": "avancé"
+    },
+    {
+      "word": "transaction",
+      "ipa": "/trænˈzækʃn/",
+      "fr": "opération, transaction",
+      "example": "Every transaction appears in the app straight away.",
+      "level": "avancé"
+    },
+    {
+      "word": "eligible",
+      "ipa": "/ˈelɪdʒəbl/",
+      "fr": "admissible, qui a le droit de",
+      "example": "You are eligible for a refund within 30 days.",
+      "level": "avancé"
+    },
+    {
+      "word": "overdraft",
+      "ipa": "/ˈəʊvədrɑːft/",
+      "fr": "découvert bancaire",
+      "example": "The bank charges interest if you go into overdraft.",
+      "level": "avancé"
+    },
+    {
+      "word": "verify",
+      "ipa": "/ˈverɪfaɪ/",
+      "fr": "vérifier, confirmer",
+      "example": "We need to verify your identity before we continue.",
+      "level": "avancé"
+    },
+    {
+      "word": "penalty",
+      "ipa": "/ˈpenəlti/",
+      "fr": "pénalité, amende",
+      "example": "There is a penalty if you pay the bill late.",
+      "level": "avancé"
+    },
+    {
+      "word": "mandatory",
+      "ipa": "/ˈmændətəri/",
+      "fr": "obligatoire",
+      "example": "Photo ID is mandatory to open an account.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Piège : « queue » se prononce /kjuː/ (comme la lettre Q) et « cheque » /tʃek/ ; « a cheque » (britannique) = « a check » (américain). Attention aussi : « bill » = facture ou addition, pas un billet (un billet = a note / a banknote).",
+  "pronunciation": {
+    "title": "Les sons /ʃ/, /tʃ/ et /dʒ/ : she, cheque, judge",
+    "explanation_html": "<p>Le français a <b>/ʃ/</b> (chat) et <b>/ʒ/</b> (je), mais pas vraiment <b>/tʃ/</b> ni <b>/dʒ/</b>. Ce sont des sons « doubles » : un petit arrêt, puis un frottement.</p><ul><li><b>/ʃ/</b> (she, cash, machine) : comme « ch » en français, mais lèvres un peu avancées et arrondies, souffle continu.</li><li><b>/tʃ/</b> (cheque, watch, change) : place d'abord la langue contre le palais derrière les dents du haut, comme pour un « t », puis relâche en <b>/ʃ/</b> : « t-ch » en un seul geste rapide. Pense à « tchèque » ou « tchao ».</li><li><b>/dʒ/</b> (judge, manager, age) : même position, mais avec la voix : « d-j » comme dans « djembé ». Ce n'est <b>pas</b> le /ʒ/ français de « je » seul : il y a un « d » au début.</li></ul><p>Astuce : <b>/ʃ/</b> se prolonge (shhh), alors que <b>/tʃ/</b> et <b>/dʒ/</b> sont brefs et « explosifs ». À la fin d'un mot, ne rajoute pas de « e » : watch /wɒtʃ/, age /eɪdʒ/.</p>",
+    "french_pitfall": "Dire /ʃ/ partout : « sheap » pour cheap, « shair » pour chair, ou prononcer le /dʒ/ de judge comme le /ʒ/ français (« je »). Autre piège : dire « âge » /ɑʒ/ au lieu de /eɪdʒ/.",
+    "pairs": [
+      {
+        "a": "ship",
+        "a_ipa": "/ʃɪp/",
+        "b": "chip",
+        "b_ipa": "/tʃɪp/"
+      },
+      {
+        "a": "share",
+        "a_ipa": "/ʃeə/",
+        "b": "chair",
+        "b_ipa": "/tʃeə/"
+      },
+      {
+        "a": "wash",
+        "a_ipa": "/wɒʃ/",
+        "b": "watch",
+        "b_ipa": "/wɒtʃ/"
+      },
+      {
+        "a": "cash",
+        "a_ipa": "/kæʃ/",
+        "b": "catch",
+        "b_ipa": "/kætʃ/"
+      },
+      {
+        "a": "cheap",
+        "a_ipa": "/tʃiːp/",
+        "b": "jeep",
+        "b_ipa": "/dʒiːp/"
+      },
+      {
+        "a": "choke",
+        "a_ipa": "/tʃəʊk/",
+        "b": "joke",
+        "b_ipa": "/dʒəʊk/"
+      },
+      {
+        "a": "batch",
+        "a_ipa": "/bætʃ/",
+        "b": "badge",
+        "b_ipa": "/bædʒ/"
+      }
+    ],
+    "words": [
+      {
+        "word": "cheque",
+        "ipa": "/tʃek/"
+      },
+      {
+        "word": "manager",
+        "ipa": "/ˈmænɪdʒə/"
+      },
+      {
+        "word": "machine",
+        "ipa": "/məˈʃiːn/"
+      },
+      {
+        "word": "mortgage",
+        "ipa": "/ˈmɔːɡɪdʒ/ (le t est muet)"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "I'd like to cash this cheque, please.",
+        "note": "cash /kæʃ/ avec /ʃ/ ; cheque /tʃek/ avec /tʃ/."
+      },
+      {
+        "text": "The bank charges a fee for each foreign transaction.",
+        "note": "charges /ˈtʃɑːdʒɪz/ : /tʃ/ au début, /dʒ/ au milieu ; transaction /ʃn/."
+      },
+      {
+        "text": "The manager checked the machine and changed my account details.",
+        "note": "manager /dʒ/ ; checked /tʃ/ ; machine /ʃ/ ; changed /tʃ/ + /dʒ/."
+      },
+      {
+        "text": "Just wait in the short queue, and a cashier will help you.",
+        "note": "Just /dʒ/ ; short /ʃ/ ; cashier /kæˈʃɪə/ (américain /kæˈʃɪr/)."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Charlie and Jessica shared cheap chips on a chilly beach.",
+      "tip": "Commence lentement en marquant la différence /ʃ/ (shared) et /tʃ/ (Charlie, cheap, chips, chilly, beach), puis accélère."
+    },
+    "protocol_html": "<p>1) Prononce « ship » en prolongeant le son (shhh), puis « chip » avec un petit « t » devant : sens-tu la langue toucher le palais ? 2) Cherche <b>ship / chip</b>, <b>cheap / jeep</b> et <b>cheque</b> sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> et écoute chaque mot. 3) Enregistre-toi avec ton téléphone en lisant les 4 phrases. 4) Compare : distingues-tu bien /ʃ/, /tʃ/ et /dʒ/ ? Ton « judge » commence-t-il par un « d » ?</p>"
+  },
+  "reading": {
+    "title": "Opening a bank account",
+    "text": "Last week, Jun moved to Wellington for a new job. His first task was to open a bank account, so he went to a branch near his office. He had to queue for ten minutes, which was frustrating, but the manager was friendly.\n\n\"You'll need proof of address and photo ID,\" she explained. \"Photo ID is mandatory, and we also have to verify your details before we set up the account.\" Jun filled out the form and signed it. The manager told him there was no monthly fee, and that he could withdraw cash from any machine. She also advised him to keep every receipt and to keep track of his spending in the app.\n\nJun was pleased. \"When will I get my debit card?\" he asked. \"It should arrive in five working days,\" she said. Before he left, he signed up for online banking and checked his balance on his phone.",
+    "glossary": {
+      "moved": "a déménagé (move)",
+      "task": "tâche",
+      "branch": {
+        "fr": "agence (bancaire)",
+        "ipa": "/brɑːntʃ/"
+      },
+      "queue": {
+        "fr": "faire la queue",
+        "ipa": "/kjuː/"
+      },
+      "frustrating": {
+        "fr": "frustrant, agaçant",
+        "ipa": "/frʌˈstreɪtɪŋ/"
+      },
+      "manager": {
+        "fr": "directeur, responsable",
+        "ipa": "/ˈmænɪdʒə/"
+      },
+      "friendly": "aimable, sympathique",
+      "You'll": "tu auras (you will)",
+      "proof of address": "justificatif de domicile",
+      "proof": {
+        "fr": "preuve, justificatif",
+        "ipa": "/pruːf/"
+      },
+      "photo ID": {
+        "fr": "pièce d'identité avec photo",
+        "ipa": "/ˌfəʊtəʊ aɪ ˈdiː/"
+      },
+      "explained": "a expliqué",
+      "mandatory": {
+        "fr": "obligatoire",
+        "ipa": "/ˈmændətəri/"
+      },
+      "verify": {
+        "fr": "vérifier",
+        "ipa": "/ˈverɪfaɪ/"
+      },
+      "details": "coordonnées, informations",
+      "set up": "ouvrir, mettre en place",
+      "filled out": "a rempli (fill out)",
+      "form": "formulaire",
+      "signed": {
+        "fr": "a signé",
+        "ipa": "/saɪnd/"
+      },
+      "monthly": {
+        "fr": "mensuel",
+        "ipa": "/ˈmʌnθli/"
+      },
+      "fee": "frais, tarif",
+      "withdraw": {
+        "fr": "retirer",
+        "ipa": "/wɪðˈdrɔː/"
+      },
+      "cash": {
+        "fr": "argent liquide",
+        "ipa": "/kæʃ/"
+      },
+      "machine": {
+        "fr": "distributeur, machine",
+        "ipa": "/məˈʃiːn/"
+      },
+      "receipt": {
+        "fr": "reçu, ticket",
+        "ipa": "/rɪˈsiːt/"
+      },
+      "keep track of": "suivre, garder le fil de",
+      "spending": "dépenses",
+      "advised": "a conseillé",
+      "pleased": "content, satisfait",
+      "debit card": "carte de débit, carte bancaire",
+      "arrive": "arriver",
+      "working days": "jours ouvrés",
+      "signed up for": "s'est inscrit à (sign up for)",
+      "online banking": "banque en ligne",
+      "balance": {
+        "fr": "solde",
+        "ipa": "/ˈbæləns/"
+      },
+      "checked": "a vérifié"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Why was Jun frustrated?",
+        "options": [
+          "He forgot his ID",
+          "He had to queue for ten minutes",
+          "The manager was rude"
+        ],
+        "answer": 1,
+        "explanation": "« He had to queue for ten minutes, which was frustrating »."
+      },
+      {
+        "type": "tf",
+        "q": "There is a monthly fee for the account.",
+        "answer": false,
+        "explanation": "« There was no monthly fee »."
+      },
+      {
+        "type": "short",
+        "q": "What do you need to open an account at this bank?",
+        "answer": "Proof of address and photo ID.",
+        "explanation": "« You'll need proof of address and photo ID »."
+      },
+      {
+        "type": "mcq",
+        "q": "How long will the debit card take to arrive?",
+        "options": [
+          "One day",
+          "Five working days",
+          "One month"
+        ],
+        "answer": 1,
+        "explanation": "« It should arrive in five working days »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Le futur : will ou be going to",
+    "explanation_html": "<p>Deux formes courantes pour parler du futur :</p><ul><li><b>will</b> + base verbale : décision prise <b>sur le moment</b>, promesse, offre, prédiction d'opinion : <i>I'll help you. I think it will be fine.</i></li><li><b>be going to</b> + base verbale : <b>projet déjà décidé</b> ou prédiction basée sur ce qu'on voit : <i>We're going to move next month. Look at the clouds: it's going to rain.</i></li></ul><p>Après <i>will</i>, jamais de <i>to</i> : <i>I will call you</i> (pas « I will to call »). Forme courte : <i>I'll</i>. Négation : <i>won't</i>. Question : <i>Are you going to apply? Will you help me?</i></p>",
+    "exercises": [
+      {
+        "type": "mcq",
+        "q": "Look at those dark clouds! It ______ rain.",
+        "options": [
+          "will",
+          "is going to",
+          "goes to"
+        ],
+        "answer": 1,
+        "explanation": "Prédiction basée sur ce qu'on voit → is going to."
+      },
+      {
+        "type": "fill",
+        "q": "I forgot my wallet. — Don't worry, I ______ (pay) for the coffee.",
+        "answer": [
+          "will pay",
+          "'ll pay"
+        ],
+        "explanation": "Offre spontanée → will."
+      },
+      {
+        "type": "fill",
+        "q": "We've signed the lease, so we ______ (move) to Auckland next month.",
+        "answer": [
+          "are going to move",
+          "'re going to move"
+        ],
+        "explanation": "Projet déjà décidé → be going to."
+      },
+      {
+        "type": "mcq",
+        "q": "The phone is ringing. — I ______ get it.",
+        "options": [
+          "will",
+          "am going to",
+          "am"
+        ],
+        "answer": 0,
+        "explanation": "Décision sur le moment → I'll get it."
+      },
+      {
+        "type": "fill",
+        "q": "______ you going to open an account this week? (1 mot)",
+        "answer": [
+          "Are"
+        ],
+        "explanation": "Question avec be going to : Are you going to + verbe ?"
+      },
+      {
+        "type": "mcq",
+        "q": "Which sentence is correct?",
+        "options": [
+          "I will to call you tomorrow.",
+          "I will call you tomorrow.",
+          "I will calling you tomorrow."
+        ],
+        "answer": 1,
+        "explanation": "Après will : verbe à la base, sans to."
+      }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Écris un court e-mail (3 à 5 phrases) à une banque pour demander des informations sur l'ouverture d'un compte. Relis-le à voix haute pour t'entraîner à /ʃ/, /tʃ/ et /dʒ/.",
+    "checklist": [
+      "Dis qui tu es et pourquoi tu écris",
+      "Demande quels documents sont nécessaires (proof of address, photo ID)",
+      "Demande s'il y a des frais mensuels (fee)",
+      "Propose un rendez-vous (appointment) et remercie",
+      "Termine par une formule polie (Kind regards)"
+    ],
+    "items": [
+      {
+        "prompt": "Écris à la banque pour ouvrir un compte.",
+        "model": "Hello,\n\nI've just moved to Wellington and I'd like to open a bank account. Could you tell me which documents I need to bring? Also, is there a monthly fee for a standard account? I'm free on Tuesday or Thursday if I can book an appointment in advance.\n\nThank you for your help.\n\nKind regards,\nJun"
+      }
+    ]
+  }
+}
