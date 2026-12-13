@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-14",
+ "title": "Transports et déplacements ; le schwa /ə/",
+ "theme": "Voyages et vie quotidienne : transports en commun et déplacements",
+ "pronunciation_focus": "Le schwa /ə/ et les formes faibles",
+ "review": {
+  "intro": "5 questions sur hier (/ʃ/, /tʃ/, /dʒ/, will, vocabulaire de la banque) et 2 rappels de la séance du 7 décembre (present perfect vs past simple).",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Dans quel mot entend-on /tʃ/ (comme dans « tchèque ») ?",
+    "options": [
+     "machine",
+     "cheque",
+     "cash"
+    ],
+    "answer": 1,
+    "explanation": "cheque /tʃek/ ; machine et cash contiennent /ʃ/ (sans le « t »)."
+   },
+   {
+    "type": "tf",
+    "q": "Le mot « judge » commence et finit par le même son /dʒ/.",
+    "answer": true,
+    "explanation": "judge /dʒʌdʒ/ : /dʒ/ au début et à la fin."
+   },
+   {
+    "type": "mcq",
+    "q": "The phone is ringing. — I ______ get it!",
+    "options": [
+     "will",
+     "am going to",
+     "go to"
+    ],
+    "answer": 0,
+    "explanation": "Décision prise sur le moment → will (I'll get it)."
+   },
+   {
+    "type": "fill",
+    "q": "To take money out of your account, you ______ it.",
+    "answer": [
+     "withdraw"
+    ],
+    "explanation": "withdraw = retirer (de l'argent)."
+   },
+   {
+    "type": "mcq",
+    "q": "« You are eligible for a refund » signifie :",
+    "options": [
+     "Tu as le droit à un remboursement",
+     "Tu dois un remboursement",
+     "Ton remboursement est en retard"
+    ],
+    "answer": 0,
+    "explanation": "eligible = qui remplit les conditions, qui a le droit de."
+   },
+   {
+    "type": "fill",
+    "q": "(Rappel du 7 décembre) I ______ (live) in Auckland since 2020.",
+    "answer": [
+     "have lived",
+     "'ve lived"
+    ],
+    "explanation": "since + point de départ, situation encore vraie → present perfect."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 7 décembre) Quelle phrase est correcte ?",
+    "options": [
+     "I have seen him yesterday.",
+     "I saw him yesterday.",
+     "I have saw him yesterday."
+    ],
+    "answer": 1,
+    "explanation": "Avec un moment précis du passé (yesterday), on utilise le past simple."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "timetable",
+   "ipa": "/ˈtaɪmˌteɪbl/",
+   "fr": "horaires, emploi du temps",
+   "example": "I checked the bus timetable before leaving home.",
+   "level": "courant"
+  },
+  {
+   "word": "delay",
+   "ipa": "/dɪˈleɪ/",
+   "fr": "retard ; retarder",
+   "example": "There was a ten-minute delay because of a technical problem.",
+   "level": "courant"
+  },
+  {
+   "word": "platform",
+   "ipa": "/ˈplætfɔːm/",
+   "fr": "quai (US : /ˈplætfɔːrm/)",
+   "example": "The train to Hamilton leaves from platform three.",
+   "level": "courant"
+  },
+  {
+   "word": "fare",
+   "ipa": "/feə/",
+   "fr": "tarif (d'un trajet) (US : /fer/)",
+   "example": "The fare is only three dollars if you use a card.",
+   "level": "courant"
+  },
+  {
+   "word": "commute",
+   "ipa": "/kəˈmjuːt/",
+   "fr": "trajet domicile-travail ; faire ce trajet",
+   "example": "My commute takes about forty minutes each way.",
+   "level": "courant"
+  },
+  {
+   "word": "luggage",
+   "ipa": "/ˈlʌɡɪdʒ/",
+   "fr": "bagages (non dénombrable)",
+   "example": "Please keep your luggage with you at all times.",
+   "level": "courant"
+  },
+  {
+   "word": "get on",
+   "ipa": "/ˌɡet ˈɒn/",
+   "fr": "monter dans (bus, train, avion)",
+   "example": "Let the passengers get off before you get on.",
+   "level": "courant"
+  },
+  {
+   "word": "get off",
+   "ipa": "/ˌɡet ˈɒf/",
+   "fr": "descendre de (bus, train)",
+   "example": "I get off at the next stop.",
+   "level": "courant"
+  },
+  {
+   "word": "pick up",
+   "ipa": "/ˌpɪk ˈʌp/",
+   "fr": "aller chercher (quelqu'un)",
+   "example": "Can you pick me up from the station at six?",
+   "level": "courant"
+  },
+  {
+   "word": "drop off",
+   "ipa": "/ˌdrɒp ˈɒf/",
+   "fr": "déposer (quelqu'un)",
+   "example": "I'll drop the kids off at school on my way to work.",
+   "level": "courant"
+  },
+  {
+   "word": "rush hour",
+   "ipa": "/ˈrʌʃ ˌaʊə/",
+   "fr": "heure de pointe",
+   "example": "Try not to travel during rush hour if you can.",
+   "level": "courant"
+  },
+  {
+   "word": "on time",
+   "ipa": "/ɒn ˈtaɪm/",
+   "fr": "à l'heure",
+   "example": "Luckily, the flight left on time.",
+   "level": "courant"
+  },
+  {
+   "word": "make it",
+   "ipa": "/ˈmeɪk ɪt/",
+   "fr": "y arriver, arriver à temps",
+   "example": "We ran to the platform and just made it.",
+   "level": "courant"
+  },
+  {
+   "word": "itinerary",
+   "ipa": "/aɪˈtɪnərəri/",
+   "fr": "itinéraire, programme de voyage (US : /-reri/)",
+   "example": "The travel agent emailed me a detailed itinerary.",
+   "level": "avancé"
+  },
+  {
+   "word": "disruption",
+   "ipa": "/dɪsˈrʌpʃn/",
+   "fr": "perturbation",
+   "example": "Heavy snow caused major disruption to flights.",
+   "level": "avancé"
+  },
+  {
+   "word": "congestion",
+   "ipa": "/kənˈdʒestʃən/",
+   "fr": "embouteillages, engorgement",
+   "example": "The city plans to reduce traffic congestion in the centre.",
+   "level": "avancé"
+  },
+  {
+   "word": "reliable",
+   "ipa": "/rɪˈlaɪəbl/",
+   "fr": "fiable",
+   "example": "I need a reliable car for my new job.",
+   "level": "avancé"
+  },
+  {
+   "word": "convenient",
+   "ipa": "/kənˈviːniənt/",
+   "fr": "pratique, commode",
+   "example": "The apartment is convenient for public transport.",
+   "level": "avancé"
+  },
+  {
+   "word": "inconvenience",
+   "ipa": "/ˌɪnkənˈviːniəns/",
+   "fr": "désagrément, gêne",
+   "example": "We apologise for any inconvenience caused.",
+   "level": "avancé"
+  },
+  {
+   "word": "compensation",
+   "ipa": "/ˌkɒmpenˈseɪʃn/",
+   "fr": "indemnisation, dédommagement",
+   "example": "The airline offered us compensation for the cancelled flight.",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Faux-ami : « luggage » est non dénombrable (some luggage, a piece of luggage), jamais « a luggage » ni « luggages ».",
+ "pronunciation": {
+  "title": "Le schwa /ə/ : le son le plus fréquent de l'anglais",
+  "explanation_html": "<p>Le <b>schwa /ə/</b> est une voyelle courte, détendue, sans effort : bouche mi-ouverte, langue au repos au milieu, lèvres neutres. Elle ressemble au « e » muet de « le » ou « petit », mais plus relâché. C'est le son le plus fréquent de l'anglais.</p><ul><li><b>Syllabes non accentuées</b> : a<b>bou</b>t /əˈbaʊt/, ba<b>na</b>na /bəˈnɑːnə/, teach<b>er</b> /ˈtiːtʃə/. Seule la syllabe accentuée est claire et longue ; les autres s'écrasent en /ə/.</li><li><b>Petits mots (formes faibles)</b> : dans une phrase normale, <i>to</i> = /tə/, <i>for</i> = /fə/, <i>and</i> = /ən/, <i>of</i> = /əv/, <i>can</i> = /kən/, <i>was</i> = /wəz/, <i>a</i> = /ə/. Ils ne sont forts (/tuː/, /kæn/) que s'ils sont accentués ou en fin de phrase (<i>Yes, I can.</i>).</li></ul><p>Astuce : accentue les mots importants (noms, verbes, adjectifs), et « avale » le reste. C'est ce qui donne le rythme de l'anglais.</p>",
+  "french_pitfall": "En français, chaque voyelle est prononcée pleinement : on dit « a-BOUT », « com-for-TA-ble » en quatre syllabes, « ban-A-na » avec un /a/ clair. En anglais, on dit /əˈbaʊt/, /ˈkʌmftəbl/ (3 syllabes) ; les petits mots comme to, for, of sont prononcés faibles, pas « tou », « fore », « off ».",
+  "pairs": [
+   {
+    "a": "can (accentué)",
+    "a_ipa": "/kæn/",
+    "b": "can (dans une phrase)",
+    "b_ipa": "/kən/"
+   },
+   {
+    "a": "to (accentué)",
+    "a_ipa": "/tuː/",
+    "b": "to (dans une phrase)",
+    "b_ipa": "/tə/"
+   },
+   {
+    "a": "for (accentué)",
+    "a_ipa": "/fɔː/",
+    "b": "for (dans une phrase)",
+    "b_ipa": "/fə/"
+   },
+   {
+    "a": "was (accentué)",
+    "a_ipa": "/wɒz/",
+    "b": "was (dans une phrase)",
+    "b_ipa": "/wəz/"
+   }
+  ],
+  "words": [
+   {
+    "word": "about",
+    "ipa": "/əˈbaʊt/"
+   },
+   {
+    "word": "banana",
+    "ipa": "/bəˈnɑːnə/"
+   },
+   {
+    "word": "teacher",
+    "ipa": "/ˈtiːtʃə/"
+   },
+   {
+    "word": "problem",
+    "ipa": "/ˈprɒbləm/"
+   },
+   {
+    "word": "support",
+    "ipa": "/səˈpɔːt/"
+   },
+   {
+    "word": "police",
+    "ipa": "/pəˈliːs/"
+   },
+   {
+    "word": "family",
+    "ipa": "/ˈfæməli/"
+   },
+   {
+    "word": "comfortable",
+    "ipa": "/ˈkʌmftəbl/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Can I have a ticket to the airport, please?",
+    "note": "Faibles : Can /kən/, a /ə/, to /tə/. Accentue ticket et airport."
+   },
+   {
+    "text": "The train was a bit late because of an accident.",
+    "note": "was /wəz/, a /ə/, because /bɪˈkɒz/, of /əv/, an /ən/."
+   },
+   {
+    "text": "I'd like a window seat, if that's possible.",
+    "note": "a /ə/ ; accentue window, seat, possible."
+   },
+   {
+    "text": "What time does the bus for Wellington leave?",
+    "note": "the /ðə/, for /fə/ ; accentue time, bus, Wellington, leave."
+   }
+  ],
+  "tongue_twister": {
+   "text": "A proper copper coffee pot sat on a bottom shelf of the cupboard.",
+   "tip": "Va lentement : détends les syllabes non accentuées (a /ə/, of /əv/)."
+  },
+  "protocol_html": "<p>1. Écoute chaque mot sur le site (🔊), puis sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b>.</p><p>2. Enregistre-toi avec ton téléphone en lisant les 4 phrases à voix haute, à vitesse normale.</p><p>3. Réécoute : entends-tu des voyelles pleines là où il devrait y avoir un schwa (to, for, of, a) ? Recommence en « avalant » ces petits mots.</p>"
+ },
+ "reading": {
+  "title": "My new commute",
+  "text": "Last month I started a new job in the city centre, so now I have a long commute. I leave home at seven to avoid the rush hour, but there is often a delay on the train. Yesterday, for example, there was a serious disruption because of a broken signal, and the platform was crowded with tired passengers.\n\nI checked the timetable on my phone and found an alternative itinerary: a bus, then a short walk. The bus was reliable and the fare was cheaper, but the road was full of congestion, so I had to be patient. In the end I made it to the office only ten minutes late. My manager was very understanding.\n\nToday I'm going to try something different. I'll get on the bus near my house, get off at the library and walk the last part. It is more convenient, and I can listen to a podcast on the way.",
+  "glossary": {
+   "commute": {
+    "ipa": "/kəˈmjuːt/",
+    "fr": "trajet domicile-travail"
+   },
+   "city centre": "centre-ville",
+   "avoid": {
+    "ipa": "/əˈvɔɪd/",
+    "fr": "éviter"
+   },
+   "rush hour": "heure de pointe",
+   "delay": {
+    "ipa": "/dɪˈleɪ/",
+    "fr": "retard"
+   },
+   "for example": "par exemple",
+   "serious": {
+    "ipa": "/ˈsɪəriəs/",
+    "fr": "grave, sérieux"
+   },
+   "disruption": {
+    "ipa": "/dɪsˈrʌpʃn/",
+    "fr": "perturbation"
+   },
+   "broken": "cassé, en panne",
+   "signal": {
+    "ipa": "/ˈsɪɡnəl/",
+    "fr": "signal, feu de signalisation ferroviaire"
+   },
+   "platform": {
+    "ipa": "/ˈplætfɔːm/",
+    "fr": "quai"
+   },
+   "crowded": {
+    "ipa": "/ˈkraʊdɪd/",
+    "fr": "bondé"
+   },
+   "passengers": {
+    "ipa": "/ˈpæsɪndʒəz/",
+    "fr": "passagers, voyageurs"
+   },
+   "timetable": {
+    "ipa": "/ˈtaɪmˌteɪbl/",
+    "fr": "horaires"
+   },
+   "alternative": {
+    "ipa": "/ɔːlˈtɜːnətɪv/",
+    "fr": "de remplacement, alternatif"
+   },
+   "itinerary": {
+    "ipa": "/aɪˈtɪnərəri/",
+    "fr": "itinéraire"
+   },
+   "walk": {
+    "ipa": "/wɔːk/",
+    "fr": "marche ; marcher"
+   },
+   "reliable": {
+    "ipa": "/rɪˈlaɪəbl/",
+    "fr": "fiable"
+   },
+   "fare": {
+    "ipa": "/feə/",
+    "fr": "tarif du trajet"
+   },
+   "cheaper": "moins cher",
+   "congestion": {
+    "ipa": "/kənˈdʒestʃən/",
+    "fr": "embouteillages"
+   },
+   "patient": {
+    "ipa": "/ˈpeɪʃnt/",
+    "fr": "patient"
+   },
+   "in the end": "finalement, au bout du compte",
+   "made it": "est arrivé à temps, y est arrivé",
+   "understanding": {
+    "ipa": "/ˌʌndəˈstændɪŋ/",
+    "fr": "compréhensif"
+   },
+   "manager": {
+    "ipa": "/ˈmænɪdʒə/",
+    "fr": "responsable, chef"
+   },
+   "try": "essayer",
+   "different": {
+    "ipa": "/ˈdɪfrənt/",
+    "fr": "différent"
+   },
+   "get on": "monter dans",
+   "get off": "descendre de",
+   "library": {
+    "ipa": "/ˈlaɪbrəri/",
+    "fr": "bibliothèque (faux ami : pas « librairie »)"
+   },
+   "last part": "dernière partie (du trajet)",
+   "convenient": {
+    "ipa": "/kənˈviːniənt/",
+    "fr": "pratique"
+   },
+   "podcast": {
+    "ipa": "/ˈpɒdkɑːst/",
+    "fr": "podcast, émission à écouter"
+   },
+   "on the way": "en chemin",
+   "started": "ai commencé",
+   "checked": {
+    "ipa": "/tʃekt/",
+    "fr": "ai vérifié"
+   },
+   "leave": "partir",
+   "often": {
+    "ipa": "/ˈɒfn/",
+    "fr": "souvent"
+   },
+   "yesterday": "hier",
+   "tired": {
+    "ipa": "/ˈtaɪəd/",
+    "fr": "fatigué"
+   },
+   "month": {
+    "ipa": "/mʌnθ/",
+    "fr": "mois"
+   },
+   "full of": "plein de",
+   "phone": "téléphone",
+   "found": "ai trouvé",
+   "bus": "bus, autocar"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Why was there a disruption yesterday?",
+    "options": [
+     "The bus drivers were on strike.",
+     "A signal was broken.",
+     "The platform was closed."
+    ],
+    "answer": 1,
+    "explanation": "« a serious disruption because of a broken signal »."
+   },
+   {
+    "type": "tf",
+    "q": "The bus was more expensive than the train.",
+    "answer": false,
+    "explanation": "« the fare was cheaper » : le bus coûtait moins cher."
+   },
+   {
+    "type": "mcq",
+    "q": "How late was the narrator at the office?",
+    "options": [
+     "Ten minutes",
+     "Twenty minutes",
+     "One hour"
+    ],
+    "answer": 0,
+    "explanation": "« I made it to the office only ten minutes late »."
+   },
+   {
+    "type": "mcq",
+    "q": "What is the narrator going to do today?",
+    "options": [
+     "Take the train again",
+     "Take the bus, then walk from the library",
+     "Drive to work"
+    ],
+    "answer": 1,
+    "explanation": "« I'll get on the bus…, get off at the library and walk the last part »."
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Les articles : a, an, the ou rien",
+  "explanation_html": "<ul><li><b>a / an</b> : une chose parmi d'autres, première mention. <b>a</b> devant un son consonne (<i>a university</i> /juː/), <b>an</b> devant un son voyelle (<i>an hour</i>, <i>an umbrella</i>). C'est le son qui compte, pas la lettre.</li><li><b>the</b> : chose précise, connue des deux ou déjà mentionnée : <i>Close the window.</i></li><li><b>Pas d'article</b> : idées générales et pluriels généraux (<i>Life is hard. I like trains.</i>) et expressions fixes : <i>go to work, go to school, go home, by bus</i>.</li></ul><p>Attention : en français on dit « la vie », « les trains » ; en anglais, pas d'article dans ces cas généraux.</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "I need ______ umbrella. It's raining.",
+    "answer": [
+     "an"
+    ],
+    "explanation": "umbrella commence par une voyelle prononcée → an."
+   },
+   {
+    "type": "fill",
+    "q": "She's ______ university student.",
+    "answer": [
+     "a"
+    ],
+    "explanation": "university commence par le son /j/ (consonne) → a."
+   },
+   {
+    "type": "fill",
+    "q": "Could you close ______ window, please? It's cold.",
+    "answer": [
+     "the"
+    ],
+    "explanation": "On sait de quelle fenêtre on parle → the."
+   },
+   {
+    "type": "mcq",
+    "q": "______ is expensive in Auckland.",
+    "options": [
+     "The life",
+     "Life",
+     "A life"
+    ],
+    "answer": 1,
+    "explanation": "Idée générale : pas d'article (Life, Prices, Rent…)."
+   },
+   {
+    "type": "mcq",
+    "q": "I'm leaving. I have to go to ______ now.",
+    "options": [
+     "the work",
+     "work",
+     "a work"
+    ],
+    "answer": 1,
+    "explanation": "go to work, go to school, go home : pas d'article. Work est non dénombrable."
+   },
+   {
+    "type": "fill",
+    "q": "It's ______ hour's drive from here.",
+    "answer": [
+     "an"
+    ],
+    "explanation": "Le h de hour est muet : on entend /aʊə/ → an."
+   }
+  ]
+ },
+ "production": {
+  "type": "translate",
+  "intro": "Traduis ces 4 phrases en anglais à voix haute ou par écrit, puis compare avec le modèle.",
+  "items": [
+   {
+    "prompt": "Excusez-moi, à quelle heure part le prochain train pour Wellington ?",
+    "model": "Excuse me, what time does the next train to Wellington leave?"
+   },
+   {
+    "prompt": "Le bus a vingt minutes de retard à cause de la circulation.",
+    "model": "The bus is twenty minutes late because of the traffic."
+   },
+   {
+    "prompt": "Je voudrais un aller-retour pour l'aéroport, s'il vous plaît.",
+    "model": "I'd like a return ticket to the airport, please. (US : a round-trip ticket)"
+   },
+   {
+    "prompt": "Pouvez-vous me dire où est l'arrêt de bus le plus proche ?",
+    "model": "Could you tell me where the nearest bus stop is?"
+   }
+  ]
+ }
+}
