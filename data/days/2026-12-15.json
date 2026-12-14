@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-15",
+ "title": "Networking et small talk ; l'intonation",
+ "theme": "Anglais professionnel : networking et small talk",
+ "pronunciation_focus": "Intonation des questions et des listes",
+ "review": {
+  "intro": "5 questions sur hier (schwa, articles, transports) et 2 rappels de la séance du 8 décembre (entretien d'embauche).",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Dans « about » /əˈbaʊt/, quelle syllabe est faible (schwa) ?",
+    "options": [
+     "La première",
+     "La seconde"
+    ],
+    "answer": 0,
+    "explanation": "about = /əˈbaʊt/ : la première syllabe est un schwa, l'accent tombe sur -bout."
+   },
+   {
+    "type": "tf",
+    "q": "Dans une phrase normale, « to » se prononce /tuː/ (« tou »).",
+    "answer": false,
+    "explanation": "Forme faible : /tə/. La forme forte /tuː/ est réservée à l'accent ou à la fin de phrase."
+   },
+   {
+    "type": "fill",
+    "q": "I'm waiting for ______ bus to the city centre. (a / an / the)",
+    "answer": [
+     "the"
+    ],
+    "explanation": "Le bus précis qu'on attend → the."
+   },
+   {
+    "type": "mcq",
+    "q": "Quelle phrase est correcte ?",
+    "options": [
+     "I need an hour.",
+     "I need a hour.",
+     "I need hour."
+    ],
+    "answer": 0,
+    "explanation": "Le h de hour est muet : on entend /aʊə/, donc an."
+   },
+   {
+    "type": "mcq",
+    "q": "« Please keep your luggage with you. » Quelle forme est correcte ?",
+    "options": [
+     "two luggages",
+     "two pieces of luggage",
+     "a luggage"
+    ],
+    "answer": 1,
+    "explanation": "luggage est non dénombrable : a piece of luggage."
+   },
+   {
+    "type": "tf",
+    "q": "(Rappel du 8 décembre) Dans « worked », la terminaison -ed se prononce /t/.",
+    "answer": true,
+    "explanation": "worked /wɜːkt/ : après un son sourd (/k/), -ed = /t/."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 8 décembre) « We decided to turn down the offer » signifie :",
+    "options": [
+     "Nous avons accepté l'offre",
+     "Nous avons refusé l'offre",
+     "Nous avons négocié l'offre"
+    ],
+    "answer": 1,
+    "explanation": "turn down = refuser."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "small talk",
+   "ipa": "/ˈsmɔːl tɔːk/",
+   "fr": "bavardage poli, conversation légère",
+   "example": "I'm not good at small talk, but I'm learning.",
+   "level": "courant"
+  },
+  {
+   "word": "colleague",
+   "ipa": "/ˈkɒliːɡ/",
+   "fr": "collègue (US : /ˈkɑːliːɡ/)",
+   "example": "I'd like you to meet my colleague, Sam.",
+   "level": "courant"
+  },
+  {
+   "word": "introduce",
+   "ipa": "/ˌɪntrəˈdjuːs/",
+   "fr": "présenter (quelqu'un) (US : /-ˈduːs/)",
+   "example": "Let me introduce you to our new manager.",
+   "level": "courant"
+  },
+  {
+   "word": "get to know",
+   "ipa": "/ˌɡet tə ˈnəʊ/",
+   "fr": "apprendre à connaître",
+   "example": "It's a good chance to get to know your team.",
+   "level": "courant"
+  },
+  {
+   "word": "keep in touch",
+   "ipa": "/ˌkiːp ɪn ˈtʌtʃ/",
+   "fr": "rester en contact",
+   "example": "Let's keep in touch after the conference.",
+   "level": "courant"
+  },
+  {
+   "word": "get in touch",
+   "ipa": "/ˌɡet ɪn ˈtʌtʃ/",
+   "fr": "contacter, prendre contact",
+   "example": "Feel free to get in touch if you have any questions.",
+   "level": "courant"
+  },
+  {
+   "word": "run into",
+   "ipa": "/ˈrʌn ˌɪntuː/",
+   "fr": "tomber sur (par hasard)",
+   "example": "I ran into an old classmate at the airport.",
+   "level": "courant"
+  },
+  {
+   "word": "reach out",
+   "ipa": "/ˌriːtʃ ˈaʊt/",
+   "fr": "contacter, faire le premier pas",
+   "example": "I'll reach out to her by email this afternoon.",
+   "level": "courant"
+  },
+  {
+   "word": "business card",
+   "ipa": "/ˈbɪznəs kɑːd/",
+   "fr": "carte de visite",
+   "example": "He handed me his business card and smiled.",
+   "level": "courant"
+  },
+  {
+   "word": "line of work",
+   "ipa": "/ˈlaɪn əv wɜːk/",
+   "fr": "domaine d'activité",
+   "example": "What line of work are you in?",
+   "level": "courant"
+  },
+  {
+   "word": "have a chat",
+   "ipa": "/hæv ə ˈtʃæt/",
+   "fr": "discuter un moment",
+   "example": "Do you have time to have a chat tomorrow?",
+   "level": "courant"
+  },
+  {
+   "word": "come across",
+   "ipa": "/ˌkʌm əˈkrɒs/",
+   "fr": "tomber sur, croiser (par hasard)",
+   "example": "I came across your profile online and was impressed.",
+   "level": "courant"
+  },
+  {
+   "word": "freelance",
+   "ipa": "/ˈfriːlɑːns/",
+   "fr": "indépendant, en freelance (US : /-læns/)",
+   "example": "She works as a freelance photographer.",
+   "level": "courant"
+  },
+  {
+   "word": "rapport",
+   "ipa": "/ræˈpɔː/",
+   "fr": "bon contact, relation de confiance (le t final est muet ; US : /-ˈpɔːr/)",
+   "example": "It's important to build rapport with new clients.",
+   "level": "avancé"
+  },
+  {
+   "word": "mutual",
+   "ipa": "/ˈmjuːtʃuəl/",
+   "fr": "mutuel, commun (à deux personnes)",
+   "example": "We met through a mutual friend.",
+   "level": "avancé"
+  },
+  {
+   "word": "leverage",
+   "ipa": "/ˈliːvərɪdʒ/",
+   "fr": "tirer parti de, exploiter",
+   "example": "You can leverage your network to find opportunities.",
+   "level": "avancé"
+  },
+  {
+   "word": "expertise",
+   "ipa": "/ˌekspɜːˈtiːz/",
+   "fr": "expertise, compétence pointue",
+   "example": "Her expertise in finance is well known.",
+   "level": "avancé"
+  },
+  {
+   "word": "approachable",
+   "ipa": "/əˈprəʊtʃəbl/",
+   "fr": "accessible, d'un abord facile",
+   "example": "Our director is friendly and approachable.",
+   "level": "avancé"
+  },
+  {
+   "word": "insight",
+   "ipa": "/ˈɪnsaɪt/",
+   "fr": "éclairage, compréhension fine",
+   "example": "The talk gave me real insight into the industry.",
+   "level": "avancé"
+  },
+  {
+   "word": "background",
+   "ipa": "/ˈbækɡraʊnd/",
+   "fr": "parcours, formation et expérience",
+   "example": "She has a background in engineering.",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Faux-ami : « colleague » = collègue (de travail) ; « a mutual friend » = un ami commun (pas « mutuel » au sens d'assurance).",
+ "pronunciation": {
+  "title": "L'intonation : montante, descendante, et les listes",
+  "explanation_html": "<p>En anglais, la <b>mélodie</b> de la phrase porte du sens. Le principe : la voix monte ou descend sur la <b>dernière syllabe accentuée</b>.</p><ul><li><b>Descendante ↘</b> : affirmations et questions en <i>wh-</i> (<i>What, Where, Why, How</i>) : <i>Where do you work?</i> La voix descend à la fin, comme pour dire « c'est fini ».</li><li><b>Montante ↗</b> : questions fermées (réponse oui/non) : <i>Do you work here?</i> La voix monte à la fin.</li><li><b>Listes</b> : la voix <b>monte</b> sur chaque élément sauf le dernier, qui <b>descend</b> : <i>I like tea ↗, coffee ↗ and juice ↘.</i> Si le dernier élément monte, la liste semble inachevée.</li></ul><p>Pour le small talk, une bonne intonation te rend chaleureux et accessible : une voix plate peut sembler froide ou ennuyée.</p>",
+  "french_pitfall": "En français, la voix monte souvent à la fin d'un groupe de mots, y compris dans les questions en « où / quand » ; un francophone a tendance à faire monter aussi « Where do you work? », ce qui sonne un peu hésitant. En anglais, on descend. Et pour les listes, on oublie souvent de redescendre sur le dernier élément.",
+  "pairs": [
+   {
+    "a": "You work here.",
+    "a_ipa": "/juː wɜːk hɪə/ (descendante)",
+    "b": "You work here?",
+    "b_ipa": "/juː wɜːk hɪə/ (montante : surprise)"
+   },
+   {
+    "a": "Where do you live?",
+    "a_ipa": "/weə duː juː lɪv/ (descendante)",
+    "b": "Do you live here?",
+    "b_ipa": "/duː juː lɪv hɪə/ (montante)"
+   },
+   {
+    "a": "Thanks.",
+    "a_ipa": "/θæŋks/ (descendante : simple merci)",
+    "b": "Thanks?",
+    "b_ipa": "/θæŋks/ (montante : « de rien ? »)"
+   },
+   {
+    "a": "How are you?",
+    "a_ipa": "/haʊ ə juː/ (descendante : salutation)",
+    "b": "Are you okay?",
+    "b_ipa": "/ɑː juː əʊˈkeɪ/ (montante)"
+   }
+  ],
+  "words": [
+   {
+    "word": "Really?",
+    "ipa": "/ˈrɪəli/"
+   },
+   {
+    "word": "Sorry?",
+    "ipa": "/ˈsɒri/"
+   },
+   {
+    "word": "Pardon?",
+    "ipa": "/ˈpɑːdn/"
+   },
+   {
+    "word": "Right.",
+    "ipa": "/raɪt/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "What do you do for a living?",
+    "note": "Question en wh- : descends sur living."
+   },
+   {
+    "text": "Do you work in marketing?",
+    "note": "Question fermée : monte sur marketing."
+   },
+   {
+    "text": "I speak French, English and a little Spanish.",
+    "note": "Liste : monte sur French, monte sur English, descends sur Spanish."
+   },
+   {
+    "text": "It was lovely to meet you, and let's keep in touch.",
+    "note": "Descends sur touch pour finir de manière chaleureuse."
+   }
+  ],
+  "tongue_twister": {
+   "text": "Are you coming on Monday, Tuesday, or Wednesday?",
+   "tip": "Liste de choix : monte sur Monday, monte sur Tuesday, descends sur Wednesday."
+  },
+  "protocol_html": "<p>1. Écoute chaque phrase avec 🔊 et suis la mélodie avec ta main (monte / descend).</p><p>2. Enregistre-toi avec ton téléphone en lisant les 4 phrases et la liste.</p><p>3. Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (exemples audio) : ta voix descend-elle bien à la fin des questions en wh- et de la liste ? Exagère un peu au début, puis fais-le naturellement.</p>"
+ },
+ "reading": {
+  "title": "My first networking event",
+  "text": "Last week I went to a networking event for people in marketing. I was nervous at first, but I decided to introduce myself to a woman standing near the coffee table. We had a short chat and discovered that we had a mutual friend, so it was easy to build rapport.\n\nShe asked, \"What's your line of work?\" and I explained my background in design. Then she gave me some useful insight into the local job market. She is approachable and clearly has a lot of expertise, so I asked for her business card.\n\nThe next morning, I reached out to her online and wrote a friendly message. I said it was great to meet her and that I hoped to keep in touch. She replied within an hour! Small talk can feel awkward, but it is often the first step to a new opportunity. Next time, I'll arrive early and talk to more people.",
+  "glossary": {
+   "networking": {
+    "ipa": "/ˈnetwɜːkɪŋ/",
+    "fr": "réseautage, fait de développer son réseau professionnel"
+   },
+   "event": {
+    "ipa": "/ɪˈvent/",
+    "fr": "événement"
+   },
+   "marketing": {
+    "ipa": "/ˈmɑːkɪtɪŋ/",
+    "fr": "marketing"
+   },
+   "nervous": {
+    "ipa": "/ˈnɜːvəs/",
+    "fr": "nerveux, stressé"
+   },
+   "at first": "au début",
+   "decided": {
+    "ipa": "/dɪˈsaɪdɪd/",
+    "fr": "ai décidé"
+   },
+   "introduce": {
+    "ipa": "/ˌɪntrəˈdjuːs/",
+    "fr": "présenter"
+   },
+   "introduce myself": "me présenter",
+   "standing": "debout",
+   "near": "près de",
+   "short": "court",
+   "chat": {
+    "ipa": "/tʃæt/",
+    "fr": "discussion, bavardage"
+   },
+   "discovered": {
+    "ipa": "/dɪˈskʌvəd/",
+    "fr": "ai découvert"
+   },
+   "mutual": {
+    "ipa": "/ˈmjuːtʃuəl/",
+    "fr": "commun, mutuel"
+   },
+   "build": {
+    "ipa": "/bɪld/",
+    "fr": "construire, établir"
+   },
+   "rapport": {
+    "ipa": "/ræˈpɔː/",
+    "fr": "bon contact, relation de confiance"
+   },
+   "line of work": "domaine d'activité",
+   "explained": {
+    "ipa": "/ɪkˈspleɪnd/",
+    "fr": "ai expliqué"
+   },
+   "background": {
+    "ipa": "/ˈbækɡraʊnd/",
+    "fr": "parcours, formation et expérience"
+   },
+   "design": {
+    "ipa": "/dɪˈzaɪn/",
+    "fr": "design, conception"
+   },
+   "insight": {
+    "ipa": "/ˈɪnsaɪt/",
+    "fr": "éclairage, compréhension fine"
+   },
+   "local": {
+    "ipa": "/ˈləʊkl/",
+    "fr": "local, de la région"
+   },
+   "job market": "marché de l'emploi",
+   "approachable": {
+    "ipa": "/əˈprəʊtʃəbl/",
+    "fr": "accessible, d'un abord facile"
+   },
+   "clearly": "clairement, visiblement",
+   "expertise": {
+    "ipa": "/ˌekspɜːˈtiːz/",
+    "fr": "expertise, compétence pointue"
+   },
+   "business card": {
+    "ipa": "/ˈbɪznəs kɑːd/",
+    "fr": "carte de visite"
+   },
+   "reached out": "ai contacté, ai fait le premier pas",
+   "friendly": {
+    "ipa": "/ˈfrendli/",
+    "fr": "aimable, amical"
+   },
+   "message": {
+    "ipa": "/ˈmesɪdʒ/",
+    "fr": "message"
+   },
+   "keep in touch": "rester en contact",
+   "replied": {
+    "ipa": "/rɪˈplaɪd/",
+    "fr": "a répondu"
+   },
+   "within": "en moins de, dans un délai de",
+   "small talk": "bavardage poli, conversation légère",
+   "awkward": {
+    "ipa": "/ˈɔːkwəd/",
+    "fr": "gênant, mal à l'aise"
+   },
+   "opportunity": {
+    "ipa": "/ˌɒpəˈtjuːnəti/",
+    "fr": "opportunité"
+   },
+   "step": "étape, pas",
+   "next time": "la prochaine fois",
+   "arrive": {
+    "ipa": "/əˈraɪv/",
+    "fr": "arriver"
+   },
+   "early": {
+    "ipa": "/ˈɜːli/",
+    "fr": "tôt, en avance"
+   },
+   "woman": {
+    "ipa": "/ˈwʊmən/",
+    "fr": "femme"
+   },
+   "people": {
+    "ipa": "/ˈpiːpl/",
+    "fr": "gens"
+   },
+   "hoped": {
+    "ipa": "/həʊpt/",
+    "fr": "ai espéré"
+   },
+   "asked": {
+    "ipa": "/ɑːskt/",
+    "fr": "a demandé"
+   },
+   "coffee table": "table où se trouve le café (buffet)"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "What did the narrator do when they felt nervous?",
+    "options": [
+     "Left the event",
+     "Introduced themselves to a woman",
+     "Talked to the manager"
+    ],
+    "answer": 1,
+    "explanation": "« I decided to introduce myself to a woman standing near the coffee table »; ils ont donc surmonté leur nervosité."
+   },
+   {
+    "type": "tf",
+    "q": "The narrator and the woman had a mutual friend.",
+    "answer": true,
+    "explanation": "« we had a mutual friend »."
+   },
+   {
+    "type": "mcq",
+    "q": "What did the narrator ask for?",
+    "options": [
+     "Her business card",
+     "Her phone number",
+     "A job"
+    ],
+    "answer": 0,
+    "explanation": "« I asked for her business card »."
+   },
+   {
+    "type": "mcq",
+    "q": "How did the narrator contact her the next morning?",
+    "options": [
+     "By phone",
+     "By email",
+     "Online, with a friendly message"
+    ],
+    "answer": 2,
+    "explanation": "« I reached out to her online and wrote a friendly message »."
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Demandes polies : can, could, would, may, would you mind",
+  "explanation_html": "<ul><li><b>Can I… ? / Can you… ?</b> : courant et familier : <i>Can you help me?</i></li><li><b>Could I… ? / Could you… ?</b> : plus poli, idéal au travail et avec des inconnus : <i>Could you send me the file?</i></li><li><b>Would you… ?</b> : très poli : <i>Would you like some coffee?</i> (offre) ; <i>Would you send me the file?</i></li><li><b>May I… ?</b> : formel : <i>May I introduce myself?</i></li><li><b>Would you mind + verbe en -ing ?</b> : <i>Would you mind closing the door?</i> Réponse : <i>Not at all.</i> (= pas de problème).</li></ul><p>Attention : après <i>can, could, would, may</i>, le verbe est à l'infinitif <b>sans to</b> (<i>Could you help me?</i>, pas « Could you to help me? »). Ne dis pas « Can you to… ».</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "______ you send me the report by Friday, please? (very polite)",
+    "answer": [
+     "could",
+     "would"
+    ],
+    "explanation": "Could / Would you… ? pour une demande polie."
+   },
+   {
+    "type": "fill",
+    "q": "______ I introduce myself? My name is Anna. (formal)",
+    "answer": [
+     "may",
+     "could",
+     "can"
+    ],
+    "explanation": "May I… ? est la forme la plus formelle (could/can acceptés)."
+   },
+   {
+    "type": "fill",
+    "q": "Would you mind ______ (close) the window?",
+    "answer": [
+     "closing"
+    ],
+    "explanation": "Would you mind + verbe en -ing."
+   },
+   {
+    "type": "mcq",
+    "q": "Which sentence is correct?",
+    "options": [
+     "Could you to help me?",
+     "Could you help me?",
+     "Could you helping me?"
+    ],
+    "answer": 1,
+    "explanation": "Après could : infinitif sans to."
+   },
+   {
+    "type": "mcq",
+    "q": "Which is the most polite?",
+    "options": [
+     "Give me your card.",
+     "Can you give me your card?",
+     "Could you possibly give me your card?"
+    ],
+    "answer": 2,
+    "explanation": "could you possibly = très poli."
+   },
+   {
+    "type": "fill",
+    "q": "Do you mind if I sit here? — ______ at all. (réponse pour dire oui, pas de souci)",
+    "answer": [
+     "not",
+     "no"
+    ],
+    "explanation": "Not at all = pas du tout (aucun problème)."
+   }
+  ]
+ },
+ "production": {
+  "type": "speak",
+  "intro": "Imagine que tu es à un événement professionnel. Enregistre-toi avec ton téléphone pendant 45 secondes : présente-toi, dis ce que tu fais, pose une question à ton interlocuteur et propose de rester en contact. Fais attention à l'intonation !",
+  "seconds": 45,
+  "checklist": [
+   "Hello / Nice to meet you",
+   "Ton nom et ton domaine d'activité (line of work)",
+   "Une question avec intonation descendante (wh-)",
+   "Une question fermée avec intonation montante",
+   "Keep in touch"
+  ],
+  "items": [
+   {
+    "prompt": "Présente-toi à quelqu'un lors d'un événement de networking.",
+    "model": "Hello, I'm Alex. Nice to meet you! I work in logistics and I recently moved to Auckland. What line of work are you in? Do you enjoy it? I'd love to hear about your background. It was great to talk to you. Could I have your business card? Let's keep in touch."
+   }
+  ]
+ }
+}
