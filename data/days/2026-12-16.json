@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-16",
+  "title": "CV, lettre de motivation et salaire ; voyelles /æ/, /e/, /ʌ/",
+  "theme": "Recherche d'emploi : CV, cover letter et négociation de salaire",
+  "pronunciation_focus": "Voyelles /æ/ (cat), /e/ (bed) et /ʌ/ (cut)",
+  "review": {
+    "intro": "7 questions pour revoir hier (networking, politesse, intonation) et un petit retour sur il y a une semaine (th, logement).",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Quel verbe veut dire « contacter quelqu'un, faire le premier pas » ?",
+        "options": [
+          "run into",
+          "reach out",
+          "come across",
+          "keep in touch"
+        ],
+        "answer": 1,
+        "explanation": "reach out = contacter (souvent par e-mail). Run into et come across = tomber sur par hasard."
+      },
+      {
+        "type": "fill",
+        "q": "We met through a ______ friend. (commun aux deux personnes)",
+        "answer": [
+          "mutual"
+        ],
+        "explanation": "mutual /ˈmjuːtʃuəl/ = commun, partagé."
+      },
+      {
+        "type": "fill",
+        "q": "Would you mind ______ (send) me the file?",
+        "answer": [
+          "sending"
+        ],
+        "explanation": "Would you mind + verbe en -ing."
+      },
+      {
+        "type": "mcq",
+        "q": "Intonation : « Where do you work? » (question en wh-). La voix...",
+        "options": [
+          "descend à la fin",
+          "monte à la fin",
+          "reste plate"
+        ],
+        "answer": 0,
+        "explanation": "Les questions en wh- ont une intonation descendante."
+      },
+      {
+        "type": "tf",
+        "q": "Dans une liste (tea, coffee and juice), la voix monte sur le dernier élément aussi.",
+        "answer": false,
+        "explanation": "Elle monte sur chaque élément sauf le dernier, qui descend."
+      },
+      {
+        "type": "mcq",
+        "q": "(Révision d'il y a une semaine) Quel mot commence par le son /ð/ ?",
+        "options": [
+          "think",
+          "three",
+          "this",
+          "thank"
+        ],
+        "answer": 2,
+        "explanation": "this /ðɪs/ : th voisé. Think, three, thank commencent par /θ/."
+      },
+      {
+        "type": "fill",
+        "q": "(Révision d'il y a une semaine) I paid a ______ of two weeks' rent. (la caution)",
+        "answer": [
+          "deposit"
+        ],
+        "explanation": "deposit /dɪˈpɒzɪt/ = caution, acompte."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "CV",
+      "ipa": "/ˌsiː ˈviː/",
+      "fr": "CV (US : résumé)",
+      "example": "I updated my CV last night.",
+      "level": "courant"
+    },
+    {
+      "word": "cover letter",
+      "ipa": "/ˈkʌvə ˌletə/",
+      "fr": "lettre de motivation",
+      "example": "Your cover letter should be short and clear.",
+      "level": "courant"
+    },
+    {
+      "word": "salary",
+      "ipa": "/ˈsæləri/",
+      "fr": "salaire",
+      "example": "The salary is paid on the last day of the month.",
+      "level": "courant"
+    },
+    {
+      "word": "pay rise",
+      "ipa": "/ˈpeɪ raɪz/",
+      "fr": "augmentation (US : raise)",
+      "example": "I'm going to ask my boss for a pay rise.",
+      "level": "courant"
+    },
+    {
+      "word": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "fr": "à temps plein",
+      "example": "She has a full-time job at a hospital.",
+      "level": "courant"
+    },
+    {
+      "word": "part-time",
+      "ipa": "/ˌpɑːt ˈtaɪm/",
+      "fr": "à temps partiel",
+      "example": "He works part-time while he studies.",
+      "level": "courant"
+    },
+    {
+      "word": "permanent",
+      "ipa": "/ˈpɜːmənənt/",
+      "fr": "permanent, en CDI",
+      "example": "They offered me a permanent position.",
+      "level": "courant"
+    },
+    {
+      "word": "work experience",
+      "ipa": "/ˈwɜːk ɪkˌspɪəriəns/",
+      "fr": "expérience professionnelle",
+      "example": "Do you have any work experience in sales?",
+      "level": "courant"
+    },
+    {
+      "word": "skills",
+      "ipa": "/skɪlz/",
+      "fr": "compétences",
+      "example": "Good communication skills are essential here.",
+      "level": "courant"
+    },
+    {
+      "word": "benefits",
+      "ipa": "/ˈbenɪfɪts/",
+      "fr": "avantages (sociaux)",
+      "example": "The job comes with good benefits, including health insurance.",
+      "level": "courant"
+    },
+    {
+      "word": "vacancy",
+      "ipa": "/ˈveɪkənsi/",
+      "fr": "poste vacant",
+      "example": "There's a vacancy in our finance team.",
+      "level": "courant"
+    },
+    {
+      "word": "take on",
+      "ipa": "/ˌteɪk ˈɒn/",
+      "fr": "accepter, se charger de ; embaucher (US : /-ˈɑːn/)",
+      "example": "I can't take on any more work this week.",
+      "level": "courant"
+    },
+    {
+      "word": "put together",
+      "ipa": "/ˌpʊt təˈɡeðə/",
+      "fr": "préparer, assembler",
+      "example": "I'm putting together a presentation for Monday.",
+      "level": "courant"
+    },
+    {
+      "word": "negotiable",
+      "ipa": "/nɪˈɡəʊʃiəbl/",
+      "fr": "négociable (US : /-ˈɡoʊ-/)",
+      "example": "The starting salary is negotiable.",
+      "level": "avancé"
+    },
+    {
+      "word": "competitive",
+      "ipa": "/kəmˈpetətɪv/",
+      "fr": "compétitif, attractif",
+      "example": "They offer a competitive salary and flexible hours.",
+      "level": "avancé"
+    },
+    {
+      "word": "proficient",
+      "ipa": "/prəˈfɪʃənt/",
+      "fr": "compétent, maîtrisant bien",
+      "example": "She is proficient in Spanish and English.",
+      "level": "avancé"
+    },
+    {
+      "word": "tailor",
+      "ipa": "/ˈteɪlə/",
+      "fr": "adapter sur mesure (US : /-lɚ/)",
+      "example": "You should tailor your CV to each job.",
+      "level": "avancé"
+    },
+    {
+      "word": "accomplishment",
+      "ipa": "/əˈkʌmplɪʃmənt/",
+      "fr": "réalisation, réussite",
+      "example": "Winning that client was her biggest accomplishment.",
+      "level": "avancé"
+    },
+    {
+      "word": "relevant",
+      "ipa": "/ˈreləvənt/",
+      "fr": "pertinent, en rapport",
+      "example": "Only include experience that is relevant to the job.",
+      "level": "avancé"
+    },
+    {
+      "word": "highlight",
+      "ipa": "/ˈhaɪlaɪt/",
+      "fr": "mettre en avant, souligner",
+      "example": "Use your CV to highlight your strengths.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Faux-ami : « un CV » se dit CV en anglais britannique et néo-zélandais, mais « resume » en américain ; « curriculum vitae » complet est rare.",
+  "pronunciation": {
+    "title": "Les voyelles /æ/ (cat), /e/ (bed) et /ʌ/ (cut)",
+    "explanation_html": "<p>Trois voyelles que les francophones confondent souvent, car le français n'a pas exactement ces sons.</p><ul><li><b>/æ/</b> (<i>cat, bad, man</i>) : ouvre <b>bien la bouche</b>, mâchoire basse, lèvres étirées sur les côtés. Le son est entre « a » et « è », plus ouvert que le « è » français.</li><li><b>/e/</b> (<i>bed, men, pen</i>) : mâchoire à moitié ouverte, proche du « è » de « mer », mais plus court.</li><li><b>/ʌ/</b> (<i>cut, run, money</i>) : son <b>court</b>, bouche détendue, lèvres neutres, langue au repos au centre. Pense à un « a » bref et sourd, sans arrondir les lèvres (ce n'est pas « eu »).</li></ul><p>Astuce : <i>bad</i> /bæd/ s'ouvre, <i>bed</i> /bed/ est plus fermé, <i>bud</i> /bʌd/ est court et détendu. La différence change le mot, donc le sens !</p>",
+    "french_pitfall": "Beaucoup de francophones disent « a » pour /æ/ et /ʌ/ : cat et cut sonnent pareil, de même que ran et run. Autre piège : bad prononcé comme bed (/e/), et men comme man.",
+    "pairs": [
+      {
+        "a": "bad",
+        "a_ipa": "/bæd/",
+        "b": "bed",
+        "b_ipa": "/bed/"
+      },
+      {
+        "a": "man",
+        "a_ipa": "/mæn/",
+        "b": "men",
+        "b_ipa": "/men/"
+      },
+      {
+        "a": "pan",
+        "a_ipa": "/pæn/",
+        "b": "pen",
+        "b_ipa": "/pen/"
+      },
+      {
+        "a": "cat",
+        "a_ipa": "/kæt/",
+        "b": "cut",
+        "b_ipa": "/kʌt/"
+      },
+      {
+        "a": "ran",
+        "a_ipa": "/ræn/",
+        "b": "run",
+        "b_ipa": "/rʌn/"
+      },
+      {
+        "a": "bag",
+        "a_ipa": "/bæɡ/",
+        "b": "bug",
+        "b_ipa": "/bʌɡ/"
+      },
+      {
+        "a": "hat",
+        "a_ipa": "/hæt/",
+        "b": "hut",
+        "b_ipa": "/hʌt/"
+      }
+    ],
+    "words": [
+      {
+        "word": "manager",
+        "ipa": "/ˈmænɪdʒə/"
+      },
+      {
+        "word": "salary",
+        "ipa": "/ˈsæləri/"
+      },
+      {
+        "word": "better",
+        "ipa": "/ˈbetə/"
+      },
+      {
+        "word": "company",
+        "ipa": "/ˈkʌmpəni/"
+      },
+      {
+        "word": "month",
+        "ipa": "/mʌnθ/"
+      },
+      {
+        "word": "ten",
+        "ipa": "/ten/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "Ben and Jack had a chat about the bad budget.",
+        "note": "Ben /e/ ; Jack, had, chat, bad /æ/ ; budget /ˈbʌdʒɪt/ avec /ʌ/."
+      },
+      {
+        "text": "The manager said the company can send ten more men next month.",
+        "note": "manager, can /æ/ (can est faible : /kən/ dans la phrase) ; said, send, ten, men, next /e/ ; company, month /ʌ/."
+      },
+      {
+        "text": "My brother just bought a red hat and a black jumper.",
+        "note": "brother, just, jumper /ʌ/ ; red /e/ ; hat, black /æ/."
+      },
+      {
+        "text": "Can you send that letter? It's from my mum, not my dad.",
+        "note": "mum /mʌm/ (US : mom /mɑːm/) ; dad /dæd/ ; letter /ˈletə/."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Ben's cat bit Jack's hungry uncle's black hat and ran under the bed.",
+      "tip": "Va lentement : Ben's /e/, cat /æ/, hungry et uncle's /ʌ/, black et hat /æ/, bed /e/. Garde la bouche très ouverte pour /æ/ et détendue pour /ʌ/."
+    },
+    "protocol_html": "<p>1) Place ta main sous le menton : pour <i>bad</i> la mâchoire doit descendre davantage que pour <i>bed</i>. 2) Cherche <b>bad / bed</b>, <b>cat / cut</b> et <b>man / men</b> sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> et écoute chaque mot (britannique). 3) Enregistre-toi avec ton téléphone en lisant les 4 phrases. 4) Compare : tes <i>cat</i> et <i>cut</i> sont-ils différents ? Ton <i>men</i> est-il bien plus fermé que <i>man</i> ? Recommence jusqu'à entendre la différence.</p>"
+  },
+  "reading": {
+    "title": "Hana asks for more",
+    "text": "Last month, Hana decided to change jobs. She had a good background in marketing, but she wanted a better salary and some new challenges. First, she put together a new CV. She kept it short, tailored it to each vacancy, and highlighted her most relevant skills. She also mentioned one big accomplishment: she had helped her company double its sales.\n\nThen she sent a cover letter to a firm that needed a manager. Ten days later, the phone rang. \"We'd like to offer you a permanent, full-time job,\" said the director. Hana was thrilled, but she did not say yes at once. \"Thank you,\" she said. \"Can we talk about the salary?\" The offer was competitive, but she asked for a bit more money. The director said the pay was negotiable, and they agreed on a small rise after six months.\n\nHana was glad she had asked. \"If you never ask,\" she told her friend, \"the answer is always no.\"",
+    "glossary": {
+      "background": {
+        "ipa": "/ˈbækɡraʊnd/",
+        "fr": "parcours, formation et expérience"
+      },
+      "marketing": {
+        "ipa": "/ˈmɑːkɪtɪŋ/",
+        "fr": "marketing"
+      },
+      "salary": {
+        "ipa": "/ˈsæləri/",
+        "fr": "salaire"
+      },
+      "challenges": {
+        "ipa": "/ˈtʃælɪndʒɪz/",
+        "fr": "défis"
+      },
+      "put together": "préparer, assembler",
+      "CV": {
+        "ipa": "/ˌsiː ˈviː/",
+        "fr": "CV"
+      },
+      "tailored": {
+        "ipa": "/ˈteɪləd/",
+        "fr": "a adapté sur mesure (tailor)"
+      },
+      "vacancy": {
+        "ipa": "/ˈveɪkənsi/",
+        "fr": "poste vacant"
+      },
+      "highlighted": {
+        "ipa": "/ˈhaɪlaɪtɪd/",
+        "fr": "a mis en avant (highlight)"
+      },
+      "relevant": {
+        "ipa": "/ˈreləvənt/",
+        "fr": "pertinent"
+      },
+      "skills": "compétences",
+      "mentioned": {
+        "ipa": "/ˈmenʃənd/",
+        "fr": "a mentionné"
+      },
+      "accomplishment": {
+        "ipa": "/əˈkʌmplɪʃmənt/",
+        "fr": "réalisation, réussite"
+      },
+      "helped": "a aidé",
+      "double": {
+        "ipa": "/ˈdʌbl/",
+        "fr": "doubler"
+      },
+      "sales": "ventes",
+      "cover letter": "lettre de motivation",
+      "firm": {
+        "ipa": "/fɜːm/",
+        "fr": "entreprise, société"
+      },
+      "manager": {
+        "ipa": "/ˈmænɪdʒə/",
+        "fr": "directeur, responsable"
+      },
+      "rang": "a sonné (ring)",
+      "offer": {
+        "ipa": "/ˈɒfə/",
+        "fr": "proposer ; offre"
+      },
+      "permanent": {
+        "ipa": "/ˈpɜːmənənt/",
+        "fr": "permanent, en CDI"
+      },
+      "full-time": "à temps plein",
+      "director": {
+        "ipa": "/daɪˈrektə/",
+        "fr": "directeur, directrice"
+      },
+      "thrilled": {
+        "ipa": "/θrɪld/",
+        "fr": "ravi, enthousiaste"
+      },
+      "at once": "immédiatement, tout de suite",
+      "competitive": {
+        "ipa": "/kəmˈpetətɪv/",
+        "fr": "compétitif, attractif"
+      },
+      "pay": "rémunération, paie",
+      "negotiable": {
+        "ipa": "/nɪˈɡəʊʃiəbl/",
+        "fr": "négociable"
+      },
+      "agreed on": "se sont mis d'accord sur",
+      "rise": {
+        "ipa": "/raɪz/",
+        "fr": "augmentation"
+      },
+      "glad": "content",
+      "a bit more": "un peu plus",
+      "decided": {
+        "ipa": "/dɪˈsaɪdɪd/",
+        "fr": "a décidé"
+      },
+      "answer": {
+        "ipa": "/ˈɑːnsə/",
+        "fr": "réponse"
+      },
+      "never": "jamais"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Hana voulait-elle changer de travail ?",
+        "options": [
+          "Elle voulait un meilleur salaire et de nouveaux défis",
+          "Elle avait perdu son emploi",
+          "Elle voulait déménager"
+        ],
+        "answer": 0,
+        "explanation": "« she wanted a better salary and some new challenges »."
+      },
+      {
+        "type": "tf",
+        "q": "Hana a adapté son CV à chaque poste.",
+        "answer": true,
+        "explanation": "« tailored it to each vacancy »."
+      },
+      {
+        "type": "mcq",
+        "q": "Que fait Hana quand on lui propose le poste ?",
+        "options": [
+          "Elle accepte tout de suite",
+          "Elle demande à parler du salaire",
+          "Elle refuse"
+        ],
+        "answer": 1,
+        "explanation": "Elle ne dit pas oui « at once » ; elle demande : « Can we talk about the salary? »"
+      },
+      {
+        "type": "short",
+        "q": "Quel conseil Hana donne-t-elle à son amie ?",
+        "answer": "Il faut toujours demander : « If you never ask, the answer is always no. »",
+        "explanation": "Si tu ne demandes jamais, la réponse est toujours non."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Comparatifs et superlatifs",
+    "explanation_html": "<ul><li><b>Adjectif court</b> (1 syllabe, ou 2 en -y) : <b>-er than</b> / <b>the -est</b> : <i>cheap → cheaper than → the cheapest</i> ; <i>busy → busier → the busiest</i> ; <i>big → bigger → the biggest</i> (consonne doublée).</li><li><b>Adjectif long</b> (2 syllabes ou plus) : <b>more … than</b> / <b>the most …</b> : <i>more interesting than</i>, <i>the most expensive</i>.</li><li><b>Irréguliers</b> : <i>good → better → the best</i> ; <i>bad → worse → the worst</i> ; <i>far → further → the furthest</i>.</li><li><b>Égalité</b> : <i>as … as</i> : <i>This job is as good as the last one.</i></li></ul><p><b>Pièges</b> : on dit <i>than</i> (pas « that » ni « as ») ; jamais « more better » ni « more big » ; le superlatif prend <b>the</b> : <i>the best offer</i>.</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "This salary is ______ than my old one. (high)",
+        "answer": [
+          "higher"
+        ],
+        "explanation": "Adjectif court : high → higher."
+      },
+      {
+        "type": "fill",
+        "q": "Her CV is ______ than mine. (clear)",
+        "answer": [
+          "clearer"
+        ],
+        "explanation": "clear → clearer."
+      },
+      {
+        "type": "fill",
+        "q": "That was ______ interview I have ever had. (good, superlatif)",
+        "answer": [
+          "the best"
+        ],
+        "explanation": "good → better → the best."
+      },
+      {
+        "type": "fill",
+        "q": "This job is ______ than my last one. (interesting)",
+        "answer": [
+          "more interesting"
+        ],
+        "explanation": "Adjectif long : more + adjectif."
+      },
+      {
+        "type": "fill",
+        "q": "Corrige en réécrivant la phrase entière : \"My new office is more big than the old one.\"",
+        "answer": [
+          "My new office is bigger than the old one",
+          "My new office is bigger than the old one."
+        ],
+        "explanation": "big → bigger (consonne doublée), pas « more big »."
+      },
+      {
+        "type": "mcq",
+        "q": "Quelle phrase est correcte ?",
+        "options": [
+          "It is the most bad offer.",
+          "It is the worst offer.",
+          "It is the baddest offer."
+        ],
+        "answer": 1,
+        "explanation": "bad → worse → the worst (irrégulier)."
+      }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Écris un court e-mail (3 à 5 phrases) pour répondre à une offre d'emploi : tu remercies et tu demandes à discuter du salaire. Relis-le à voix haute en soignant /æ/, /e/ et /ʌ/.",
+    "checklist": [
+      "Remercie pour l'offre (thank you for the offer)",
+      "Dis que tu es content (I'm very happy / excited)",
+      "Demande poliment de discuter du salaire (Could we talk about…?)",
+      "Mentionne ton expérience ou un point fort (experience, skills)",
+      "Propose un moment pour un appel et termine poliment (Kind regards)"
+    ],
+    "items": [
+      {
+        "prompt": "Réponds à l'offre et demande à parler du salaire.",
+        "model": "Hello Ms Brown,\n\nThank you very much for the offer. I'm excited about the job and the team. Before I accept, could we talk about the salary? Given my five years of experience, I was hoping for something a little higher. I'm free for a call on Thursday morning if that suits you.\n\nKind regards,\nAlex"
+      }
+    ]
+  }
+}
