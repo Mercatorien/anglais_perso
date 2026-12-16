@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-17",
+  "title": "Courses et supermarché ; le r anglais",
+  "theme": "Vie quotidienne : courses et supermarché",
+  "pronunciation_focus": "Le r anglais /r/ (et r final muet)",
+  "review": {
+    "intro": "7 questions : hier (CV, comparatifs, voyelles /æ/ /e/ /ʌ/) et un retour sur il y a une semaine (réunions, present continuous).",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "« Tailor your CV to the job » veut dire :",
+        "options": [
+          "Imprimer ton CV en couleur",
+          "Adapter ton CV au poste",
+          "Raccourcir ton CV"
+        ],
+        "answer": 1,
+        "explanation": "tailor = adapter sur mesure."
+      },
+      {
+        "type": "fill",
+        "q": "This flat is ______ than the one we saw yesterday. (cheap)",
+        "answer": [
+          "cheaper"
+        ],
+        "explanation": "Adjectif court : cheap → cheaper than."
+      },
+      {
+        "type": "fill",
+        "q": "Her English is ______ than mine. (good)",
+        "answer": [
+          "better"
+        ],
+        "explanation": "good → better → the best (irrégulier)."
+      },
+      {
+        "type": "mcq",
+        "q": "Quel mot contient le son /ʌ/ (comme dans cut) ?",
+        "options": [
+          "cat",
+          "bed",
+          "much",
+          "bad"
+        ],
+        "answer": 2,
+        "explanation": "much /mʌtʃ/. Cat et bad = /æ/ ; bed = /e/."
+      },
+      {
+        "type": "tf",
+        "q": "« A pay rise » signifie une augmentation de salaire.",
+        "answer": true,
+        "explanation": "pay rise (UK) = raise (US)."
+      },
+      {
+        "type": "fill",
+        "q": "(Il y a une semaine) We can't meet on Monday. Let's ______ the meeting for Tuesday.",
+        "answer": [
+          "reschedule"
+        ],
+        "explanation": "reschedule /ˌriːˈʃedjuːl/ = reporter, changer l'horaire."
+      },
+      {
+        "type": "mcq",
+        "q": "(Il y a une semaine) Right now, I ______ an email to the client.",
+        "options": [
+          "write",
+          "am writing",
+          "writes"
+        ],
+        "answer": 1,
+        "explanation": "Action en cours maintenant : present continuous (am writing)."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "groceries",
+      "ipa": "/ˈɡrəʊsəriz/",
+      "fr": "courses alimentaires",
+      "example": "I'll do the groceries on my way home.",
+      "level": "courant"
+    },
+    {
+      "word": "aisle",
+      "ipa": "/aɪl/",
+      "fr": "allée (de magasin)",
+      "example": "The pasta is in aisle four.",
+      "level": "courant"
+    },
+    {
+      "word": "checkout",
+      "ipa": "/ˈtʃekaʊt/",
+      "fr": "caisse",
+      "example": "There was a long queue at the checkout.",
+      "level": "courant"
+    },
+    {
+      "word": "trolley",
+      "ipa": "/ˈtrɒli/",
+      "fr": "chariot",
+      "example": "Can you grab a trolley, please?",
+      "level": "courant"
+    },
+    {
+      "word": "loyalty card",
+      "ipa": "/ˈlɔɪəlti kɑːd/",
+      "fr": "carte de fidélité",
+      "example": "Do you have a loyalty card?",
+      "level": "courant"
+    },
+    {
+      "word": "expiry date",
+      "ipa": "/ɪkˈspaɪəri deɪt/",
+      "fr": "date de péremption",
+      "example": "Always check the expiry date on the milk.",
+      "level": "courant"
+    },
+    {
+      "word": "out of stock",
+      "ipa": "/ˌaʊt əv ˈstɒk/",
+      "fr": "en rupture de stock",
+      "example": "Sorry, that model is out of stock.",
+      "level": "courant"
+    },
+    {
+      "word": "bargain",
+      "ipa": "/ˈbɑːɡɪn/",
+      "fr": "bonne affaire",
+      "example": "At that price, it's a real bargain.",
+      "level": "courant"
+    },
+    {
+      "word": "shop around",
+      "ipa": "/ˌʃɒp əˈraʊnd/",
+      "fr": "comparer les prix",
+      "example": "It's worth shopping around before you buy a phone.",
+      "level": "courant"
+    },
+    {
+      "word": "stock up on",
+      "ipa": "/ˌstɒk ˈʌp ɒn/",
+      "fr": "faire des provisions de",
+      "example": "We need to stock up on coffee.",
+      "level": "courant"
+    },
+    {
+      "word": "try on",
+      "ipa": "/ˌtraɪ ˈɒn/",
+      "fr": "essayer (un vêtement)",
+      "example": "Can I try these shoes on?",
+      "level": "courant"
+    },
+    {
+      "word": "pick out",
+      "ipa": "/ˌpɪk ˈaʊt/",
+      "fr": "choisir, sélectionner",
+      "example": "She picked out a nice gift for her boss.",
+      "level": "courant"
+    },
+    {
+      "word": "sell out",
+      "ipa": "/ˌsel ˈaʊt/",
+      "fr": "être épuisé, se vendre entièrement",
+      "example": "Tickets for the concert sold out in an hour.",
+      "level": "courant"
+    },
+    {
+      "word": "perishable",
+      "ipa": "/ˈperɪʃəbl/",
+      "fr": "périssable",
+      "example": "Put perishable food in the fridge straight away.",
+      "level": "avancé"
+    },
+    {
+      "word": "in bulk",
+      "ipa": "/ɪn ˈbʌlk/",
+      "fr": "en gros, en grande quantité",
+      "example": "Rice is cheaper if you buy it in bulk.",
+      "level": "avancé"
+    },
+    {
+      "word": "impulse buy",
+      "ipa": "/ˈɪmpʌls baɪ/",
+      "fr": "achat impulsif",
+      "example": "The sweets near the till are classic impulse buys.",
+      "level": "avancé"
+    },
+    {
+      "word": "afford",
+      "ipa": "/əˈfɔːd/",
+      "fr": "avoir les moyens de",
+      "example": "I can't afford a new car this year.",
+      "level": "avancé"
+    },
+    {
+      "word": "substitute",
+      "ipa": "/ˈsʌbstɪtjuːt/",
+      "fr": "produit de remplacement; remplacer",
+      "example": "You can use honey as a substitute for sugar.",
+      "level": "avancé"
+    },
+    {
+      "word": "sustainable",
+      "ipa": "/səˈsteɪnəbl/",
+      "fr": "durable, écologique",
+      "example": "The shop sells sustainable products.",
+      "level": "avancé"
+    },
+    {
+      "word": "wasteful",
+      "ipa": "/ˈweɪstfl/",
+      "fr": "gaspilleur",
+      "example": "It's wasteful to buy food you won't eat.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Faux-ami : « groceries » désigne les courses alimentaires, jamais « une épicerie » (= grocery store). En américain : cart (= trolley).",
+  "pronunciation": {
+    "title": "Le r anglais /r/ (red, right, around)",
+    "explanation_html": "<p>Le /r/ anglais n'est <b>pas</b> le « r » français. En français, le r vient du fond de la gorge. En anglais, il se fait <b>avec la langue</b>, sans frottement dans la gorge.</p><ul><li><b>Langue</b> : la pointe se recourbe légèrement vers l'arrière, près du palais, <b>sans toucher</b> (ni le palais ni les dents).</li><li><b>Lèvres</b> : un peu arrondies et avancées avant le /r/ (<i>red</i> /red/ commence presque comme « ou »).</li><li><b>Gorge</b> : détendue, aucune vibration, aucun grattement.</li></ul><p><b>R final</b> : en anglais britannique (et néo-zélandais), le r écrit en fin de mot ou avant une consonne ne se prononce pas : <i>car</i> /kɑː/, <i>work</i> /wɜːk/. Il revient s'il est suivi d'une voyelle : <i>car alarm</i> /kɑːr əˈlɑːm/. En américain, il se prononce toujours (<i>car</i> /kɑːr/).</p>",
+    "french_pitfall": "Utiliser le r guttural français (« rouge » dans la gorge) ou, à l'inverse, rouler le r. Pour t'entraîner : dis « ou » puis glisse vers « ed » : « ou-red ». Ne confonds pas non plus /r/ et /l/ : right ≠ light.",
+    "pairs": [
+      {
+        "a": "right",
+        "a_ipa": "/raɪt/",
+        "b": "light",
+        "b_ipa": "/laɪt/"
+      },
+      {
+        "a": "red",
+        "a_ipa": "/red/",
+        "b": "led",
+        "b_ipa": "/led/"
+      },
+      {
+        "a": "road",
+        "a_ipa": "/rəʊd/",
+        "b": "load",
+        "b_ipa": "/ləʊd/"
+      },
+      {
+        "a": "grass",
+        "a_ipa": "/ɡrɑːs/",
+        "b": "glass",
+        "b_ipa": "/ɡlɑːs/"
+      },
+      {
+        "a": "correct",
+        "a_ipa": "/kəˈrekt/",
+        "b": "collect",
+        "b_ipa": "/kəˈlekt/"
+      },
+      {
+        "a": "rice",
+        "a_ipa": "/raɪs/",
+        "b": "lice",
+        "b_ipa": "/laɪs/"
+      }
+    ],
+    "words": [
+      {
+        "word": "around",
+        "ipa": "/əˈraʊnd/"
+      },
+      {
+        "word": "bread",
+        "ipa": "/bred/"
+      },
+      {
+        "word": "price",
+        "ipa": "/praɪs/"
+      },
+      {
+        "word": "very",
+        "ipa": "/ˈveri/"
+      },
+      {
+        "word": "library",
+        "ipa": "/ˈlaɪbrəri/"
+      },
+      {
+        "word": "restaurant",
+        "ipa": "/ˈrestrɒnt/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "I rarely buy bread from that supermarket.",
+        "note": "Trois /r/ proches : rarely /ˈreəli/, bread /bred/ ; le r de « supermarket » est muet en britannique."
+      },
+      {
+        "text": "Rice and bread are right in the front aisle.",
+        "note": "Chaque r : langue en arrière, lèvres avancées."
+      },
+      {
+        "text": "The price of strawberries is very reasonable."
+      },
+      {
+        "text": "Are you ready to try around the grocery store?",
+        "note": "Pas de r à la fin de « store » en britannique ; r de liaison devant une voyelle : « are you » /ɑː rjuː/."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Red lorry, yellow lorry.",
+      "tip": "Va lentement : r-l-r-l. La langue recule pour /r/ puis touche les dents du haut pour /l/."
+    },
+    "protocol_html": "<p>1) Enregistre-toi avec ton téléphone en lisant les 6 paires à voix haute. 2) Cherche chaque mot sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b>, écoute la version britannique, puis compare. 3) Vérifie que tu entends bien la différence entre /r/ et /l/. 4) Recommence 3 fois, un peu plus vite à chaque fois.</p>"
+  },
+  "reading": {
+    "title": "Le samedi matin de Maya",
+    "text": "Every Saturday morning, Maya does the big weekly shop. She always writes a list, because otherwise she buys too many things on impulse. First she stocks up on rice, bread and pasta, then she walks down the aisles to compare prices. Last week the cheese she wanted was out of stock, so she picked out another brand instead.\n\nMaya has learned to shop around. The big supermarket is often cheaper than the small shop on her street, and her loyalty card gives her a discount on fruit. She also checks the expiry date on perishable food such as chicken or milk, because it is wasteful to throw food away.\n\nAt the checkout, the cashier asked, \"Do you need a bag?\" \"No, thanks, I brought my own,\" Maya replied. She put everything in the trolley, paid, and drove home. \"It was a good morning,\" she thought. \"I spent less than I planned, and I found a bargain: strawberries for half price!\"",
+    "glossary": {
+      "weekly shop": "les courses de la semaine",
+      "otherwise": {
+        "ipa": "/ˈʌðəwaɪz/",
+        "fr": "sinon, autrement"
+      },
+      "on impulse": "sur un coup de tête, sans réfléchir",
+      "impulse": {
+        "ipa": "/ˈɪmpʌls/",
+        "fr": "impulsion"
+      },
+      "stocks up on": "fait des provisions de",
+      "rice": {
+        "ipa": "/raɪs/",
+        "fr": "riz"
+      },
+      "pasta": {
+        "ipa": "/ˈpæstə/",
+        "fr": "pâtes"
+      },
+      "aisles": {
+        "ipa": "/aɪlz/",
+        "fr": "allées (de magasin)"
+      },
+      "compare": "comparer",
+      "prices": "prix",
+      "cheese": {
+        "ipa": "/tʃiːz/",
+        "fr": "fromage"
+      },
+      "out of stock": "en rupture de stock",
+      "picked out": "a choisi",
+      "brand": "marque",
+      "instead": {
+        "ipa": "/ɪnˈsted/",
+        "fr": "à la place"
+      },
+      "learned": {
+        "ipa": "/lɜːnd/",
+        "fr": "a appris"
+      },
+      "shop around": "comparer les prix",
+      "loyalty card": "carte de fidélité",
+      "discount": {
+        "ipa": "/ˈdɪskaʊnt/",
+        "fr": "réduction, remise"
+      },
+      "expiry date": "date de péremption",
+      "perishable": "périssable",
+      "chicken": {
+        "ipa": "/ˈtʃɪkɪn/",
+        "fr": "poulet"
+      },
+      "wasteful": "gaspilleur",
+      "throw food away": "jeter de la nourriture",
+      "throw": "jeter",
+      "checkout": "caisse",
+      "cashier": {
+        "ipa": "/kæˈʃɪə/",
+        "fr": "caissier / caissière"
+      },
+      "bag": "sac",
+      "replied": "a répondu",
+      "trolley": "chariot",
+      "bargain": "bonne affaire",
+      "strawberries": {
+        "ipa": "/ˈstrɔːbəriz/",
+        "fr": "fraises"
+      },
+      "half price": "à moitié prix",
+      "spent": "ai dépensé",
+      "planned": "avais prévu",
+      "drove": "a conduit (past de drive)",
+      "paid": "a payé"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Maya écrit-elle une liste ?",
+        "options": [
+          "Pour acheter moins de choses sans réfléchir",
+          "Pour gagner du temps à la caisse",
+          "Parce que le magasin le demande"
+        ],
+        "answer": 0,
+        "explanation": "« otherwise she buys too many things on impulse » : sinon, elle achète trop sur un coup de tête."
+      },
+      {
+        "type": "mcq",
+        "q": "Que fait-elle quand le fromage est en rupture de stock ?",
+        "options": [
+          "Elle rentre sans rien acheter",
+          "Elle choisit une autre marque",
+          "Elle attend la livraison"
+        ],
+        "answer": 1,
+        "explanation": "« she picked out another brand instead »."
+      },
+      {
+        "type": "tf",
+        "q": "Le petit magasin de sa rue est souvent moins cher que le grand supermarché.",
+        "answer": false,
+        "explanation": "C'est l'inverse : le supermarché est souvent moins cher (cheaper) que le petit magasin."
+      },
+      {
+        "type": "short",
+        "q": "Quelle bonne affaire Maya a-t-elle trouvée ?",
+        "answer": "Des fraises à moitié prix.",
+        "explanation": "« strawberries for half price »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Obligation et conseil : must, have to, should",
+    "explanation_html": "<ul><li><b>must</b> / <b>have to</b> = obligation : <i>You must wear a seatbelt.</i> / <i>I have to pay the rent.</i> <i>Have to</i> s'emploie pour une règle extérieure et se conjugue (<i>she has to</i>, <i>I had to</i>, <i>Do I have to…?</i>).</li><li><b>mustn't</b> = interdiction : <i>You mustn't park here.</i></li><li><b>don't have to</b> = pas obligé (c'est facultatif) : <i>You don't have to pay now.</i> Attention : ce n'est PAS l'interdiction !</li><li><b>should</b> / <b>ought to</b> = conseil : <i>You should see a doctor.</i></li></ul><p><b>Pièges</b> : jamais de « to » après must/should (<i>you should go</i>) ; <i>must</i> n'a pas de passé : on dit <i>had to</i> ; pas de <i>do</i> avec must : <i>Must I…?</i></p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "You ______ wear a seatbelt in a car. It's the law.",
+        "answer": [
+          "must",
+          "have to",
+          "need to"
+        ],
+        "explanation": "Obligation : must (règle ou avis fort) ou have to (obligation externe)."
+      },
+      {
+        "type": "fill",
+        "q": "It's Sunday, so I ______ get up early. (pas obligé)",
+        "answer": [
+          "don't have to",
+          "do not have to",
+          "needn't",
+          "don't need to"
+        ],
+        "explanation": "don't have to = ce n'est pas obligatoire (≠ mustn't = interdit)."
+      },
+      {
+        "type": "mcq",
+        "q": "Dans un supermarché : « You ______ smoke here. » (c'est interdit)",
+        "options": [
+          "don't have to",
+          "mustn't",
+          "should"
+        ],
+        "answer": 1,
+        "explanation": "mustn't = interdiction. don't have to = pas nécessaire."
+      },
+      {
+        "type": "fill",
+        "q": "You look tired. You ______ go to bed early. (conseil)",
+        "answer": [
+          "should",
+          "ought to"
+        ],
+        "explanation": "should + verbe nu = conseil. Pas de « to » : you should go."
+      },
+      {
+        "type": "fill",
+        "q": "Yesterday I ______ work late. (obligation, passé)",
+        "answer": [
+          "had to"
+        ],
+        "explanation": "must n'existe pas au passé : on utilise had to."
+      },
+      {
+        "type": "fill",
+        "q": "Corrige en réécrivant la phrase entière : \"Do I must pay now?\"",
+        "answer": [
+          "Do I have to pay now",
+          "Do I have to pay now?",
+          "Must I pay now",
+          "Must I pay now?"
+        ],
+        "explanation": "must s'inverse seul (Must I…?) ; avec do, on utilise have to : Do I have to…?"
+      }
+    ]
+  },
+  "production": {
+    "type": "translate",
+    "intro": "Traduis ces 4 phrases en anglais, puis compare avec le modèle. Relis-les à voix haute en soignant le /r/.",
+    "items": [
+      {
+        "prompt": "Je dois faire les courses ce soir.",
+        "model": "I have to do the groceries tonight."
+      },
+      {
+        "prompt": "Tu n'es pas obligé d'acheter en gros.",
+        "model": "You don't have to buy in bulk."
+      },
+      {
+        "prompt": "Tu devrais comparer les prix avant d'acheter.",
+        "model": "You should shop around before you buy."
+      },
+      {
+        "prompt": "Je n'ai pas les moyens d'acheter ça : c'est trop cher.",
+        "model": "I can't afford that: it's too expensive."
+      }
+    ]
+  }
+}
