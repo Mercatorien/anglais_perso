@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-18",
+  "title": "Voyages et administratif : aéroport, visa, hébergement ; les lettres muettes",
+  "theme": "Voyages et administratif : aéroport, immigration et hébergement",
+  "pronunciation_focus": "Les lettres muettes (know, listen, island, receipt)",
+  "review": {
+    "intro": "7 questions : hier (courses, r anglais, must / have to / should) et un rappel d'il y a une semaine (médecin, accent de mot).",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "« You don't have to pay now » signifie :",
+        "options": [
+          "Tu n'as pas le droit de payer maintenant",
+          "Tu n'es pas obligé de payer maintenant",
+          "Tu dois payer maintenant"
+        ],
+        "answer": 1,
+        "explanation": "don't have to = pas obligé. L'interdiction se dit mustn't."
+      },
+      {
+        "type": "fill",
+        "q": "You ______ eat that yoghurt. The expiry date was last week! (interdit / déconseillé fortement)",
+        "answer": [
+          "mustn't",
+          "must not",
+          "shouldn't",
+          "should not"
+        ],
+        "explanation": "mustn't = interdiction ; shouldn't = conseil de ne pas le faire."
+      },
+      {
+        "type": "mcq",
+        "q": "Quelle phrase contient un /r/ qui se prononce vraiment en anglais britannique ?",
+        "options": [
+          "car",
+          "red",
+          "far"
+        ],
+        "answer": 1,
+        "explanation": "Le r avant une voyelle se prononce (red). Le r final de car /kɑː/ et far /fɑː/ est muet."
+      },
+      {
+        "type": "fill",
+        "q": "The cheese is ______ of stock. Let's pick another brand.",
+        "answer": [
+          "out"
+        ],
+        "explanation": "out of stock = en rupture de stock."
+      },
+      {
+        "type": "tf",
+        "q": "« Groceries » veut dire « une épicerie » (le magasin).",
+        "answer": false,
+        "explanation": "groceries = les courses alimentaires ; le magasin = grocery store."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 11 décembre) Où est l'accent dans « prescription » ?",
+        "options": [
+          "PRE-scrip-tion",
+          "pre-SCRIP-tion",
+          "pre-scrip-TION"
+        ],
+        "answer": 1,
+        "explanation": "Les mots en -tion sont accentués juste avant le suffixe : /prɪˈskrɪpʃn/."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 11 décembre) I ______ (go) to the pharmacy yesterday.",
+        "answer": [
+          "went"
+        ],
+        "explanation": "Passé terminé avec yesterday : past simple, go → went."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "boarding pass",
+      "ipa": "/ˈbɔːdɪŋ pɑːs/",
+      "fr": "carte d'embarquement",
+      "example": "Keep your boarding pass until you reach the gate.",
+      "level": "courant"
+    },
+    {
+      "word": "check in",
+      "ipa": "/ˌtʃek ˈɪn/",
+      "fr": "s'enregistrer (vol, hôtel)",
+      "example": "You can check in online 24 hours before the flight.",
+      "level": "courant"
+    },
+    {
+      "word": "gate",
+      "ipa": "/ɡeɪt/",
+      "fr": "porte d'embarquement",
+      "example": "Your flight leaves from gate 12.",
+      "level": "courant"
+    },
+    {
+      "word": "customs",
+      "ipa": "/ˈkʌstəmz/",
+      "fr": "douane",
+      "example": "We went through customs without any problem.",
+      "level": "courant"
+    },
+    {
+      "word": "reservation",
+      "ipa": "/ˌrezəˈveɪʃn/",
+      "fr": "réservation",
+      "example": "I have a reservation under the name Martin.",
+      "level": "courant"
+    },
+    {
+      "word": "return ticket",
+      "ipa": "/rɪˈtɜːn ˌtɪkɪt/",
+      "fr": "billet aller-retour",
+      "example": "A return ticket is cheaper than two single tickets.",
+      "level": "courant"
+    },
+    {
+      "word": "jet lag",
+      "ipa": "/ˈdʒet læɡ/",
+      "fr": "décalage horaire",
+      "example": "I always get terrible jet lag after a long flight.",
+      "level": "courant"
+    },
+    {
+      "word": "take off",
+      "ipa": "/ˌteɪk ˈɒf/",
+      "fr": "décoller",
+      "example": "The plane will take off in ten minutes.",
+      "level": "courant"
+    },
+    {
+      "word": "stopover",
+      "ipa": "/ˈstɒpəʊvə/",
+      "fr": "escale",
+      "example": "We had a three-hour stopover in Dubai.",
+      "level": "courant"
+    },
+    {
+      "word": "set off",
+      "ipa": "/ˌset ˈɒf/",
+      "fr": "partir, se mettre en route",
+      "example": "We set off at six to avoid the traffic.",
+      "level": "courant"
+    },
+    {
+      "word": "passport",
+      "ipa": "/ˈpɑːspɔːt/",
+      "fr": "passeport",
+      "example": "Don't forget your passport!",
+      "level": "courant"
+    },
+    {
+      "word": "hand luggage",
+      "ipa": "/ˈhænd ˌlʌɡɪdʒ/",
+      "fr": "bagage à main",
+      "example": "Liquids in hand luggage must be in small bottles.",
+      "level": "courant"
+    },
+    {
+      "word": "visa",
+      "ipa": "/ˈviːzə/",
+      "fr": "visa",
+      "example": "Do I need a visa to visit New Zealand?",
+      "level": "courant"
+    },
+    {
+      "word": "immigration",
+      "ipa": "/ˌɪmɪˈɡreɪʃn/",
+      "fr": "contrôle d'immigration ; immigration",
+      "example": "The queue at immigration was very long.",
+      "level": "avancé"
+    },
+    {
+      "word": "permit",
+      "ipa": "/ˈpɜːmɪt/",
+      "fr": "permis, autorisation (nom)",
+      "example": "You need a work permit to take a job there.",
+      "level": "avancé"
+    },
+    {
+      "word": "valid",
+      "ipa": "/ˈvælɪd/",
+      "fr": "valable, en cours de validité",
+      "example": "Your passport must be valid for at least six months.",
+      "level": "avancé"
+    },
+    {
+      "word": "renew",
+      "ipa": "/rɪˈnjuː/",
+      "fr": "renouveler",
+      "example": "I need to renew my driving licence this month.",
+      "level": "avancé"
+    },
+    {
+      "word": "expire",
+      "ipa": "/ɪkˈspaɪə/",
+      "fr": "expirer",
+      "example": "My visa expires at the end of March.",
+      "level": "avancé"
+    },
+    {
+      "word": "declare",
+      "ipa": "/dɪˈkleə/",
+      "fr": "déclarer (à la douane)",
+      "example": "Do you have anything to declare?",
+      "level": "avancé"
+    },
+    {
+      "word": "accommodation",
+      "ipa": "/əˌkɒməˈdeɪʃn/",
+      "fr": "logement, hébergement",
+      "example": "The company will help you find accommodation.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Faux-ami : « customs » (douane) est toujours au pluriel ; ne dis pas « the custom » pour la douane. « Permit » (nom, ˈpɜːmɪt) et « permit » (verbe, pəˈmɪt) : l'accent change !",
+  "pronunciation": {
+    "title": "Les lettres muettes (silent letters)",
+    "explanation_html": "<p>L'orthographe anglaise garde des lettres qu'on <b>ne prononce pas</b>. Il faut les mémoriser mot par mot, mais quelques groupes reviennent souvent :</p><ul><li><b>kn-</b> : le k est muet : <i>know</i> /nəʊ/, <i>knee</i> /niː/, <i>knowledge</i> /ˈnɒlɪdʒ/.</li><li><b>wr-</b> : le w est muet : <i>write</i> /raɪt/, <i>wrong</i> /rɒŋ/.</li><li><b>h</b> muet dans quelques mots : <i>hour</i> /ˈaʊə/, <i>honest</i> /ˈɒnɪst/.</li><li><b>-mb</b> final : <i>climb</i> /klaɪm/. <b>-stle / -sten</b> : <i>listen</i> /ˈlɪsn/, <i>castle</i> /ˈkɑːsl/.</li><li><b>Mots du quotidien</b> : <i>Wednesday</i> /ˈwenzdeɪ/ (deux syllabes), <i>island</i> /ˈaɪlənd/, <i>receipt</i> /rɪˈsiːt/, <i>doubt</i> /daʊt/, <i>foreign</i> /ˈfɒrən/ (le g est muet).</li></ul><p>Astuce : à chaque mot nouveau, vérifie dans Cambridge Dictionary avant de deviner la prononciation d'après l'écriture.</p>",
+    "french_pitfall": "Prononcer toutes les lettres comme en français : « kenow » pour know, « Wed-nes-day » à trois syllabes, « recépt » avec un p, « lis-ten » avec un t. En français, on lit presque tout ce qui est écrit ; en anglais, l'écriture n'est pas un guide fiable.",
+    "words": [
+      {
+        "word": "knowledge",
+        "ipa": "/ˈnɒlɪdʒ/"
+      },
+      {
+        "word": "listen",
+        "ipa": "/ˈlɪsn/"
+      },
+      {
+        "word": "island",
+        "ipa": "/ˈaɪlənd/"
+      },
+      {
+        "word": "receipt",
+        "ipa": "/rɪˈsiːt/"
+      },
+      {
+        "word": "Wednesday",
+        "ipa": "/ˈwenzdeɪ/"
+      },
+      {
+        "word": "foreign",
+        "ipa": "/ˈfɒrən/"
+      },
+      {
+        "word": "doubt",
+        "ipa": "/daʊt/"
+      },
+      {
+        "word": "hour",
+        "ipa": "/ˈaʊə/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "I know the answer, but I doubt it's right.",
+        "note": "know /nəʊ/ sans k ; doubt /daʊt/ sans b."
+      },
+      {
+        "text": "Listen: the flight leaves on Wednesday in an hour.",
+        "note": "listen /ˈlɪsn/ ; hour /ˈaʊə/ commence par une voyelle, donc « an hour »."
+      },
+      {
+        "text": "Keep the receipt for your foreign trip.",
+        "note": "receipt /rɪˈsiːt/ ; foreign /ˈfɒrən/ en deux syllabes."
+      },
+      {
+        "text": "The island has an old castle, and I wrote about it.",
+        "note": "island /ˈaɪlənd/ ; castle /ˈkɑːsl/ ; wrote /rəʊt/."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Wendy wrote what Wednesday's honest knight knew.",
+      "tip": "Va lentement et vérifie chaque lettre muette : wrote, what, knight /naɪt/, knew."
+    },
+    "protocol_html": "<p>1) Enregistre-toi avec ton téléphone en lisant les 8 mots, puis les 4 phrases. 2) Cherche chaque mot sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b>, écoute la version britannique et compare. 3) Note les mots où tu as prononcé une lettre muette et réécoute-les. 4) Recommence 3 fois.</p>"
+  },
+  "reading": {
+    "title": "Le premier voyage de Luc",
+    "text": "Luc is flying to a new country for work, and he doesn't want any problems at the airport. Last Wednesday he checked in online and saved his boarding pass on his phone. He also put his passport in his hand luggage, because the officers always ask for it.\n\nThe flight was long, with a stopover of two hours in Singapore. When the plane took off, Luc listened to music, but he could not sleep. After landing, he had terrible jet lag and felt very tired.\n\nAt immigration, the officer asked, \"How long will you stay?\" \"For two years,\" said Luc. \"My work visa is valid until the end of next year.\" The officer smiled and said, \"Welcome. Do you have anything to declare?\" \"No, nothing,\" Luc answered. He kept the receipt for his taxi, because his company would pay him back. Outside, the air was fresh, and he knew that his new life had just begun.",
+    "glossary": {
+      "Wednesday": {
+        "ipa": "/ˈwenzdeɪ/",
+        "fr": "mercredi (le d ne se prononce pas)"
+      },
+      "checked in": "s'est enregistré (check in)",
+      "online": "en ligne",
+      "saved": "a enregistré, sauvegardé",
+      "boarding pass": "carte d'embarquement",
+      "hand luggage": "bagage à main",
+      "officers": "agents (de contrôle)",
+      "because": "parce que",
+      "always": "toujours",
+      "flight": {
+        "ipa": "/flaɪt/",
+        "fr": "vol"
+      },
+      "stopover": "escale",
+      "took off": "a décollé",
+      "listened": {
+        "ipa": "/ˈlɪsnd/",
+        "fr": "a écouté (le t ne se prononce pas)"
+      },
+      "could not": "ne pouvait pas",
+      "landing": "atterrissage",
+      "jet lag": "décalage horaire",
+      "terrible": {
+        "ipa": "/ˈterəbl/",
+        "fr": "terrible, très fort"
+      },
+      "tired": {
+        "ipa": "/ˈtaɪəd/",
+        "fr": "fatigué"
+      },
+      "immigration": "contrôle d'immigration",
+      "stay": "rester, séjourner",
+      "visa": "visa",
+      "work visa": "visa de travail",
+      "valid": "valable",
+      "until": "jusqu'à",
+      "smiled": "a souri",
+      "declare": "déclarer (à la douane)",
+      "anything to declare": "quelque chose à déclarer",
+      "answered": {
+        "ipa": "/ˈɑːnsəd/",
+        "fr": "a répondu (le w ne se prononce pas dans answer)"
+      },
+      "receipt": {
+        "ipa": "/rɪˈsiːt/",
+        "fr": "reçu, ticket (le p est muet)"
+      },
+      "pay him back": "le rembourser",
+      "pay back": "rembourser",
+      "company": "entreprise",
+      "would": "aurait (conditionnel)",
+      "fresh": "frais",
+      "knew": {
+        "ipa": "/njuː/",
+        "fr": "savait (past de know ; le k est muet)"
+      },
+      "begun": {
+        "ipa": "/bɪˈɡʌn/",
+        "fr": "commencé (participe de begin)"
+      },
+      "passport": "passeport",
+      "country": "pays",
+      "airport": "aéroport",
+      "problems": "problèmes",
+      "welcome": "bienvenue",
+      "nothing": "rien",
+      "kept": "a gardé",
+      "taxi": "taxi",
+      "flying": "en train de voler / de prendre l'avion",
+      "asked": "a demandé"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Que fait Luc avant le vol ?",
+        "options": [
+          "Il s'enregistre en ligne",
+          "Il achète un billet à l'aéroport",
+          "Il change son passeport"
+        ],
+        "answer": 0,
+        "explanation": "« he checked in online »."
+      },
+      {
+        "type": "tf",
+        "q": "Luc n'a pas de décalage horaire à l'arrivée.",
+        "answer": false,
+        "explanation": "« he had terrible jet lag »."
+      },
+      {
+        "type": "mcq",
+        "q": "Pendant combien de temps son visa est-il valable ?",
+        "options": [
+          "Jusqu'à la fin de l'année suivante",
+          "Seulement deux semaines",
+          "Jusqu'à la fin du mois"
+        ],
+        "answer": 0,
+        "explanation": "« valid until the end of next year »."
+      },
+      {
+        "type": "short",
+        "q": "Pourquoi Luc garde-t-il le reçu du taxi ?",
+        "answer": "Parce que son entreprise va le rembourser.",
+        "explanation": "« his company would pay him back »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Past continuous vs past simple : was/were + -ing",
+    "explanation_html": "<ul><li><b>Past continuous</b> = <i>was / were + verbe-ing</i> : une action <b>en cours</b> à un moment du passé, ou un décor : <i>At 8 o'clock, I was waiting at the gate.</i></li><li><b>Past simple</b> = action courte ou terminée : <i>The plane landed.</i></li><li>Les deux ensemble : l'action longue (past continuous) est interrompue par l'action courte (past simple) : <i>I was sleeping when the pilot spoke.</i></li><li><b>while</b> + past continuous (action longue) ; <b>when</b> + past simple (action qui interrompt).</li><li>Négation : <i>wasn't / weren't</i> + -ing. Question : <i>Were you waiting?</i></li></ul><p><b>Piège</b> : en français on dit souvent « j'attendais » ou « j'ai attendu » ; en anglais, choisis selon l'idée : action en cours (<i>was waiting</i>) ou fait terminé (<i>waited</i>). Les verbes d'état (<i>know, like, want</i>) restent au past simple : <i>I knew the answer.</i></p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "At 9 o'clock yesterday, I ______ at the airport. (wait)",
+        "answer": [
+          "was waiting"
+        ],
+        "explanation": "Action en cours à un moment précis : was waiting."
+      },
+      {
+        "type": "fill",
+        "q": "They ______ about the trip when the phone rang. (talk)",
+        "answer": [
+          "were talking"
+        ],
+        "explanation": "Action longue interrompue : were talking."
+      },
+      {
+        "type": "mcq",
+        "q": "I ______ my passport while I was packing.",
+        "options": [
+          "found",
+          "was finding",
+          "find"
+        ],
+        "answer": 0,
+        "explanation": "Action courte et terminée : found (past simple)."
+      },
+      {
+        "type": "fill",
+        "q": "While we ______ in the queue, a man dropped his bag. (stand)",
+        "answer": [
+          "were standing"
+        ],
+        "explanation": "while + past continuous : were standing."
+      },
+      {
+        "type": "fill",
+        "q": "She ______ asleep when the plane took off. (not / be)",
+        "answer": [
+          "wasn't",
+          "was not"
+        ],
+        "explanation": "Négation : wasn't. Ici « asleep » est un adjectif, pas de -ing : She wasn't asleep."
+      },
+      {
+        "type": "fill",
+        "q": "Corrige en réécrivant la phrase entière : \"I was knowing the answer.\"",
+        "answer": [
+          "I knew the answer",
+          "I knew the answer."
+        ],
+        "explanation": "know est un verbe d'état : jamais de forme -ing, past simple : knew."
+      }
+    ]
+  },
+  "production": {
+    "type": "speak",
+    "intro": "Imagine que tu arrives à l'aéroport d'Auckland après un long vol. Enregistre-toi avec ton téléphone pendant 45 secondes : parle à l'agent d'immigration, réponds à ses questions et décris ton voyage. Fais attention aux lettres muettes !",
+    "seconds": 45,
+    "checklist": [
+      "Good morning / Hello",
+      "Le but de ton voyage (work, holiday)",
+      "La durée de ton séjour (I'll stay for…)",
+      "Ton logement (accommodation)",
+      "Une phrase au past continuous : I was sleeping when…"
+    ],
+    "items": [
+      {
+        "prompt": "Réponds à l'agent d'immigration : pourquoi viens-tu, combien de temps restes-tu, et comment s'est passé ton vol ?",
+        "model": "Good morning. I'm here for work. I'll stay for two years, and my visa is valid until next December. My accommodation is booked for the first month. The flight was long: I had a stopover in Singapore, and I was sleeping when the plane landed. I have a bit of jet lag, but I'm fine. I have nothing to declare. Thank you!"
+      }
+    ]
+  }
+}
