@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-19",
+  "title": "Travail en équipe et feedback ; voyelles /ʊ/ et /uː/",
+  "theme": "Anglais professionnel : feedback, travail en équipe et gestion de projet",
+  "pronunciation_focus": "Voyelles /ʊ/ (full) et /uː/ (fool)",
+  "review": {
+    "intro": "7 questions : hier (voyage, lettres muettes, past continuous) et un rappel d'il y a une semaine (expressions courantes, present perfect).",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Combien de syllabes prononce-t-on dans « Wednesday » ?",
+        "options": ["2 (WENZ-day)", "3 (WED-nes-day)", "4"],
+        "answer": 0,
+        "explanation": "Wednesday /ˈwenzdeɪ/ : le premier d est muet, on dit deux syllabes."
+      },
+      {
+        "type": "mcq",
+        "q": "Dans « receipt » /rɪˈsiːt/, quelle lettre est muette ?",
+        "options": ["r", "p", "c"],
+        "answer": 1,
+        "explanation": "Le p de receipt ne se prononce pas."
+      },
+      {
+        "type": "fill",
+        "q": "I ______ a book when the phone rang. (read)",
+        "answer": ["was reading"],
+        "explanation": "Action longue en cours, interrompue par une action courte : past continuous."
+      },
+      {
+        "type": "mcq",
+        "q": "Où entend-on « Do you have anything to declare? »",
+        "options": ["À la douane", "À la banque", "Chez le médecin"],
+        "answer": 0,
+        "explanation": "declare = déclarer (des marchandises) à la douane (customs)."
+      },
+      {
+        "type": "fill",
+        "q": "My visa ______ at the end of March, so I must renew it. (expire, présent à valeur de futur programmé)",
+        "answer": ["expires", "will expire", "is going to expire"],
+        "explanation": "expire = expirer ; on utilise le présent ou le futur pour une date fixe."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 12 décembre) I've lived in Auckland ______ three years.",
+        "answer": ["for"],
+        "explanation": "for + durée (three years) ; since + point de départ (2023)."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 12 décembre) « No worries » signifie le plus souvent :",
+        "options": ["Pas de souci / ce n'est pas grave", "Je suis très inquiet", "C'est interdit"],
+        "answer": 0,
+        "explanation": "No worries = pas de problème, de rien, ce n'est pas grave."
+      }
+    ]
+  },
+  "vocab": [
+    { "word": "feedback", "ipa": "/ˈfiːdbæk/", "fr": "retour, commentaires (sur un travail)", "example": "Thanks for the feedback on my presentation.", "level": "courant" },
+    { "word": "workload", "ipa": "/ˈwɜːkləʊd/", "fr": "charge de travail", "example": "My workload is very heavy this month.", "level": "courant" },
+    { "word": "pitch in", "ipa": "/ˌpɪtʃ ˈɪn/", "fr": "donner un coup de main, contribuer", "example": "Everyone pitched in to finish the report on time.", "level": "courant" },
+    { "word": "work out", "ipa": "/ˌwɜːk ˈaʊt/", "fr": "résoudre ; se passer bien", "example": "We'll work out a solution together.", "level": "courant" },
+    { "word": "wrap up", "ipa": "/ˌræp ˈʌp/", "fr": "terminer, conclure", "example": "Let's wrap up the meeting before lunch.", "level": "courant" },
+    { "word": "come up with", "ipa": "/ˌkʌm ˈʌp wɪð/", "fr": "trouver (une idée, une solution)", "example": "She came up with a great idea for the launch.", "level": "courant" },
+    { "word": "go over", "ipa": "/ˌɡəʊ ˈəʊvə/", "fr": "revoir, passer en revue", "example": "Can we go over the figures again?", "level": "courant" },
+    { "word": "touch base", "ipa": "/ˌtʌtʃ ˈbeɪs/", "fr": "faire un point rapide, reprendre contact", "example": "Let's touch base on Monday morning.", "level": "courant" },
+    { "word": "on the same page", "ipa": "/ɒn ðə ˌseɪm ˈpeɪdʒ/", "fr": "sur la même longueur d'onde", "example": "Before we start, let's make sure we're on the same page.", "level": "courant" },
+    { "word": "in charge of", "ipa": "/ɪn ˈtʃɑːdʒ əv/", "fr": "responsable de", "example": "Who is in charge of the budget?", "level": "courant" },
+    { "word": "keep in mind", "ipa": "/ˌkiːp ɪn ˈmaɪnd/", "fr": "garder à l'esprit", "example": "Keep in mind that the office closes at five.", "level": "courant" },
+    { "word": "take care of", "ipa": "/ˌteɪk ˈkeər əv/", "fr": "s'occuper de", "example": "I'll take care of the invoices.", "level": "courant" },
+    { "word": "out of the office", "ipa": "/ˌaʊt əv ði ˈɒfɪs/", "fr": "absent du bureau", "example": "I'm out of the office until Thursday.", "level": "courant" },
+    { "word": "collaborate", "ipa": "/kəˈlæbəreɪt/", "fr": "collaborer", "example": "Our two teams collaborate on every project.", "level": "avancé" },
+    { "word": "constructive", "ipa": "/kənˈstrʌktɪv/", "fr": "constructif", "example": "She gave me constructive criticism, not just complaints.", "level": "avancé" },
+    { "word": "milestone", "ipa": "/ˈmaɪlstəʊn/", "fr": "étape clé, jalon", "example": "Finishing the first prototype was an important milestone.", "level": "avancé" },
+    { "word": "feasible", "ipa": "/ˈfiːzəbl/", "fr": "réalisable, faisable", "example": "Is it feasible to finish by Friday?", "level": "avancé" },
+    { "word": "constraint", "ipa": "/kənˈstreɪnt/", "fr": "contrainte", "example": "Budget is the main constraint on this project.", "level": "avancé" },
+    { "word": "initiative", "ipa": "/ɪˈnɪʃətɪv/", "fr": "initiative", "example": "He showed real initiative by organising the training.", "level": "avancé" },
+    { "word": "commitment", "ipa": "/kəˈmɪtmənt/", "fr": "engagement", "example": "We appreciate your commitment to the team.", "level": "avancé" }
+  ],
+  "vocab_note": "Faux-ami : « feedback » est indénombrable : on dit « some feedback » ou « a piece of feedback », jamais « feedbacks ». Et « initiative » se prononce /ɪˈnɪʃətɪv/ : accent sur la 2e syllabe.",
+  "pronunciation": {
+    "title": "Les voyelles /ʊ/ (full) et /uː/ (fool)",
+    "explanation_html": "<p>Le français a un seul son « ou » : l'anglais en a <b>deux</b>.</p><ul><li><b>/uː/</b> (fool, food, school) : <b>long</b>, lèvres bien arrondies et en avant, langue tendue et haute. C'est proche de ton « ou » français, mais tiens-le plus longtemps.</li><li><b>/ʊ/</b> (full, good, book) : <b>court</b> et détendu, lèvres seulement un peu arrondies, mâchoire plus ouverte, langue plus basse. Ce son n'existe pas en français : il est entre « ou » et « eu », très bref.</li></ul><p>Astuce : pour /ʊ/, ne serre pas les lèvres et coupe le son vite ; pour /uː/, souris légèrement puis arrondis fort les lèvres, comme pour siffler. Variante américaine : <i>new</i> se dit /nuː/ (britannique : /njuː/).</p>",
+    "french_pitfall": "Dire « fool » pour full, ou « pool » pour pull : tu utilises le « ou » long du français pour les deux sons. Le /ʊ/ doit être court et détendu : dans good, book, look, put, il n'y a pas de grand « ou ».",
+    "pairs": [
+      { "a": "full", "a_ipa": "/fʊl/", "b": "fool", "b_ipa": "/fuːl/" },
+      { "a": "pull", "a_ipa": "/pʊl/", "b": "pool", "b_ipa": "/puːl/" },
+      { "a": "look", "a_ipa": "/lʊk/", "b": "Luke", "b_ipa": "/luːk/" },
+      { "a": "wood", "a_ipa": "/wʊd/", "b": "who'd", "b_ipa": "/huːd/" },
+      { "a": "could", "a_ipa": "/kʊd/", "b": "cooed", "b_ipa": "/kuːd/" },
+      { "a": "soot", "a_ipa": "/sʊt/", "b": "suit", "b_ipa": "/suːt/" }
+    ],
+    "words": [
+      { "word": "good", "ipa": "/ɡʊd/" },
+      { "word": "book", "ipa": "/bʊk/" },
+      { "word": "put", "ipa": "/pʊt/" },
+      { "word": "should", "ipa": "/ʃʊd/" },
+      { "word": "food", "ipa": "/fuːd/" },
+      { "word": "group", "ipa": "/ɡruːp/" },
+      { "word": "school", "ipa": "/skuːl/" },
+      { "word": "choose", "ipa": "/tʃuːz/" }
+    ],
+    "sentences": [
+      { "text": "Could you look at this good book?", "note": "could, look, good, book : tous /ʊ/, très courts." },
+      { "text": "The group chose a new room for the school food event.", "note": "group, chose (/əʊ/ !), new, room, school, food : /uː/ longs. Attention : chose = /tʃəʊz/ ; choose = /tʃuːz/." },
+      { "text": "You should put the full report in the pool room folder.", "note": "should, put, full : /ʊ/ ; you, pool, room : /uː/." },
+      { "text": "Luke took a good look at the cool new tools.", "note": "Luke, cool, new, tools : /uː/ ; took, good, look : /ʊ/." }
+    ],
+    "tongue_twister": {
+      "text": "Could Luke cook good food in the cool wood room?",
+      "tip": "Alterne court (could, cook, good, wood) et long (Luke, food, cool, room). Va lentement d'abord."
+    },
+    "protocol_html": "<p>1) Enregistre-toi avec ton téléphone en lisant les 6 paires, puis les 4 phrases. 2) Cherche chaque mot sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b>, écoute la version britannique et compare : la différence principale est la <b>durée</b>. 3) Note les paires où tu entends les deux mots identiques dans ton enregistrement, et refais-les plus lentement. 4) Recommence 3 fois.</p>"
+  },
+  "reading": {
+    "title": "Une bonne équipe",
+    "text": "Mia works in a small marketing team in Wellington. Last month, her manager, Tom, gave her some feedback on her workload. \"You're doing a good job,\" he said, \"but you took on too much. Let's go over your tasks and see what we can share.\"\n\nMia agreed. At the next team meeting, everyone looked at the schedule. Ben, who is in charge of the website, offered to pitch in with two reports, and Sue said she could take care of the social media posts. Mia felt much better.\n\n\"We need to be on the same page about the next milestone,\" Tom said. \"Please keep in mind that the launch is on Friday. If anything goes wrong, touch base with me straight away.\"\n\nBy Friday afternoon, the group had wrapped up the project. It was a good result, and the food Tom bought them afterwards was good too. \"Teamwork works,\" Mia said, laughing. \"I should have asked for help sooner.\"",
+    "glossary": {
+      "marketing": { "ipa": "/ˈmɑːkɪtɪŋ/", "fr": "marketing, mercatique" },
+      "team": "équipe",
+      "manager": { "ipa": "/ˈmænɪdʒə/", "fr": "responsable, manager" },
+      "gave": "a donné (give)",
+      "feedback": "retour, commentaires",
+      "workload": "charge de travail",
+      "doing a good job": "faire du bon travail",
+      "took on": "as pris en charge, accepté (take on)",
+      "too much": "trop",
+      "go over": "revoir, passer en revue",
+      "tasks": "tâches",
+      "share": "partager, répartir",
+      "agreed": "a été d'accord",
+      "everyone": "tout le monde",
+      "schedule": { "ipa": "/ˈʃedjuːl/", "fr": "planning, calendrier (américain : /ˈskedʒuːl/)" },
+      "in charge of": "responsable de",
+      "website": "site web",
+      "offered": "a proposé",
+      "pitch in": "donner un coup de main",
+      "reports": "rapports",
+      "take care of": "s'occuper de",
+      "social media": "réseaux sociaux",
+      "posts": "publications, posts",
+      "felt": "s'est sentie (feel)",
+      "better": "mieux",
+      "on the same page": "sur la même longueur d'onde",
+      "milestone": "étape clé",
+      "keep in mind": "garder à l'esprit",
+      "launch": "lancement",
+      "goes wrong": "tourne mal, ne marche pas",
+      "touch base": "faire un point, reprendre contact",
+      "straight away": "tout de suite",
+      "afternoon": "après-midi",
+      "group": { "ipa": "/ɡruːp/", "fr": "groupe" },
+      "wrapped up": "a terminé, conclu (wrap up)",
+      "project": { "ipa": "/ˈprɒdʒekt/", "fr": "projet" },
+      "result": "résultat",
+      "afterwards": "ensuite, après",
+      "bought": { "ipa": "/bɔːt/", "fr": "a acheté (buy)" },
+      "teamwork": "travail d'équipe",
+      "laughing": { "ipa": "/ˈlɑːfɪŋ/", "fr": "en riant" },
+      "should have asked": "j'aurais dû demander (regret)",
+      "sooner": "plus tôt",
+      "asked for help": "a demandé de l'aide",
+      "Wellington": "Wellington (capitale de la Nouvelle-Zélande)",
+      "small": "petit"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Tom donne-t-il du feedback à Mia ?",
+        "options": ["Elle a trop de travail", "Elle est toujours en retard", "Elle veut changer d'équipe"],
+        "answer": 0,
+        "explanation": "« you took on too much » : sa charge de travail est trop lourde."
+      },
+      {
+        "type": "tf",
+        "q": "Sue s'occupe du site web.",
+        "answer": false,
+        "explanation": "Ben est « in charge of the website » ; Sue s'occupe des réseaux sociaux."
+      },
+      {
+        "type": "short",
+        "q": "Que doit faire Mia si quelque chose se passe mal ?",
+        "answer": "Elle doit contacter Tom tout de suite.",
+        "explanation": "« touch base with me straight away »."
+      },
+      {
+        "type": "mcq",
+        "q": "Quand le projet est-il terminé ?",
+        "options": ["Vendredi après-midi", "Lundi matin", "Le mois suivant"],
+        "answer": 0,
+        "explanation": "« By Friday afternoon, the group had wrapped up the project »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Prépositions de temps : in, on, at",
+    "explanation_html": "<ul><li><b>at</b> + heure précise ou moment : <i>at 9 o'clock, at noon, at night, at the weekend</i>.</li><li><b>on</b> + jour ou date : <i>on Monday, on 5 March, on Friday morning</i>.</li><li><b>in</b> + mois, saison, année, partie de la journée : <i>in March, in summer, in 2027, in the morning</i>.</li><li><b>in</b> + durée = <i>dans</i> : <i>I'll call you in ten minutes.</i></li></ul><p><b>Pièges</b> : on dit <i>in the morning</i> mais <i>on Monday morning</i> ; <i>at night</i> mais <i>in the evening</i>. Pas de préposition avant <i>next, last, this, every</i> : <i>I'll see you next Friday.</i> Variante américaine : <i>on the weekend</i>.</p>",
+    "exercises": [
+      { "type": "fill", "q": "The meeting starts ______ 10 o'clock.", "answer": ["at"], "explanation": "at + heure précise." },
+      { "type": "fill", "q": "I'll send you the report ______ Monday.", "answer": ["on"], "explanation": "on + jour de la semaine." },
+      { "type": "fill", "q": "The project ends ______ June.", "answer": ["in"], "explanation": "in + mois." },
+      { "type": "fill", "q": "I never check my emails ______ the weekend.", "answer": ["at", "on"], "explanation": "at the weekend (britannique, néo-zélandais) ; on the weekend (américain)." },
+      { "type": "mcq", "q": "Let's meet ______ Friday morning.", "options": ["in", "on", "at"], "answer": 1, "explanation": "Jour + partie de la journée : on Friday morning." },
+      { "type": "fill", "q": "I'll call you back ______ ten minutes.", "answer": ["in"], "explanation": "in + durée = dans dix minutes." }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Tu travailles dans une petite équipe et ta charge de travail est trop lourde. Écris un court e-mail à ton manager (3 à 5 phrases) pour lui expliquer la situation et demander de l'aide.",
+    "checklist": [
+      "Une formule d'ouverture (Hi Tom,)",
+      "Le problème : ta workload est trop lourde",
+      "Une demande précise (help with…, go over my tasks)",
+      "Une proposition de rendez-vous avec une préposition de temps (on Tuesday, at 3 o'clock)",
+      "Une formule de fin (Thanks, Kind regards)"
+    ],
+    "items": [
+      {
+        "prompt": "E-mail à ton manager : tu as trop de travail avant le lancement de vendredi et tu voudrais en parler.",
+        "model": "Hi Tom,\n\nMy workload is very heavy this week, and I'm worried about the deadline on Friday. Could we go over my tasks together? Maybe someone could pitch in with the reports. Are you free on Tuesday at 3 o'clock?\n\nThanks,\nMia"
+      }
+    ]
+  }
+}
