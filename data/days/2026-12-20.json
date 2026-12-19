@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-20",
+  "title": "Au restaurant et au café ; les liaisons entre les mots",
+  "theme": "Vie quotidienne : restaurant, café et sorties",
+  "pronunciation_focus": "Les liaisons et l'enchaînement des mots (linking)",
+  "review": {
+    "intro": "5 questions sur hier (voyelles /ʊ/ et /uː/, in/on/at, travail en équipe) et 2 rappels de la séance du 13 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Dans quel mot la voyelle est-elle LONGUE (/uː/) ?",
+        "options": ["full", "fool", "good"],
+        "answer": 1,
+        "explanation": "fool /fuːl/ a un /uː/ long. Dans full /fʊl/ et good /ɡʊd/, la voyelle est courte."
+      },
+      {
+        "type": "fill",
+        "q": "Let's have a quick meeting ______ Tuesday.",
+        "answer": ["on"],
+        "explanation": "on + jour de la semaine."
+      },
+      {
+        "type": "fill",
+        "q": "The new office opens ______ September.",
+        "answer": ["in"],
+        "explanation": "in + mois."
+      },
+      {
+        "type": "mcq",
+        "q": "« Let's touch base on Monday » signifie :",
+        "options": ["Faisons un point rapide lundi", "Annulons lundi", "Touchons le sol lundi"],
+        "answer": 0,
+        "explanation": "touch base = faire un point rapide, reprendre contact."
+      },
+      {
+        "type": "tf",
+        "q": "On peut dire « I received many feedbacks ».",
+        "answer": false,
+        "explanation": "feedback est indénombrable : « a lot of feedback » ou « a piece of feedback »."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 13 décembre) Dans quel mot entend-on le son /ʃ/ (comme « ch » en français) ?",
+        "options": ["cheque", "she", "judge"],
+        "answer": 1,
+        "explanation": "she /ʃiː/ : /ʃ/. Cheque commence par /tʃ/ et judge par /dʒ/."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 13 décembre) Look at those black clouds! It ______ rain.",
+        "answer": ["is going to", "'s going to", "is gonna"],
+        "explanation": "Prévision basée sur un indice visible (les nuages) : be going to."
+      }
+    ]
+  },
+  "vocab": [
+    { "word": "book a table", "ipa": "/ˌbʊk ə ˈteɪbl/", "fr": "réserver une table", "example": "I'd like to book a table for four at seven o'clock.", "level": "courant" },
+    { "word": "takeaway", "ipa": "/ˈteɪkəweɪ/", "fr": "plat à emporter", "example": "Let's get a takeaway and watch a film at home.", "level": "courant" },
+    { "word": "starter", "ipa": "/ˈstɑːtə/", "fr": "entrée (plat)", "example": "I'll have the soup as a starter.", "level": "courant" },
+    { "word": "main course", "ipa": "/ˈmeɪn ˌkɔːs/", "fr": "plat principal", "example": "The main course comes with chips or salad.", "level": "courant" },
+    { "word": "tip", "ipa": "/tɪp/", "fr": "pourboire", "example": "We left a ten per cent tip for the waiter.", "level": "courant" },
+    { "word": "split the bill", "ipa": "/ˌsplɪt ðə ˈbɪl/", "fr": "partager l'addition", "example": "Shall we split the bill between the four of us?", "level": "courant" },
+    { "word": "grab a bite", "ipa": "/ˌɡræb ə ˈbaɪt/", "fr": "manger un morceau (rapidement)", "example": "Let's grab a bite before the film starts.", "level": "courant" },
+    { "word": "fully booked", "ipa": "/ˌfʊli ˈbʊkt/", "fr": "complet", "example": "Sorry, we're fully booked tonight.", "level": "courant" },
+    { "word": "help yourself", "ipa": "/ˌhelp jɔːˈself/", "fr": "sers-toi, servez-vous", "example": "There's plenty of food, so please help yourself.", "level": "courant" },
+    { "word": "my treat", "ipa": "/ˌmaɪ ˈtriːt/", "fr": "c'est moi qui offre", "example": "Put your wallet away: dinner is my treat.", "level": "courant" },
+    { "word": "leftovers", "ipa": "/ˈleftˌəʊvəz/", "fr": "restes (de repas)", "example": "I'll heat up the leftovers for lunch tomorrow.", "level": "courant" },
+    { "word": "dietary requirements", "ipa": "/ˌdaɪətri rɪˈkwaɪəmənts/", "fr": "régime alimentaire, contraintes alimentaires", "example": "Please tell us about any dietary requirements before the event.", "level": "courant" },
+    { "word": "sounds good", "ipa": "/ˌsaʊndz ˈɡʊd/", "fr": "ça me va, bonne idée", "example": "Dinner at eight? Sounds good to me.", "level": "courant" },
+    { "word": "ambience", "ipa": "/ˈæmbiəns/", "fr": "ambiance, atmosphère", "example": "The restaurant has a warm and relaxed ambience.", "level": "avancé" },
+    { "word": "cuisine", "ipa": "/kwɪˈziːn/", "fr": "cuisine (style de cuisine)", "example": "She loves Thai cuisine, especially the curries.", "level": "avancé" },
+    { "word": "complimentary", "ipa": "/ˌkɒmplɪˈmentri/", "fr": "offert, gratuit", "example": "Guests receive a complimentary glass of wine.", "level": "avancé" },
+    { "word": "overpriced", "ipa": "/ˌəʊvəˈpraɪst/", "fr": "trop cher (pour ce que c'est)", "example": "The food was good, but the drinks were overpriced.", "level": "avancé" },
+    { "word": "authentic", "ipa": "/ɔːˈθentɪk/", "fr": "authentique", "example": "It's an authentic Italian pizzeria run by a family from Naples.", "level": "avancé" },
+    { "word": "hospitality", "ipa": "/ˌhɒspɪˈtæləti/", "fr": "hospitalité ; secteur de la restauration et de l'hôtellerie", "example": "He has ten years of experience in the hospitality industry.", "level": "avancé" },
+    { "word": "generous", "ipa": "/ˈdʒenərəs/", "fr": "généreux, copieux", "example": "The portions are very generous, so come hungry.", "level": "avancé" }
+  ],
+  "vocab_note": "Piège : « the bill » (addition au restaurant) s'emploie surtout en anglais britannique et néo-zélandais ; les Américains disent « the check ». Et « takeaway » (britannique) = « takeout » (américain).",
+  "pronunciation": {
+    "title": "Les liaisons : enchaîner les mots (linking)",
+    "explanation_html": "<p>En anglais parlé, on ne dit pas les mots un par un : on les <b>enchaîne</b> pour former des groupes fluides. Quand un mot finit par une <b>consonne</b> et que le suivant commence par une <b>voyelle</b>, la consonne « glisse » sur la voyelle : <i>pick it up</i> se dit /ˈpɪkɪtʌp/ (« pi-ki-tup »), <i>turn off</i> /ˈtɜːnɒf/ (« tur-noff »).</p><ul><li><b>Consonne + voyelle</b> : <i>an apple</i> → « a-napple », <i>look at it</i> → « loo-ka-tit ».</li><li><b>Liaison en /r/</b> (anglais britannique) : un r écrit en fin de mot se prononce devant une voyelle : <i>far away</i> /ˌfɑːr əˈweɪ/, <i>doctor and nurse</i>.</li><li><b>Glissement /w/</b> après un son « ou » ou « o » : <i>go out</i> → « go-wout ». <b>Glissement /j/</b> après « i » ou « é » : <i>I agree</i> → « I-yagree », <i>she is</i> → « she-yis ».</li><li><b>Même consonne</b> : on ne la prononce qu'une fois, plus longue : <i>good day</i>, <i>black coffee</i>.</li></ul><p>Bonne nouvelle : le français fait déjà des enchaînements (« il_est », « avec_elle »). Il faut simplement le faire aussi en anglais, <b>sans ajouter de /z/ ou /n/ de liaison à la française</b> (pas de « zun apple »).</p>",
+    "french_pitfall": "Lire chaque mot séparément, avec une petite pause ou un « coup de glotte » avant la voyelle (« pick… it… up »). Résultat : on te comprend mais tu sonnes haché. Entraîne-toi à glisser la consonne finale sur le mot suivant.",
+    "words": [
+      { "word": "pick it up", "ipa": "/ˈpɪkɪtʌp/" },
+      { "word": "turn it off", "ipa": "/ˈtɜːnɪtɒf/" },
+      { "word": "an apple", "ipa": "/ənˈæpl/" },
+      { "word": "look at it", "ipa": "/ˈlʊkətɪt/" },
+      { "word": "not at all", "ipa": "/ˌnɒtətˈɔːl/" },
+      { "word": "far away", "ipa": "/ˌfɑːrəˈweɪ/" },
+      { "word": "go out", "ipa": "/ˌɡəʊwˈaʊt/" },
+      { "word": "I agree", "ipa": "/ˌaɪjəˈɡriː/" }
+    ],
+    "sentences": [
+      { "text": "Can I have an apple and a cup of tea?", "note": "an_apple, and_a, cup_of_tea : « a-napple-and-a cuppa tea »." },
+      { "text": "Pick it up and put it in a bag at eight o'clock.", "note": "pick_it_up_and_put_it_in_a_bag_at_eight : presque une seule « longue » syllabe liée." },
+      { "text": "I'd like to go out and eat at an Italian place.", "note": "go_out (glide /w/), eat_at_an_Italian : tout s'enchaîne." },
+      { "text": "The doctor is far away, but I agree it's all right.", "note": "doctor_is, far_away (/r/ de liaison en anglais britannique), I_agree (glide /j/)." }
+    ],
+    "tongue_twister": {
+      "text": "Add an extra egg and eat it all up at eight a.m.",
+      "tip": "Commence lentement en collant chaque consonne finale à la voyelle suivante, puis accélère sans faire de pause."
+    },
+    "protocol_html": "<p>1) Enregistre-toi avec ton téléphone en lisant d'abord les 8 groupes, puis les 4 phrases. 2) Écoute les expressions sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b>, puis compare : entends-tu des pauses là où l'audio n'en a pas ? 3) Refais les phrases en <b>marquant les liaisons</b> avec un petit trait sous tes doigts (tape sur la table à chaque syllabe accentuée). 4) Recommence 3 fois, un peu plus vite à chaque fois. Remarque : l'américain relie aussi fort (« wanna », « gonna »), mais le /r/ de liaison est surtout britannique ou néo-zélandais.</p>"
+  },
+  "reading": {
+    "title": "Samedi soir au café",
+    "text": "Last Saturday, Anna and her friend Jack wanted to eat out. Anna tried to book a table at a small Italian restaurant, but it was fully booked. \"No worries,\" said Jack. \"Let's grab a bite at the café on the corner instead.\"\n\nThe ambience was warm and friendly. Jack is vegetarian, so he asked the waiter about the menu, and the waiter explained every dish clearly. They ordered soup as a starter and pasta as a main course. The waiter also brought a complimentary basket of bread, which was a nice surprise.\n\nAt the end of the evening, Jack said, \"It's my treat!\" but Anna insisted on splitting the bill. They left a small tip and walked home. \"The portions were generous, and the food was authentic,\" Anna said. \"I'd go back there again at any time.\"",
+    "glossary": {
+      "eat out": "manger au restaurant",
+      "wanted": "voulait",
+      "tried": "a essayé (try)",
+      "book a table": "réserver une table",
+      "small": "petit",
+      "fully booked": "complet",
+      "No worries": "pas de souci",
+      "grab a bite": "manger un morceau",
+      "corner": { "ipa": "/ˈkɔːnə/", "fr": "coin (de rue)" },
+      "instead": { "ipa": "/ɪnˈsted/", "fr": "à la place" },
+      "ambience": "ambiance",
+      "warm": "chaleureux, chaud",
+      "friendly": { "ipa": "/ˈfrendli/", "fr": "sympathique, aimable" },
+      "vegetarian": { "ipa": "/ˌvedʒəˈteəriən/", "fr": "végétarien" },
+      "waiter": { "ipa": "/ˈweɪtə/", "fr": "serveur" },
+      "menu": { "ipa": "/ˈmenjuː/", "fr": "carte, menu" },
+      "explained": "a expliqué (explain)",
+      "dish": "plat",
+      "every": "chaque",
+      "clearly": "clairement",
+      "ordered": "ont commandé (order)",
+      "soup": "soupe",
+      "starter": "entrée",
+      "pasta": { "ipa": "/ˈpæstə/", "fr": "pâtes" },
+      "main course": "plat principal",
+      "brought": { "ipa": "/brɔːt/", "fr": "a apporté (bring)" },
+      "complimentary": "offert, gratuit",
+      "basket": { "ipa": "/ˈbɑːskɪt/", "fr": "panier, corbeille" },
+      "bread": "pain",
+      "surprise": "surprise",
+      "treat": "invitation, régal",
+      "my treat": "c'est moi qui offre",
+      "insisted on": "a insisté pour (insist on)",
+      "splitting the bill": "partager l'addition",
+      "tip": "pourboire",
+      "portions": { "ipa": "/ˈpɔːʃnz/", "fr": "portions" },
+      "generous": "copieux, généreux",
+      "authentic": "authentique",
+      "go back": "y retourner",
+      "at any time": "à tout moment"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Anna et Jack vont-ils au café ?",
+        "options": ["Le restaurant italien était complet", "Jack n'aime pas la cuisine italienne", "Le restaurant était trop cher"],
+        "answer": 0,
+        "explanation": "« it was fully booked » : le restaurant était complet."
+      },
+      {
+        "type": "tf",
+        "q": "Jack mange de la viande.",
+        "answer": false,
+        "explanation": "« Jack is vegetarian » : il est végétarien."
+      },
+      {
+        "type": "short",
+        "q": "Qu'est-ce que le serveur a offert à la table ?",
+        "answer": "Une corbeille de pain (a complimentary basket of bread).",
+        "explanation": "« a complimentary basket of bread »."
+      },
+      {
+        "type": "mcq",
+        "q": "À la fin du repas, qu'a décidé Anna ?",
+        "options": ["Laisser Jack payer", "Partager l'addition", "Ne pas laisser de pourboire"],
+        "answer": 1,
+        "explanation": "Jack dit « It's my treat », mais Anna « insisted on splitting the bill »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Le premier conditionnel : if + présent, will + verbe",
+    "explanation_html": "<p>Pour parler d'une situation <b>réelle ou probable</b> dans le futur : <b>If + présent simple, will + verbe</b>.</p><ul><li><i>If it rains, we'll stay at home.</i></li><li><i>I'll call you if I find your keys.</i> (l'ordre des deux parties peut changer ; une virgule seulement si « if » est en premier)</li></ul><p><b>Piège pour les francophones</b> : après <i>if</i>, on n'emploie <b>jamais will</b> (comme en français : « s'il pleut », et non « s'il pleuvra »). On dit <i>If I see her, I'll tell her.</i> et non <i>If I will see her…</i>. Même règle après <i>when, as soon as, once, before</i> : <i>I'll call you when I arrive.</i></p><p>Négation : <i>If we don't get a table, we'll eat outside.</i></p>",
+    "exercises": [
+      { "type": "fill", "q": "If it ______ tomorrow, we will stay at home. (rain)", "answer": ["rains"], "explanation": "if + présent simple (3e personne : rains)." },
+      { "type": "fill", "q": "If you ______ late, I'll start without you. (be)", "answer": ["are", "'re"], "explanation": "if + présent simple : you are." },
+      { "type": "fill", "q": "I ______ you if I find your keys. (tell)", "answer": ["will tell", "'ll tell"], "explanation": "Proposition principale : will + verbe." },
+      { "type": "mcq", "q": "Quelle phrase est correcte ?", "options": ["If I see her, I'll tell her.", "If I will see her, I'll tell her.", "If I'll see her, I tell her."], "answer": 0, "explanation": "Pas de will après if." },
+      { "type": "fill", "q": "If we ______ a table, we'll eat outside. (not / get)", "answer": ["don't get", "do not get"], "explanation": "Négation au présent simple : don't get." },
+      { "type": "fill", "q": "I'll call you ______ I arrive at the restaurant.", "answer": ["when", "as soon as", "once", "after"], "explanation": "Après when / as soon as / once, on emploie aussi le présent simple (arrive), pas le futur." }
+    ]
+  },
+  "production": {
+    "type": "translate",
+    "intro": "Traduis ces 4 phrases en anglais à l'oral ou à l'écrit, puis compare avec le modèle. Utilise le vocabulaire du jour (book a table, split the bill, my treat…).",
+    "items": [
+      {
+        "prompt": "Bonjour, je voudrais réserver une table pour quatre personnes à 19 h.",
+        "model": "Hello, I'd like to book a table for four people at 7 pm."
+      },
+      {
+        "prompt": "Est-ce que vous avez des options végétariennes ?",
+        "model": "Do you have any vegetarian options?"
+      },
+      {
+        "prompt": "On partage l'addition ? — Non, c'est moi qui offre !",
+        "model": "Shall we split the bill? – No, it's my treat!"
+      },
+      {
+        "prompt": "Si le restaurant est complet, on prendra un plat à emporter.",
+        "model": "If the restaurant is fully booked, we'll get a takeaway."
+      }
+    ]
+  }
+}
