@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-21",
+  "title": "L'entretien d'embauche en pratique ; le rythme de la phrase",
+  "theme": "Recherche d'emploi : préparer et réussir un entretien",
+  "pronunciation_focus": "Le rythme de la phrase (mots accentués et mots faibles)",
+  "review": {
+    "intro": "5 questions sur hier (liaisons, premier conditionnel, vocabulaire du restaurant) et 2 rappels de la séance du 14 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Comment dit-on naturellement « pick it up » à l'oral ?",
+        "options": ["« pick… it… up » (trois mots séparés)", "« pi-ki-tup » (la consonne glisse sur la voyelle)", "« pick-zit-up » (avec un /z/ de liaison)"],
+        "answer": 1,
+        "explanation": "Le /k/ final s'enchaîne avec « it », puis le /t/ avec « up » : /ˈpɪkɪtʌp/. Pas de /z/ ajouté comme en français."
+      },
+      {
+        "type": "fill",
+        "q": "If the café ______ full, we'll go somewhere else. (be)",
+        "answer": ["is", "'s"],
+        "explanation": "Premier conditionnel : if + présent simple, jamais will après if."
+      },
+      {
+        "type": "fill",
+        "q": "I'll text you as soon as I ______ home. (get)",
+        "answer": ["get", "arrive"],
+        "explanation": "Après as soon as, on emploie le présent simple pour parler du futur."
+      },
+      {
+        "type": "mcq",
+        "q": "« Dinner is my treat » signifie :",
+        "options": ["C'est moi qui offre le dîner", "Le dîner est un régal", "On partage l'addition"],
+        "answer": 0,
+        "explanation": "my treat = c'est moi qui invite, je paie."
+      },
+      {
+        "type": "tf",
+        "q": "Dans « a complimentary breakfast », complimentary veut dire que le petit-déjeuner fait des compliments.",
+        "answer": false,
+        "explanation": "complimentary = offert, gratuit. Un faux ami classique."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 14 décembre) Dans « a cup of tea », quel mot est normalement prononcé avec un schwa /əv/ ?",
+        "options": ["cup", "of", "tea"],
+        "answer": 1,
+        "explanation": "Les petits mots grammaticaux comme of sont faibles : /ə kʌp əv ˈtiː/."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 14 décembre) She works at ______ university in Auckland.",
+        "answer": ["a"],
+        "explanation": "university commence par le son /j/ (une consonne) : on dit a, pas an."
+      }
+    ]
+  },
+  "vocab": [
+    { "word": "job interview", "ipa": "/ˌdʒɒb ˈɪntəvjuː/", "fr": "entretien d'embauche (US : /ˈɪntərvjuː/)", "example": "I have a job interview at ten o'clock tomorrow.", "level": "courant" },
+    { "word": "hear back", "ipa": "/ˌhɪə ˈbæk/", "fr": "avoir une réponse (après avoir postulé)", "example": "I'm still waiting to hear back from the company.", "level": "courant" },
+    { "word": "dress code", "ipa": "/ˈdres ˌkəʊd/", "fr": "code vestimentaire", "example": "What's the dress code for the interview?", "level": "courant" },
+    { "word": "turn up", "ipa": "/ˌtɜːn ˈʌp/", "fr": "se présenter, arriver", "example": "Please turn up ten minutes early with your ID.", "level": "courant" },
+    { "word": "brush up on", "ipa": "/ˌbrʌʃ ˈʌp ɒn/", "fr": "réviser, remettre à niveau", "example": "I need to brush up on my Excel skills before I start.", "level": "courant" },
+    { "word": "walk someone through", "ipa": "/ˈwɔːk ˌsʌmwʌn ˈθruː/", "fr": "expliquer étape par étape à quelqu'un", "example": "Could you walk me through your last project?", "level": "courant" },
+    { "word": "under pressure", "ipa": "/ˌʌndə ˈpreʃə/", "fr": "sous pression", "example": "She stays calm when she's under pressure.", "level": "courant" },
+    { "word": "shake hands", "ipa": "/ˌʃeɪk ˈhændz/", "fr": "se serrer la main", "example": "We shook hands and sat down.", "level": "courant" },
+    { "word": "make a good impression", "ipa": "/ˌmeɪk ə ˌɡʊd ɪmˈpreʃn/", "fr": "faire bonne impression", "example": "Arriving on time helps you make a good impression.", "level": "courant" },
+    { "word": "team player", "ipa": "/ˌtiːm ˈpleɪə/", "fr": "personne qui travaille bien en équipe", "example": "We're looking for a friendly team player.", "level": "courant" },
+    { "word": "fit in", "ipa": "/ˌfɪt ˈɪn/", "fr": "s'intégrer, trouver sa place", "example": "He quickly fitted in with the rest of the team.", "level": "courant" },
+    { "word": "weakness", "ipa": "/ˈwiːknəs/", "fr": "point faible", "example": "My main weakness is that I say yes to everything.", "level": "courant" },
+    { "word": "nervous", "ipa": "/ˈnɜːvəs/", "fr": "stressé, anxieux", "example": "Everybody feels a bit nervous before an interview.", "level": "courant" },
+    { "word": "articulate", "ipa": "/ɑːˈtɪkjələt/", "fr": "qui s'exprime clairement et avec aisance", "example": "She is an articulate speaker who explains complex ideas simply.", "level": "avancé" },
+    { "word": "enthusiasm", "ipa": "/ɪnˈθjuːziæzəm/", "fr": "enthousiasme", "example": "He showed real enthusiasm for the role.", "level": "avancé" },
+    { "word": "adaptable", "ipa": "/əˈdæptəbl/", "fr": "capable de s'adapter, flexible", "example": "We need someone adaptable who can handle change.", "level": "avancé" },
+    { "word": "credentials", "ipa": "/krəˈdenʃlz/", "fr": "qualifications, références professionnelles", "example": "Her credentials are impressive: two degrees and ten years' experience.", "level": "avancé" },
+    { "word": "thorough", "ipa": "/ˈθʌrə/", "fr": "minutieux, approfondi (US : /ˈθɜːroʊ/)", "example": "He did a thorough check of the report before sending it.", "level": "avancé" },
+    { "word": "demonstrate", "ipa": "/ˈdemənstreɪt/", "fr": "démontrer, prouver", "example": "Use examples to demonstrate your skills.", "level": "avancé" },
+    { "word": "proactive", "ipa": "/prəʊˈæktɪv/", "fr": "qui prend les devants, proactif", "example": "A proactive employee solves problems before they grow.", "level": "avancé" }
+  ],
+  "vocab_note": "Piège : « interview » est un nom ET un verbe (They will interview five people), et on dit « have an interview », pas « make an interview ». Autre faux-ami : « nervous » = stressé, pas « énervé » (= annoyed / irritated).",
+  "pronunciation": {
+    "title": "Le rythme de la phrase : mots accentués et mots faibles",
+    "explanation_html": "<p>Le français découpe la phrase en syllabes de durée à peu près égale. L'anglais fonctionne autrement : il est rythmé par les <b>mots accentués</b>, qui reviennent à intervalles réguliers, comme les temps d'une mesure de musique.</p><ul><li><b>Mots de contenu</b> (noms, verbes principaux, adjectifs, adverbes, négations) : <b>longs, clairs, plus forts</b>.</li><li><b>Mots grammaticaux</b> (the, a, to, of, and, can, was, for…) : <b>courts, faibles, souvent avec un schwa /ə/</b>.</li></ul><p>Conséquence : <i>Dogs eat bones</i>, <i>The dogs eat the bones</i> et <i>The dogs will eat the bones</i> durent presque le même temps ! Les mots ajoutés (the, will) sont simplement « écrasés » entre les temps forts.</p><p><b>Comment faire :</b> tape doucement sur la table à chaque mot accentué (DOGS – EAT – BONES), à rythme régulier, et glisse les petits mots rapidement entre deux frappes. Ne prononce pas chaque syllabe avec la même force : c'est ce qui rend un accent « français » difficile à suivre.</p>",
+    "french_pitfall": "Donner la même longueur et la même force à toutes les syllabes (« ʃe-ɪz-ɡoʊ-ɪŋ-tu-ðə-ɔ-fɪs »). Résultat : les mots importants ne ressortent pas. Allonge les mots de contenu, et réduis tout le reste.",
+    "words": [
+      { "word": "Dogs eat bones.", "ipa": "/ˈdɒɡz ˈiːt ˈbəʊnz/" },
+      { "word": "The dogs eat the bones.", "ipa": "/ðə ˈdɒɡz ˈiːt ðə ˈbəʊnz/" },
+      { "word": "The dogs will eat the bones.", "ipa": "/ðə ˈdɒɡz wɪl ˈiːt ðə ˈbəʊnz/" },
+      { "word": "Walk me through it.", "ipa": "/ˈwɔːk mi ˈθruː ɪt/" },
+      { "word": "Tell me about yourself.", "ipa": "/ˈtel mi əˈbaʊt jɔːˈself/" },
+      { "word": "What do you do?", "ipa": "/ˈwɒt də jə ˈduː/" },
+      { "word": "I'll get back to you.", "ipa": "/aɪl ˈɡet ˈbæk tə jə/" },
+      { "word": "Thanks for coming in.", "ipa": "/ˈθæŋks fə ˈkʌmɪŋ ˈɪn/" }
+    ],
+    "sentences": [
+      { "text": "Tell me about your last job.", "note": "4 temps forts : TELL – LAST – JOB ; « me about your » est rapide et faible." },
+      { "text": "I can start on Monday if you like.", "note": "Temps forts : START – MON – LIKE. « can » faible : /kən/." },
+      { "text": "She wants to work for a company in Wellington.", "note": "WANTS – WORK – COM – WEL : « to », « for a » sont réduits (/tə/, /fər ə/)." },
+      { "text": "We'll let you know by the end of the week.", "note": "LET – KNOW – END – WEEK. « by the » et « of the » sont écrasés." }
+    ],
+    "tongue_twister": {
+      "text": "Dogs eat bones, the dogs eat the bones, the dogs will have eaten the bones.",
+      "tip": "Tape sur la table à chaque mot accentué : DOGS, EAT, BONES. Les trois phrases doivent durer à peu près pareil, même si elles s'allongent."
+    },
+    "protocol_html": "<p>1) Enregistre-toi en lisant les 8 groupes, puis les 4 phrases, <b>en tapant sur la table</b> à chaque mot accentué. 2) Écoute les mêmes phrases sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (et avec les boutons 🔊 du site) : les petits mots y sont-ils plus courts que chez toi ? 3) Refais l'enregistrement en allongeant les mots accentués et en réduisant les autres. 4) Compare tes deux versions : la deuxième doit sonner plus « anglais ».</p><p>Remarque : l'anglais néo-zélandais a le même rythme que l'anglais britannique ; un anglophone peut très bien te comprendre même avec quelques erreurs de sons, mais pas si le rythme est trop plat.</p>"
+  },
+  "reading": {
+    "title": "Le jour de l'entretien",
+    "text": "Maria had a job interview on Monday morning. She wanted to make a good impression, so she did her research and brushed up on the company's products the night before. The dress code was smart, so she wore a dark jacket.\n\nShe turned up fifteen minutes early. The manager shook her hand and asked her to walk him through her CV. Maria was nervous at first, but she spoke clearly and explained her experience with enthusiasm. When he asked about her weaknesses, she answered honestly: \"I sometimes spend too long on small details, but I'm learning to set time limits.\"\n\nAt the end, the manager said, \"You seem like a real team player. We'll be in touch by Friday.\" Maria thanked him and went home feeling hopeful. On Thursday she was still waiting to hear back, but she stayed positive. Then, on Friday morning, her phone rang.",
+    "glossary": {
+      "job interview": "entretien d'embauche",
+      "make a good impression": "faire bonne impression",
+      "research": { "ipa": "/rɪˈsɜːtʃ/", "fr": "recherches, documentation (do research = se renseigner)" },
+      "brushed up on": "a révisé (brush up on)",
+      "company's": "de l'entreprise",
+      "products": "produits",
+      "the night before": "la veille au soir",
+      "dress code": "code vestimentaire",
+      "smart": "élégant, bien habillé",
+      "wore": { "ipa": "/wɔː/", "fr": "portait (wear)" },
+      "jacket": "veste",
+      "turned up": "s'est présentée (turn up)",
+      "early": { "ipa": "/ˈɜːli/", "fr": "en avance, tôt" },
+      "manager": { "ipa": "/ˈmænɪdʒə/", "fr": "responsable, directeur" },
+      "shook": { "ipa": "/ʃʊk/", "fr": "a serré (shake)" },
+      "walk him through": "lui expliquer étape par étape",
+      "CV": "curriculum vitae",
+      "nervous": "stressé",
+      "at first": "au début",
+      "spoke": "a parlé (speak)",
+      "clearly": "clairement",
+      "explained": "a expliqué (explain)",
+      "experience": { "ipa": "/ɪkˈspɪəriəns/", "fr": "expérience" },
+      "enthusiasm": "enthousiasme",
+      "weaknesses": "points faibles",
+      "answered": "a répondu (answer)",
+      "honestly": { "ipa": "/ˈɒnɪstli/", "fr": "honnêtement" },
+      "spend too long on": "passer trop de temps sur",
+      "details": "détails",
+      "set time limits": "fixer des limites de temps",
+      "seem": "sembler",
+      "team player": "personne qui travaille bien en équipe",
+      "be in touch": "te recontacter, être en contact",
+      "thanked": "a remercié (thank)",
+      "hopeful": "plein d'espoir",
+      "hear back": "avoir une réponse",
+      "stayed": "est restée (stay)",
+      "positive": "positif, optimiste",
+      "rang": "a sonné (ring)"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Comment Maria s'est-elle préparée ?",
+        "options": ["Elle a révisé les produits de l'entreprise la veille", "Elle a appelé le directeur", "Elle a refait son CV"],
+        "answer": 0,
+        "explanation": "« She did her research and brushed up on the company's products the night before »."
+      },
+      {
+        "type": "tf",
+        "q": "Maria est arrivée en retard à l'entretien.",
+        "answer": false,
+        "explanation": "« She turned up fifteen minutes early » : elle est arrivée avec 15 minutes d'avance."
+      },
+      {
+        "type": "short",
+        "q": "Quel point faible Maria a-t-elle mentionné ?",
+        "answer": "Elle passe parfois trop de temps sur les petits détails.",
+        "explanation": "« I sometimes spend too long on small details », mais elle apprend à se fixer des limites de temps."
+      },
+      {
+        "type": "mcq",
+        "q": "Que s'est-il passé vendredi matin ?",
+        "options": ["Elle a reçu un e-mail de refus", "Son téléphone a sonné", "Elle est retournée à l'entreprise"],
+        "answer": 1,
+        "explanation": "« On Friday morning, her phone rang » : sans doute la réponse de l'entreprise."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Verbe + -ing ou verbe + to + infinitif ?",
+    "explanation_html": "<p>Quand deux verbes se suivent, le second prend soit <b>-ing</b>, soit <b>to + infinitif</b>, selon le premier verbe. Il faut les apprendre par groupes :</p><ul><li><b>+ to + infinitif</b> : want, need, hope, decide, plan, expect, agree, would like. <i>I decided to apply.</i></li><li><b>+ -ing</b> : enjoy, avoid, finish, keep, suggest, mind, practise. <i>She enjoys working in a team.</i></li></ul><p><b>Après une préposition, toujours -ing</b> : <i>good at working</i>, <i>thank you for coming</i>, <i>interested in learning</i>, et <b>look forward to + -ing</b> : <i>I look forward to meeting you.</i> (ici « to » est une préposition, pas le « to » de l'infinitif).</p><p><b>Piège pour les francophones</b> : on ne dit pas « I want that you come » ; on dit <i>I want you to come.</i> De même, ne dis pas « I enjoy to work » : <i>I enjoy working.</i></p>",
+    "exercises": [
+      { "type": "fill", "q": "I'm looking forward to ______ you on Monday. (meet)", "answer": ["meeting", "seeing"], "explanation": "look forward to + -ing (to est une préposition)." },
+      { "type": "fill", "q": "She decided ______ for the job. (apply)", "answer": ["to apply"], "explanation": "decide + to + infinitif." },
+      { "type": "fill", "q": "He enjoys ______ with customers. (work)", "answer": ["working"], "explanation": "enjoy + -ing." },
+      { "type": "fill", "q": "We hope ______ you again soon. (see)", "answer": ["to see"], "explanation": "hope + to + infinitif." },
+      { "type": "mcq", "q": "Quelle phrase est correcte ?", "options": ["I want working here.", "I want to work here.", "I want that I work here."], "answer": 1, "explanation": "want + to + infinitif. Jamais « want that »." },
+      { "type": "fill", "q": "Thank you for ______ me to the interview. (invite)", "answer": ["inviting"], "explanation": "Après une préposition (for), on emploie -ing." }
+    ]
+  },
+  "production": {
+    "type": "speak",
+    "intro": "Imagine que tu es en entretien et que le recruteur te dit : « Tell me about yourself. » Enregistre-toi avec ton téléphone pendant environ 45 secondes : ton métier ou tes études, ton expérience, un point fort, et pourquoi ce poste t'intéresse. Utilise au moins 4 mots du jour (hear back, team player, adaptable, proactive…) et marque bien le rythme : allonge les mots importants, réduis les petits mots. Puis compare avec le modèle.",
+    "seconds": 45,
+    "items": [
+      {
+        "prompt": "« Tell me about yourself. »",
+        "model": "Thank you for having me. I'm a project assistant with five years of experience in logistics. I'm adaptable and proactive, and I'm also a real team player, so I fit in quickly. In my last job, I helped to improve our delivery times by twenty per cent. I enjoy solving problems, and I'm good at working under pressure. I'm interested in this position because I would like to develop my skills in a larger company, and I'm looking forward to learning more about your team."
+      }
+    ]
+  }
+}
