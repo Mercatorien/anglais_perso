@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-22",
+  "title": "Expressions de tous les jours ; les consonnes finales",
+  "theme": "Expressions idiomatiques courantes (2) : parler naturellement au quotidien",
+  "pronunciation_focus": "Les consonnes finales (voisées / non voisées, sans « e » ajouté)",
+  "review": {
+    "intro": "5 questions sur hier (rythme de la phrase, verbe + -ing / to, vocabulaire de l'entretien) et 2 rappels de la séance du 15 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Dans « Tell me about your last job », quels mots sont les plus accentués ?",
+        "options": [
+          "TELL – LAST – JOB",
+          "ME – ABOUT – YOUR",
+          "Tous les mots pareil"
+        ],
+        "answer": 0,
+        "explanation": "Ce sont les mots de contenu (verbe, adjectif, nom). « me about your » est rapide et faible."
+      },
+      {
+        "type": "fill",
+        "q": "She suggested ______ the CV again. (check)",
+        "answer": [
+          "checking"
+        ],
+        "explanation": "suggest + -ing."
+      },
+      {
+        "type": "fill",
+        "q": "I decided ______ my job last year. (change)",
+        "answer": [
+          "to change"
+        ],
+        "explanation": "decide + to + infinitif."
+      },
+      {
+        "type": "mcq",
+        "q": "« I'm nervous » signifie :",
+        "options": [
+          "Je suis stressé",
+          "Je suis énervé",
+          "Je suis nerveux de nature"
+        ],
+        "answer": 0,
+        "explanation": "nervous = stressé, anxieux. Énervé = annoyed."
+      },
+      {
+        "type": "mcq",
+        "q": "« Could you walk me through the process? » veut dire :",
+        "options": [
+          "Peux-tu m'accompagner à pied ?",
+          "Peux-tu m'expliquer le processus étape par étape ?",
+          "Peux-tu traverser le processus ?"
+        ],
+        "answer": 1,
+        "explanation": "walk someone through = expliquer étape par étape."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 15 décembre) Après « Would you mind », on met le verbe :",
+        "options": [
+          "à l'infinitif (open)",
+          "en -ing (opening)",
+          "avec to (to open)"
+        ],
+        "answer": 1,
+        "explanation": "Would you mind opening the window? Mind + -ing."
+      },
+      {
+        "type": "tf",
+        "q": "(Rappel du 15 décembre) Dans une liste « apples, oranges and bananas », la voix monte sur chaque élément et descend sur le dernier.",
+        "answer": true,
+        "explanation": "Intonation montante pour « la liste continue », descendante pour finir."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "take your time",
+      "ipa": "/ˌteɪk jə ˈtaɪm/",
+      "fr": "prends ton temps (US : /jɔːr/)",
+      "example": "There's no rush, so take your time.",
+      "level": "courant"
+    },
+    {
+      "word": "worth it",
+      "ipa": "/ˈwɜːθ ɪt/",
+      "fr": "qui en vaut la peine",
+      "example": "The course was expensive, but it was worth it.",
+      "level": "courant"
+    },
+    {
+      "word": "you've got a point",
+      "ipa": "/juːv ˌɡɒt ə ˈpɔɪnt/",
+      "fr": "tu n'as pas tort, c'est juste",
+      "example": "You've got a point, we should check the price first.",
+      "level": "courant"
+    },
+    {
+      "word": "fed up",
+      "ipa": "/ˌfed ˈʌp/",
+      "fr": "en avoir marre",
+      "example": "I'm fed up with waiting for the bus.",
+      "level": "courant"
+    },
+    {
+      "word": "mess up",
+      "ipa": "/ˌmes ˈʌp/",
+      "fr": "rater, faire une bêtise",
+      "example": "I messed up the order and sent the wrong size.",
+      "level": "courant"
+    },
+    {
+      "word": "cheer up",
+      "ipa": "/ˌtʃɪər ˈʌp/",
+      "fr": "reprendre le moral (UK : /ˌtʃɪə ˈʌp/)",
+      "example": "Cheer up, tomorrow will be better.",
+      "level": "courant"
+    },
+    {
+      "word": "slip your mind",
+      "ipa": "/ˌslɪp jə ˈmaɪnd/",
+      "fr": "sortir de la tête, être oublié",
+      "example": "Sorry, your birthday completely slipped my mind.",
+      "level": "courant"
+    },
+    {
+      "word": "on purpose",
+      "ipa": "/ɒn ˈpɜːpəs/",
+      "fr": "exprès, volontairement",
+      "example": "I didn't break it on purpose.",
+      "level": "courant"
+    },
+    {
+      "word": "all of a sudden",
+      "ipa": "/ˌɔːl əv ə ˈsʌdn/",
+      "fr": "tout à coup",
+      "example": "All of a sudden, the lights went out.",
+      "level": "courant"
+    },
+    {
+      "word": "in the long run",
+      "ipa": "/ɪn ðə ˌlɒŋ ˈrʌn/",
+      "fr": "à long terme, au final",
+      "example": "Cooking at home is cheaper in the long run.",
+      "level": "courant"
+    },
+    {
+      "word": "hang out",
+      "ipa": "/ˌhæŋ ˈaʊt/",
+      "fr": "passer du temps, traîner (entre amis)",
+      "example": "We usually hang out at the beach on Sundays.",
+      "level": "courant"
+    },
+    {
+      "word": "call it a day",
+      "ipa": "/ˌkɔːl ɪt ə ˈdeɪ/",
+      "fr": "arrêter pour aujourd'hui",
+      "example": "We've done enough, so let's call it a day.",
+      "level": "courant"
+    },
+    {
+      "word": "get the hang of",
+      "ipa": "/ˌɡet ðə ˈhæŋ əv/",
+      "fr": "attraper le coup, comprendre le principe de",
+      "example": "It took me a week to get the hang of the new software.",
+      "level": "courant"
+    },
+    {
+      "word": "subtle",
+      "ipa": "/ˈsʌtl/",
+      "fr": "subtil, discret (le b est muet)",
+      "example": "There is a subtle difference between the two words.",
+      "level": "avancé"
+    },
+    {
+      "word": "tedious",
+      "ipa": "/ˈtiːdiəs/",
+      "fr": "fastidieux, ennuyeux",
+      "example": "Entering data by hand is a tedious job.",
+      "level": "avancé"
+    },
+    {
+      "word": "resilient",
+      "ipa": "/rɪˈzɪliənt/",
+      "fr": "résilient, qui rebondit",
+      "example": "Small businesses have to be resilient in a crisis.",
+      "level": "avancé"
+    },
+    {
+      "word": "nuance",
+      "ipa": "/ˈnjuːɑːns/",
+      "fr": "nuance (US : /ˈnuːɑːns/)",
+      "example": "Something is lost in translation: the nuance of the joke.",
+      "level": "avancé"
+    },
+    {
+      "word": "convey",
+      "ipa": "/kənˈveɪ/",
+      "fr": "transmettre, communiquer",
+      "example": "Try to convey your ideas in simple words.",
+      "level": "avancé"
+    },
+    {
+      "word": "pragmatic",
+      "ipa": "/præɡˈmætɪk/",
+      "fr": "pragmatique, réaliste",
+      "example": "We need a pragmatic solution, not a perfect one.",
+      "level": "avancé"
+    },
+    {
+      "word": "trivial",
+      "ipa": "/ˈtrɪviəl/",
+      "fr": "insignifiant, sans importance",
+      "example": "It's a trivial problem and easy to fix.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Piège : « fed up » est familier mais très courant ; « I'm fed up with it » = j'en ai marre. Ne le confonds pas avec « full up » (rassasié). Et dans « subtle », le b est muet : /ˈsʌtl/.",
+  "pronunciation": {
+    "title": "Les consonnes finales : voisées ou non voisées, sans « e » ajouté",
+    "explanation_html": "<p>En anglais, beaucoup de mots finissent par une consonne, et cette consonne finale change le sens : <i>bad</i> /d/ ≠ <i>bat</i> /t/, <i>rice</i> /s/ ≠ <i>rise</i> /z/.</p><ul><li><b>Ne rajoute pas de « e » à la fin</b> : <i>bag</i> se dit /bæɡ/, pas « bagueuh » /bæɡə/. Arrête simplement le son : la bouche se ferme, c'est tout.</li><li><b>Garde les consonnes voisées voisées</b> (/b d ɡ v z/) : mets la main sur la gorge, elle doit vibrer, même à la fin du mot. Ne les transforme pas en /p t k f s/.</li><li><b>Allonge la voyelle avant une consonne voisée</b> : <i>seed</i> /siːd/ a une voyelle plus longue que <i>seat</i> /siːt/. C'est souvent cette longueur, plus que le /d/ lui-même, qui permet au locuteur de t'entendre.</li><li><b>Consonnes non voisées</b> (/p t k f s/) : voyelle courte, consonne nette et sans souffle trop fort.</li></ul>",
+    "french_pitfall": "Ajouter un petit « e » après la consonne finale (« bagueuh », « bedeu ») ou, au contraire, durcir la consonne finale voisée (bad → bat). Ferme la bouche franchement sans voyelle ajoutée, et allonge la voyelle avant /b d ɡ v z/.",
+    "pairs": [
+      {
+        "a": "bad",
+        "a_ipa": "/bæd/",
+        "b": "bat",
+        "b_ipa": "/bæt/"
+      },
+      {
+        "a": "back",
+        "a_ipa": "/bæk/",
+        "b": "bag",
+        "b_ipa": "/bæɡ/"
+      },
+      {
+        "a": "cap",
+        "a_ipa": "/kæp/",
+        "b": "cab",
+        "b_ipa": "/kæb/"
+      },
+      {
+        "a": "right",
+        "a_ipa": "/raɪt/",
+        "b": "ride",
+        "b_ipa": "/raɪd/"
+      },
+      {
+        "a": "seat",
+        "a_ipa": "/siːt/",
+        "b": "seed",
+        "b_ipa": "/siːd/"
+      },
+      {
+        "a": "rice",
+        "a_ipa": "/raɪs/",
+        "b": "rise",
+        "b_ipa": "/raɪz/"
+      },
+      {
+        "a": "price",
+        "a_ipa": "/praɪs/",
+        "b": "prize",
+        "b_ipa": "/praɪz/"
+      },
+      {
+        "a": "safe",
+        "a_ipa": "/seɪf/",
+        "b": "save",
+        "b_ipa": "/seɪv/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "I put the red bag on the bed.",
+        "note": "Ferme franchement bag, red, bed, sans « e » final."
+      },
+      {
+        "text": "Could you add the tip to the bill?",
+        "note": "add : /æd/ ; le d reste voisé."
+      },
+      {
+        "text": "The price of rice has gone up.",
+        "note": "price /s/, rice /s/ : non voisés ; a gone up : liaison /ɡɒnˈʌp/."
+      },
+      {
+        "text": "We need a safe place to save the files.",
+        "note": "safe /f/ non voisé, save /v/ voisé : la voyelle de save est plus longue."
+      }
+    ],
+    "tongue_twister": {
+      "text": "A big bad dog hid the red bag in a bed.",
+      "tip": "Chaque mot finit net : big, bad, dog, hid, red, bag, bed. Aucun « e » ajouté, aucun /t/ ou /k/ à la place des /d/ et /ɡ/."
+    },
+    "protocol_html": "<p>1) Enregistre-toi en disant chaque paire (bad – bat, back – bag…) avec le téléphone. 2) Écoute les mêmes mots sur <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> et avec les boutons 🔊 du site : la voyelle est-elle plus longue avant /d/, /ɡ/, /z/ ? 3) Recommence en ajoutant un geste : main sur la gorge pour sentir la vibration. 4) Compare tes deux versions : la deuxième doit finir plus net, sans « e ».</p>"
+  },
+  "reading": {
+    "title": "Une première semaine difficile",
+    "text": "Tom started a new job in Auckland last month. At first, everything felt confusing. He made a few mistakes in the computer system, and one afternoon he forgot to send an important report. It slipped his mind completely, and he felt terrible.\n\nHis colleague Sara noticed that he was fed up. \"Don't worry,\" she said. \"You're still learning. Take your time.\" She showed him a simple way to check his work, and little by little Tom got the hang of the system.\n\nOn Friday, his manager said, \"Your reports are much clearer now.\" Tom smiled. All of a sudden, the job felt easier. That evening, he and some colleagues hung out at a café near the office. Tom realised that the first weeks had been hard but worth it. In the long run, he thought, a few mistakes are just part of learning. When the café closed, they all agreed it was time to call it a day.",
+    "glossary": {
+      "at first": "au début",
+      "confusing": "déroutant, pas clair",
+      "mistakes": "erreurs",
+      "system": {
+        "ipa": "/ˈsɪstəm/",
+        "fr": "système"
+      },
+      "afternoon": {
+        "ipa": "/ˌɑːftəˈnuːn/",
+        "fr": "après-midi"
+      },
+      "forgot": "a oublié (forget)",
+      "important": {
+        "ipa": "/ɪmˈpɔːtnt/",
+        "fr": "important"
+      },
+      "report": "rapport, compte rendu",
+      "slipped his mind": "lui est sorti de la tête (slip your mind)",
+      "completely": "complètement",
+      "terrible": "affreux, très mal",
+      "colleague": {
+        "ipa": "/ˈkɒliːɡ/",
+        "fr": "collègue"
+      },
+      "colleagues": {
+        "ipa": "/ˈkɒliːɡz/",
+        "fr": "collègues"
+      },
+      "noticed": "a remarqué (notice)",
+      "fed up": "en avoir marre",
+      "Take your time": "prends ton temps",
+      "take your time": "prends ton temps",
+      "showed": "a montré (show)",
+      "simple": "simple",
+      "check": "vérifier",
+      "little by little": "petit à petit",
+      "got the hang of": "a pris le coup de main de (get the hang of)",
+      "manager": {
+        "ipa": "/ˈmænɪdʒə/",
+        "fr": "responsable"
+      },
+      "clearer": "plus clair",
+      "all of a sudden": "tout à coup",
+      "easier": "plus facile",
+      "hung out": "ont traîné ensemble (hang out)",
+      "café": {
+        "ipa": "/ˈkæfeɪ/",
+        "fr": "café (lieu)"
+      },
+      "near": "près de",
+      "office": "bureau",
+      "realised": "a réalisé, s'est rendu compte (realise)",
+      "worth it": "qui en valait la peine",
+      "in the long run": "à long terme",
+      "closed": "a fermé (close)",
+      "agreed": "ont été d'accord (agree)",
+      "call it a day": "arrêter pour aujourd'hui",
+      "learning": "apprentissage; fait d'apprendre",
+      "evening": "soir",
+      "weeks": "semaines",
+      "smiled": "a souri (smile)",
+      "started": "a commencé (start)"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Tom se sent-il mal ?",
+        "options": [
+          "Il a perdu son travail",
+          "Il a fait des erreurs et oublié un rapport",
+          "Il est arrivé en retard à une réunion"
+        ],
+        "answer": 1,
+        "explanation": "« He made a few mistakes ... forgot to send an important report »."
+      },
+      {
+        "type": "tf",
+        "q": "Sara dit à Tom de se dépêcher.",
+        "answer": false,
+        "explanation": "Elle lui dit « Take your time » : prends ton temps."
+      },
+      {
+        "type": "short",
+        "q": "Que fait Tom avec ses collègues vendredi soir ?",
+        "answer": "Il traîne avec eux dans un café près du bureau.",
+        "explanation": "« He and some colleagues hung out at a café near the office »."
+      },
+      {
+        "type": "mcq",
+        "q": "Que pense Tom à la fin ?",
+        "options": [
+          "Les erreurs font partie de l'apprentissage",
+          "Il doit changer de travail",
+          "Le travail restera toujours difficile"
+        ],
+        "answer": 0,
+        "explanation": "« A few mistakes are just part of learning »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "used to + infinitif, et be / get used to + -ing",
+    "explanation_html": "<p><b>used to + infinitif</b> : une habitude ou un état du passé qui n'existe plus. <i>I used to live in Lyon.</i> (j'habitais à Lyon, plus maintenant). Négatif et question : <i>I didn't use to smoke</i>, <i>Did you use to play tennis?</i> (sans -d après did).</p><p><b>be used to + nom ou -ing</b> : être habitué à. <i>I'm used to driving on the left.</i> <b>get used to + -ing</b> : s'habituer à. <i>I'm getting used to the weather.</i></p><p><b>Piège</b> : après be/get used to, « to » est une préposition, donc on met -ing (jamais l'infinitif). Pour le passé, <i>I used to</i> ≠ <i>I'm used to</i>.</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "I ______ live in Lyon, but now I live in Auckland.",
+        "answer": [
+          "used to"
+        ],
+        "explanation": "used to + infinitif : une situation passée terminée."
+      },
+      {
+        "type": "fill",
+        "q": "Did you ______ play tennis when you were young?",
+        "answer": [
+          "use to"
+        ],
+        "explanation": "Après did, on dit use to (sans -d)."
+      },
+      {
+        "type": "fill",
+        "q": "I'm not used to ______ on the left. (drive)",
+        "answer": [
+          "driving"
+        ],
+        "explanation": "be used to + -ing."
+      },
+      {
+        "type": "mcq",
+        "q": "Quelle phrase est correcte ?",
+        "options": [
+          "I'm used to get up early.",
+          "I'm used to getting up early.",
+          "I used to getting up early."
+        ],
+        "answer": 1,
+        "explanation": "be used to + -ing."
+      },
+      {
+        "type": "fill",
+        "q": "It was hard at first, but I'm getting ______ to the weather.",
+        "answer": [
+          "used"
+        ],
+        "explanation": "get used to = s'habituer à."
+      },
+      {
+        "type": "mcq",
+        "q": "« Il y a quelques années, je fumais (je ne fume plus). »",
+        "options": [
+          "I was used to smoke.",
+          "I used to smoke.",
+          "I'm used to smoking."
+        ],
+        "answer": 1,
+        "explanation": "used to + infinitif pour une habitude passée terminée."
+      }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Un nouveau collègue a une première semaine difficile. Écris-lui un court message (3 à 5 phrases) pour l'encourager. Utilise au moins 3 expressions du jour. Compare avec le modèle.",
+    "checklist": [
+      "3 à 5 phrases",
+      "Au moins 3 expressions du jour (take your time, cheer up, worth it, you've got a point, hang out, in the long run…)",
+      "Une invitation à passer du temps ensemble"
+    ],
+    "items": [
+      {
+        "prompt": "Écris un message à un collègue qui en a marre de sa première semaine.",
+        "model": "Hi Ben, I know you're fed up this week, but cheer up! It was hard for me at first too, and I messed up a few things. Take your time, and you'll get the hang of it soon. In the long run, it will be worth it. Do you want to hang out after work on Friday?"
+      }
+    ]
+  }
+}
