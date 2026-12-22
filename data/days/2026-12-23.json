@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-23",
+  "title": "Téléphone et e-mails ; le son /ŋ/",
+  "theme": "Anglais professionnel : téléphone et e-mails",
+  "pronunciation_focus": "Le son /ŋ/ (sing, thing, morning) sans /ɡ/ ni /n/",
+  "review": {
+    "intro": "5 questions sur hier (consonnes finales, expressions du quotidien, used to) et 2 rappels de la séance du 16 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Comment prononce-t-on « bag » à la fin ?",
+        "options": [
+          "/bæɡ/ : on ferme la bouche, sans voyelle ajoutée",
+          "/bæɡə/ avec un petit « e » final",
+          "/bæk/ avec un /k/ dur"
+        ],
+        "answer": 0,
+        "explanation": "Consonne voisée finale : on garde la vibration et on n'ajoute pas de « e »."
+      },
+      {
+        "type": "fill",
+        "q": "I'm getting used to ______ in English. (work)",
+        "answer": [
+          "working"
+        ],
+        "explanation": "get used to + -ing."
+      },
+      {
+        "type": "mcq",
+        "q": "« It slipped my mind » signifie :",
+        "options": [
+          "Ça m'est sorti de la tête",
+          "Ça m'a glissé dans les mains",
+          "Ça m'a rendu fou"
+        ],
+        "answer": 0,
+        "explanation": "slip your mind = être oublié."
+      },
+      {
+        "type": "tf",
+        "q": "« Let's hang out on Friday » veut dire : accrochons quelque chose dehors vendredi.",
+        "answer": false,
+        "explanation": "hang out = passer du temps ensemble, traîner entre amis."
+      },
+      {
+        "type": "mcq",
+        "q": "« The course was expensive, but it was worth it » signifie :",
+        "options": [
+          "Le cours en valait la peine",
+          "Le cours valait cher",
+          "Le cours était inutile"
+        ],
+        "answer": 0,
+        "explanation": "worth it = qui en vaut la peine."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 16 décembre) This laptop is ______ than that one. (cheap)",
+        "answer": [
+          "cheaper"
+        ],
+        "explanation": "Adjectif court : cheap → cheaper."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 16 décembre) Quel mot a la voyelle /ʌ/ ?",
+        "options": [
+          "cut",
+          "cat",
+          "bed"
+        ],
+        "answer": 0,
+        "explanation": "cut /kʌt/ ; cat /kæt/ ; bed /bed/."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "call back",
+      "ipa": "/ˌkɔːl ˈbæk/",
+      "fr": "rappeler (par téléphone)",
+      "example": "I'm in a meeting, can I call you back in ten minutes?",
+      "level": "courant"
+    },
+    {
+      "word": "on hold",
+      "ipa": "/ɒn ˈhəʊld/",
+      "fr": "en attente (au téléphone) (US : /ɑːn ˈhoʊld/)",
+      "example": "I was on hold for twenty minutes before someone answered.",
+      "level": "courant"
+    },
+    {
+      "word": "put through",
+      "ipa": "/ˌpʊt ˈθruː/",
+      "fr": "passer quelqu'un en ligne",
+      "example": "Could you put me through to the sales team, please?",
+      "level": "courant"
+    },
+    {
+      "word": "hang up",
+      "ipa": "/ˌhæŋ ˈʌp/",
+      "fr": "raccrocher",
+      "example": "He hung up before I could explain.",
+      "level": "courant"
+    },
+    {
+      "word": "leave a message",
+      "ipa": "/ˌliːv ə ˈmesɪdʒ/",
+      "fr": "laisser un message",
+      "example": "If nobody answers, just leave a message.",
+      "level": "courant"
+    },
+    {
+      "word": "speak up",
+      "ipa": "/ˌspiːk ˈʌp/",
+      "fr": "parler plus fort",
+      "example": "Sorry, could you speak up? I can't hear you.",
+      "level": "courant"
+    },
+    {
+      "word": "cut off",
+      "ipa": "/ˌkʌt ˈɒf/",
+      "fr": "couper (la ligne), être coupé",
+      "example": "We were cut off in the middle of the call.",
+      "level": "courant"
+    },
+    {
+      "word": "forward",
+      "ipa": "/ˈfɔːwəd/",
+      "fr": "transférer (un e-mail)",
+      "example": "Could you forward me the invoice, please?",
+      "level": "courant"
+    },
+    {
+      "word": "reply",
+      "ipa": "/rɪˈplaɪ/",
+      "fr": "répondre",
+      "example": "I'll reply to your email this afternoon.",
+      "level": "courant"
+    },
+    {
+      "word": "let me know",
+      "ipa": "/ˌlet mi ˈnəʊ/",
+      "fr": "dis-moi, fais-moi savoir (US : /ˈnoʊ/)",
+      "example": "Let me know if you need any help.",
+      "level": "courant"
+    },
+    {
+      "word": "double-check",
+      "ipa": "/ˌdʌbl ˈtʃek/",
+      "fr": "revérifier",
+      "example": "Please double-check the address before you send it.",
+      "level": "courant"
+    },
+    {
+      "word": "as soon as possible",
+      "ipa": "/əz ˌsuːn əz ˈpɒsəbl/",
+      "fr": "dès que possible (ASAP)",
+      "example": "Please send the form as soon as possible.",
+      "level": "courant"
+    },
+    {
+      "word": "apologise",
+      "ipa": "/əˈpɒlədʒaɪz/",
+      "fr": "s'excuser (US : apologize)",
+      "example": "I apologise for the late reply.",
+      "level": "courant"
+    },
+    {
+      "word": "clarify",
+      "ipa": "/ˈklærəfaɪ/",
+      "fr": "clarifier, préciser",
+      "example": "Could you clarify what you mean by 'next week'?",
+      "level": "avancé"
+    },
+    {
+      "word": "concise",
+      "ipa": "/kənˈsaɪs/",
+      "fr": "concis, bref et clair",
+      "example": "Keep your email short and concise.",
+      "level": "avancé"
+    },
+    {
+      "word": "enquiry",
+      "ipa": "/ɪnˈkwaɪəri/",
+      "fr": "demande de renseignements (US : inquiry, /ˈɪŋkwəri/)",
+      "example": "We received an enquiry about our prices this morning.",
+      "level": "avancé"
+    },
+    {
+      "word": "acknowledge",
+      "ipa": "/əkˈnɒlɪdʒ/",
+      "fr": "accuser réception, reconnaître",
+      "example": "Please acknowledge receipt of this email.",
+      "level": "avancé"
+    },
+    {
+      "word": "courteous",
+      "ipa": "/ˈkɜːtiəs/",
+      "fr": "courtois, poli",
+      "example": "The staff were always courteous and helpful.",
+      "level": "avancé"
+    },
+    {
+      "word": "prompt",
+      "ipa": "/prɒmpt/",
+      "fr": "rapide, immédiat (US : /prɑːmpt/)",
+      "example": "Thank you for your prompt reply.",
+      "level": "avancé"
+    },
+    {
+      "word": "appreciate",
+      "ipa": "/əˈpriːʃieɪt/",
+      "fr": "apprécier, être reconnaissant de",
+      "example": "I'd appreciate it if you could call me back today.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Piège : on dit « reply to an email » (avec to) mais « answer the phone / answer an email » (sans to). Et « enquiry » (UK) = « inquiry » (US).",
+  "pronunciation": {
+    "title": "Le son /ŋ/ : sing, thing, morning (sans /ɡ/ et sans /n/)",
+    "explanation_html": "<p>Le son <b>/ŋ/</b> s'écrit <i>ng</i> à la fin des mots (<i>sing, thing, morning</i>) et dans tous les mots en <i>-ing</i>. Tu le connais déjà en français : c'est la fin de <i>parking</i>, <i>camping</i> ou <i>shopping</i>.</p><ul><li><b>Position</b> : le fond de la langue monte et touche le voile du palais (le fond de la bouche), comme pour un /k/ ou un /ɡ/, mais le son sort par le nez. La pointe de la langue reste en bas, derrière les dents du bas.</li><li><b>Ne rajoute pas de /ɡ/</b> à la fin : <i>sing</i> = /sɪŋ/, pas « singue ».</li><li><b>Ne le remplace pas par /n/</b> : <i>sing</i> ≠ <i>sin</i>. Pour /n/, la pointe de la langue monte derrière les dents du haut.</li><li><b>Ne fais pas de voyelle nasale</b> comme en français (« -ain ») : <i>morning</i> n'est pas « morn-ain ».</li><li><b>Exception</b> : au milieu de certains mots, on entend /ŋɡ/ : <i>finger</i> /ˈfɪŋɡə/, <i>language</i> /ˈlæŋɡwɪdʒ/, <i>longer</i> /ˈlɒŋɡə/. Mais <i>singer</i> /ˈsɪŋə/ et <i>hanger</i> /ˈhæŋə/ n'ont pas de /ɡ/. Astuce : si le mot vient d'un verbe + -er (sing → singer), pas de /ɡ/.</li></ul><p>Dans <i>-ing</i> non accentué, la voyelle est courte : /ɪŋ/, souvent proche de /ɪŋ/ très relâché, jamais /iːŋ/.</p>",
+    "french_pitfall": "Dire « sing-gue » (ajouter /ɡ/), « sin » (remplacer par /n/) ou « -ain » (voyelle nasale). Garde le fond de la langue contre le palais et laisse sortir le son par le nez, sans le relâcher en /ɡ/.",
+    "pairs": [
+      {
+        "a": "sing",
+        "a_ipa": "/sɪŋ/",
+        "b": "sin",
+        "b_ipa": "/sɪn/"
+      },
+      {
+        "a": "thing",
+        "a_ipa": "/θɪŋ/",
+        "b": "thin",
+        "b_ipa": "/θɪn/"
+      },
+      {
+        "a": "wing",
+        "a_ipa": "/wɪŋ/",
+        "b": "win",
+        "b_ipa": "/wɪn/"
+      },
+      {
+        "a": "rang",
+        "a_ipa": "/ræŋ/",
+        "b": "ran",
+        "b_ipa": "/ræn/"
+      },
+      {
+        "a": "sung",
+        "a_ipa": "/sʌŋ/",
+        "b": "sun",
+        "b_ipa": "/sʌn/"
+      },
+      {
+        "a": "song",
+        "a_ipa": "/sɒŋ/",
+        "b": "son",
+        "b_ipa": "/sʌn/"
+      },
+      {
+        "a": "king",
+        "a_ipa": "/kɪŋ/",
+        "b": "kin",
+        "b_ipa": "/kɪn/"
+      },
+      {
+        "a": "bang",
+        "a_ipa": "/bæŋ/",
+        "b": "ban",
+        "b_ipa": "/bæn/"
+      }
+    ],
+    "words": [
+      {
+        "word": "morning",
+        "ipa": "/ˈmɔːnɪŋ/"
+      },
+      {
+        "word": "calling",
+        "ipa": "/ˈkɔːlɪŋ/"
+      },
+      {
+        "word": "finger",
+        "ipa": "/ˈfɪŋɡə/"
+      },
+      {
+        "word": "singer",
+        "ipa": "/ˈsɪŋə/"
+      },
+      {
+        "word": "language",
+        "ipa": "/ˈlæŋɡwɪdʒ/"
+      },
+      {
+        "word": "thank",
+        "ipa": "/θæŋk/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "I'm looking forward to hearing from you.",
+        "note": "looking /ˈlʊkɪŋ/, hearing /ˈhɪərɪŋ/ : deux /ŋ/ sans /ɡ/."
+      },
+      {
+        "text": "She was ringing the hotel this morning.",
+        "note": "ringing /ˈrɪŋɪŋ/ : deux /ŋ/ de suite."
+      },
+      {
+        "text": "Thank you for calling; I'm sending the details now.",
+        "note": "thank /θæŋk/ : /ŋ/ puis /k/ ; sending /ˈsendɪŋ/."
+      },
+      {
+        "text": "The singer is bringing a long song.",
+        "note": "singer sans /ɡ/ ; long /lɒŋ/ et song /sɒŋ/ : US /lɔːŋ/, /sɔːŋ/."
+      }
+    ],
+    "tongue_twister": {
+      "text": "The king was singing a long song while ringing the bell.",
+      "tip": "Chaque -ing finit en /ŋ/ : ne rajoute pas de /ɡ/ et ne descends pas vers /n/."
+    },
+    "protocol_html": "<p>1) Enregistre-toi avec le téléphone en disant les paires (sing – sin, thing – thin…). 2) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> et les boutons 🔊 du site. 3) Astuce : pince doucement le nez en disant <i>sing</i> ; le son doit continuer à sortir par le nez ; avec <i>sin</i>, il sort aussi, mais ta langue touche derrière les dents du haut. 4) Réécoute-toi : aucun « gue » à la fin des mots en -ing.</p>"
+  },
+  "reading": {
+    "title": "Un appel difficile à la réception",
+    "text": "Lena works at a hotel reception in Wellington. This morning, a guest rang to ask about his booking. The line was bad and kept cutting out, so she asked him to speak up. He wanted to change the dates, but Lena was not sure about the new price. She put him on hold, checked the system, and then called him back.\n\nAfter the call, she wrote a short and courteous email to confirm everything. She tried to be concise. \"Thank you for your enquiry,\" she wrote. \"Please let me know if these dates are correct. I'm sending the details in the attachment, and I'm looking forward to hearing from you.\"\n\nThe guest replied within an hour. He thanked her for the prompt answer, and Lena felt relieved. Speaking on the phone is still stressful, but she is getting better, one call at a time.",
+    "glossary": {
+      "reception": {
+        "ipa": "/rɪˈsepʃn/",
+        "fr": "réception (d'hôtel)"
+      },
+      "hotel": {
+        "ipa": "/həʊˈtel/",
+        "fr": "hôtel"
+      },
+      "guest": {
+        "ipa": "/ɡest/",
+        "fr": "client, invité"
+      },
+      "rang": "a téléphoné (ring)",
+      "booking": "réservation",
+      "line": "ligne (téléphonique)",
+      "kept cutting out": "n'arrêtait pas de couper",
+      "cutting out": "coupait (la ligne)",
+      "speak up": "parler plus fort",
+      "dates": "dates",
+      "price": "prix",
+      "put him on hold": "l'a mis en attente",
+      "on hold": "en attente",
+      "system": {
+        "ipa": "/ˈsɪstəm/",
+        "fr": "système"
+      },
+      "checked": "a vérifié (check)",
+      "called him back": "l'a rappelé",
+      "after": "après",
+      "call": "appel",
+      "wrote": "a écrit (write)",
+      "courteous": {
+        "ipa": "/ˈkɜːtiəs/",
+        "fr": "courtois, poli"
+      },
+      "confirm": "confirmer",
+      "everything": "tout",
+      "tried": "a essayé (try)",
+      "concise": {
+        "ipa": "/kənˈsaɪs/",
+        "fr": "concis"
+      },
+      "enquiry": {
+        "ipa": "/ɪnˈkwaɪəri/",
+        "fr": "demande de renseignements"
+      },
+      "let me know": "fais-moi savoir",
+      "correct": "correct, exact",
+      "sending": "envoyant (send)",
+      "details": "détails",
+      "attachment": "pièce jointe",
+      "looking forward to": "avoir hâte de",
+      "hearing from you": "avoir de tes nouvelles",
+      "hearing": {
+        "ipa": "/ˈhɪərɪŋ/",
+        "fr": "le fait d'entendre"
+      },
+      "replied": "a répondu (reply)",
+      "within an hour": "en moins d'une heure",
+      "within": "dans un délai de",
+      "thanked": "a remercié (thank)",
+      "prompt": {
+        "ipa": "/prɒmpt/",
+        "fr": "rapide"
+      },
+      "answer": {
+        "ipa": "/ˈɑːnsə/",
+        "fr": "réponse"
+      },
+      "felt": "a ressenti (feel)",
+      "relieved": {
+        "ipa": "/rɪˈliːvd/",
+        "fr": "soulagé"
+      },
+      "speaking": "le fait de parler",
+      "stressful": "stressant",
+      "getting better": "s'améliorer",
+      "one call at a time": "un appel à la fois",
+      "works": "travaille",
+      "wanted": "voulait",
+      "change": "changer",
+      "sure": "sûr",
+      "asked": "a demandé (ask)",
+      "short": "court",
+      "thank you": "merci",
+      "please": "s'il te plaît",
+      "phone": "téléphone",
+      "still": "encore, toujours",
+      "morning": {
+        "ipa": "/ˈmɔːnɪŋ/",
+        "fr": "matin"
+      }
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Lena demande-t-elle au client de parler plus fort ?",
+        "options": [
+          "La ligne est mauvaise",
+          "Il parle une autre langue",
+          "Elle est en réunion"
+        ],
+        "answer": 0,
+        "explanation": "« The line was bad ... she asked him to speak up »."
+      },
+      {
+        "type": "tf",
+        "q": "Lena raccroche et oublie le client.",
+        "answer": false,
+        "explanation": "Elle le met en attente, vérifie, puis le rappelle (called him back)."
+      },
+      {
+        "type": "short",
+        "q": "Que fait Lena après l'appel ?",
+        "answer": "Elle envoie un e-mail court et poli pour confirmer, avec les détails en pièce jointe.",
+        "explanation": "« She wrote a short and courteous email to confirm everything »."
+      },
+      {
+        "type": "mcq",
+        "q": "Que pense le client de sa réponse ?",
+        "options": [
+          "Elle est trop longue",
+          "Elle est rapide",
+          "Elle est incorrecte"
+        ],
+        "answer": 1,
+        "explanation": "« He thanked her for the prompt answer »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Le deuxième conditionnel : if + past simple, would + verbe",
+    "explanation_html": "<p>On l'utilise pour une situation <b>imaginaire ou peu probable</b> au présent ou au futur : <i>If I had more time, I would learn Spanish.</i> (si j'avais plus de temps, j'apprendrais l'espagnol : mais je n'en ai pas).</p><p><b>Structure</b> : <i>if</i> + past simple, <i>would</i> + infinitif sans to. Le français utilise l'imparfait + conditionnel : même logique, mais attention : <b>jamais would après if</b> (<i>If I would have</i> est faux).</p><p>Avec <i>be</i>, on dit souvent <i>were</i> pour tous les sujets : <i>If I were you, I'd call him back.</i> (<i>was</i> est aussi accepté à l'oral). Question : <i>What would you do if you lost your passport?</i></p><p>Différence : <i>If it rains, I'll stay home</i> (premier conditionnel : possible) ≠ <i>If it rained, I'd stay home</i> (hypothèse).</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "If I ______ more time, I would learn Spanish. (have)",
+        "answer": [
+          "had"
+        ],
+        "explanation": "if + past simple."
+      },
+      {
+        "type": "fill",
+        "q": "If she ______ so busy, she would call you back. (not be)",
+        "answer": [
+          "weren't",
+          "wasn't",
+          "were not",
+          "was not"
+        ],
+        "explanation": "Négatif de be au past simple ; were/was acceptés."
+      },
+      {
+        "type": "fill",
+        "q": "If I were you, I ______ the manager. (call)",
+        "answer": [
+          "would call",
+          "'d call"
+        ],
+        "explanation": "would + infinitif."
+      },
+      {
+        "type": "mcq",
+        "q": "Quelle phrase est correcte ?",
+        "options": [
+          "If I will win the lottery, I would buy a house.",
+          "If I won the lottery, I would buy a house.",
+          "If I would win the lottery, I would buy a house."
+        ],
+        "answer": 1,
+        "explanation": "if + past simple, would + infinitif."
+      },
+      {
+        "type": "fill",
+        "q": "What ______ you do if you lost your passport?",
+        "answer": [
+          "would"
+        ],
+        "explanation": "Question au second conditionnel : would + sujet + infinitif."
+      },
+      {
+        "type": "mcq",
+        "q": "« Si j'étais toi, je lui enverrais un e-mail. »",
+        "options": [
+          "If I would be you, I send him an email.",
+          "If I were you, I would send him an email.",
+          "If I am you, I will send him an email."
+        ],
+        "answer": 1,
+        "explanation": "If I were you, I would + verbe."
+      }
+    ]
+  },
+  "production": {
+    "type": "translate",
+    "intro": "Traduis ces 4 phrases de la vie professionnelle en anglais, puis compare avec le modèle. Réutilise le vocabulaire du jour.",
+    "items": [
+      {
+        "prompt": "Pourriez-vous me passer le service des réservations, s'il vous plaît ?",
+        "model": "Could you put me through to the bookings department, please?"
+      },
+      {
+        "prompt": "Je suis désolé, la ligne est mauvaise. Pourriez-vous parler plus fort ?",
+        "model": "I'm sorry, the line is bad. Could you speak up, please?"
+      },
+      {
+        "prompt": "Je vous rappellerai dès que possible.",
+        "model": "I'll call you back as soon as possible."
+      },
+      {
+        "prompt": "Merci de me faire savoir si vous avez d'autres questions.",
+        "model": "Please let me know if you have any other questions."
+      }
+    ]
+  }
+}
