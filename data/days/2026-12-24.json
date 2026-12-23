@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-24",
+  "title": "Congés, jours fériés et projets ; /w/ et /v/",
+  "theme": "Vie quotidienne : congés, jours fériés et projets de vacances",
+  "pronunciation_focus": "Les sons /w/ (west) et /v/ (vest), et /b/ (best)",
+  "review": {
+    "intro": "5 questions sur hier (le son /ŋ/, le téléphone, le second conditionnel) et 2 rappels de la séance du 17 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Comment prononce-t-on « singer » ?",
+        "options": [
+          "/ˈsɪŋɡə/ avec un /ɡ/",
+          "/ˈsɪŋə/ sans /ɡ/",
+          "/ˈsɪnə/ avec un /n/"
+        ],
+        "answer": 1,
+        "explanation": "singer vient de sing + -er : pas de /ɡ/. À l'inverse, finger /ˈfɪŋɡə/ a un /ɡ/."
+      },
+      {
+        "type": "mcq",
+        "q": "« I was on hold for twenty minutes » signifie :",
+        "options": [
+          "J'ai raccroché au bout de vingt minutes",
+          "J'ai attendu en ligne vingt minutes",
+          "On m'a coupé après vingt minutes"
+        ],
+        "answer": 1,
+        "explanation": "on hold = en attente au téléphone."
+      },
+      {
+        "type": "fill",
+        "q": "If I ______ you, I would call him back. (be)",
+        "answer": [
+          "were",
+          "was"
+        ],
+        "explanation": "Second conditionnel : if + past simple ; « were » pour tous les sujets (« was » accepté à l'oral)."
+      },
+      {
+        "type": "tf",
+        "q": "On dit « reply to an email » avec « to ».",
+        "answer": true,
+        "explanation": "reply to + nom ; en revanche on dit « answer an email » sans to."
+      },
+      {
+        "type": "mcq",
+        "q": "Quel mot contient le son /ŋ/ ?",
+        "options": [
+          "sin",
+          "thing",
+          "ten"
+        ],
+        "answer": 1,
+        "explanation": "thing /θɪŋ/ ; sin /sɪn/ ; ten /ten/."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 17 décembre) « You ______ drive on the left in New Zealand. » (c'est obligatoire)",
+        "options": [
+          "should not",
+          "must",
+          "don't have to"
+        ],
+        "answer": 1,
+        "explanation": "must exprime une obligation (ici une règle). « don't have to » = pas obligé."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 17 décembre) Dans « car » /kɑː/, que fait-on du « r » final ?",
+        "options": [
+          "On le prononce fortement",
+          "On ne le prononce pas (anglais britannique / néo-zélandais)",
+          "On le remplace par /k/"
+        ],
+        "answer": 1,
+        "explanation": "En accent britannique ou néo-zélandais, le r final n'est pas prononcé devant une pause."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "day off",
+      "ipa": "/ˌdeɪ ˈɒf/",
+      "fr": "jour de congé (US : /ˌdeɪ ˈɔːf/)",
+      "example": "I'm taking Friday as a day off.",
+      "level": "courant"
+    },
+    {
+      "word": "annual leave",
+      "ipa": "/ˌænjuəl ˈliːv/",
+      "fr": "congés payés",
+      "example": "How much annual leave do you get each year?",
+      "level": "courant"
+    },
+    {
+      "word": "public holiday",
+      "ipa": "/ˌpʌblɪk ˈhɒlədeɪ/",
+      "fr": "jour férié (US : /ˈhɑːlədeɪ/)",
+      "example": "Monday is a public holiday, so the bank is closed.",
+      "level": "courant"
+    },
+    {
+      "word": "book a flight",
+      "ipa": "/ˌbʊk ə ˈflaɪt/",
+      "fr": "réserver un vol",
+      "example": "I need to book a flight before the prices go up.",
+      "level": "courant"
+    },
+    {
+      "word": "pack",
+      "ipa": "/pæk/",
+      "fr": "faire ses valises, emballer",
+      "example": "I haven't packed yet, and we leave tomorrow.",
+      "level": "courant"
+    },
+    {
+      "word": "long weekend",
+      "ipa": "/ˌlɒŋ ˈwiːkend/",
+      "fr": "week-end prolongé (US : /ˌlɔːŋ/)",
+      "example": "We're going camping for the long weekend.",
+      "level": "courant"
+    },
+    {
+      "word": "get away",
+      "ipa": "/ˌɡet əˈweɪ/",
+      "fr": "partir quelques jours, s'évader",
+      "example": "I really need to get away for a few days.",
+      "level": "courant"
+    },
+    {
+      "word": "stay in",
+      "ipa": "/ˌsteɪ ˈɪn/",
+      "fr": "rester à la maison",
+      "example": "It's raining, so let's stay in and watch a film.",
+      "level": "courant"
+    },
+    {
+      "word": "fingers crossed",
+      "ipa": "/ˌfɪŋɡəz ˈkrɒst/",
+      "fr": "croisons les doigts (US : /ˈkrɔːst/)",
+      "example": "Fingers crossed the weather stays nice.",
+      "level": "courant"
+    },
+    {
+      "word": "time off",
+      "ipa": "/ˌtaɪm ˈɒf/",
+      "fr": "temps libre, congé",
+      "example": "She asked her manager for some time off in January.",
+      "level": "courant"
+    },
+    {
+      "word": "sleep in",
+      "ipa": "/ˌsliːp ˈɪn/",
+      "fr": "faire la grasse matinée",
+      "example": "On Sundays I like to sleep in until nine.",
+      "level": "courant"
+    },
+    {
+      "word": "drop by",
+      "ipa": "/ˌdrɒp ˈbaɪ/",
+      "fr": "passer (rendre visite)",
+      "example": "Feel free to drop by on your way home.",
+      "level": "courant"
+    },
+    {
+      "word": "make plans",
+      "ipa": "/ˌmeɪk ˈplænz/",
+      "fr": "faire des projets, prévoir quelque chose",
+      "example": "Have you made any plans for the holidays?",
+      "level": "courant"
+    },
+    {
+      "word": "accommodate",
+      "ipa": "/əˈkɒmədeɪt/",
+      "fr": "satisfaire, prendre en compte, loger",
+      "example": "We'll try to accommodate everyone's holiday dates.",
+      "level": "avancé"
+    },
+    {
+      "word": "entitled to",
+      "ipa": "/ɪnˈtaɪtld tuː/",
+      "fr": "avoir droit à",
+      "example": "Full-time staff are entitled to four weeks of leave.",
+      "level": "avancé"
+    },
+    {
+      "word": "unwind",
+      "ipa": "/ʌnˈwaɪnd/",
+      "fr": "se détendre",
+      "example": "A long walk helps me unwind after work.",
+      "level": "avancé"
+    },
+    {
+      "word": "flexible",
+      "ipa": "/ˈfleksəbl/",
+      "fr": "flexible, souple",
+      "example": "My manager is flexible about working hours.",
+      "level": "avancé"
+    },
+    {
+      "word": "arrange",
+      "ipa": "/əˈreɪndʒ/",
+      "fr": "organiser, prévoir",
+      "example": "I've arranged for a neighbour to feed the cat.",
+      "level": "avancé"
+    },
+    {
+      "word": "reimburse",
+      "ipa": "/ˌriːɪmˈbɜːs/",
+      "fr": "rembourser (des frais)",
+      "example": "The company will reimburse you for the flight.",
+      "level": "avancé"
+    },
+    {
+      "word": "cover for",
+      "ipa": "/ˈkʌvə fɔː/",
+      "fr": "remplacer (qqn) pendant son absence",
+      "example": "Can you cover for me while I'm away?",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Piège : « holiday » (UK/NZ) = vacances ou jour férié ; en américain on dit « vacation » pour les vacances. « Annual leave » est le terme officiel pour les congés payés au travail.",
+  "pronunciation": {
+    "title": "/w/ (west) et /v/ (vest) : ne pas les confondre",
+    "explanation_html": "<p>Beaucoup de francophones disent <i>vine</i> pour <i>wine</i>, ou l'inverse. Ce sont deux sons bien différents.</p><ul><li><b>/w/</b> : les lèvres sont <b>arrondies et projetées vers l'avant</b>, comme pour dire « ou ». Les dents ne touchent pas les lèvres. Puis la bouche s'ouvre vite vers la voyelle : <i>wet</i> /wet/ ≈ « ou-et ». Comme dans « oui » en français.</li><li><b>/v/</b> : les dents du haut touchent la <b>lèvre du bas</b> et tu fais vibrer le son, exactement comme le « v » français de « vin ». Aucune difficulté si tu fais comme en français.</li><li><b>/b/</b> : les deux lèvres se ferment, puis s'ouvrent d'un coup (<i>best</i>, <i>berry</i>). Ne confonds pas /v/ et /b/ : pour /v/ l'air continue de passer.</li></ul><p>Astuce : pour <i>w</i>, regarde-toi dans un miroir : tes lèvres doivent former un petit « o » ; pour <i>v</i>, tu dois voir tes dents du haut sur ta lèvre du bas.</p><p>Attention aux mots écrits « wh » : <i>what, when, where, why</i> commencent aussi par /w/. Et dans <i>two</i> /tuː/ et <i>answer</i> /ˈɑːnsə/, le w est muet.</p>",
+    "french_pitfall": "Remplacer /w/ par /v/ (« vine » pour « wine »), ou par « gu » (« guest » pour « west »). Pour /w/, arrondis les lèvres sans que les dents touchent la lèvre du bas.",
+    "pairs": [
+      {
+        "a": "west",
+        "a_ipa": "/west/",
+        "b": "vest",
+        "b_ipa": "/vest/"
+      },
+      {
+        "a": "wine",
+        "a_ipa": "/waɪn/",
+        "b": "vine",
+        "b_ipa": "/vaɪn/"
+      },
+      {
+        "a": "worse",
+        "a_ipa": "/wɜːs/",
+        "b": "verse",
+        "b_ipa": "/vɜːs/"
+      },
+      {
+        "a": "wet",
+        "a_ipa": "/wet/",
+        "b": "vet",
+        "b_ipa": "/vet/"
+      },
+      {
+        "a": "wail",
+        "a_ipa": "/weɪl/",
+        "b": "veil",
+        "b_ipa": "/veɪl/"
+      },
+      {
+        "a": "vest",
+        "a_ipa": "/vest/",
+        "b": "best",
+        "b_ipa": "/best/"
+      },
+      {
+        "a": "very",
+        "a_ipa": "/ˈveri/",
+        "b": "berry",
+        "b_ipa": "/ˈberi/"
+      }
+    ],
+    "words": [
+      {
+        "word": "weekend",
+        "ipa": "/ˌwiːkˈend/"
+      },
+      {
+        "word": "visit",
+        "ipa": "/ˈvɪzɪt/"
+      },
+      {
+        "word": "weather",
+        "ipa": "/ˈweðə/"
+      },
+      {
+        "word": "travel",
+        "ipa": "/ˈtrævl/"
+      },
+      {
+        "word": "wonderful",
+        "ipa": "/ˈwʌndəfl/"
+      },
+      {
+        "word": "village",
+        "ipa": "/ˈvɪlɪdʒ/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "We're very worried about the weather this weekend.",
+        "note": "very /ˈveri/ (v), worried /ˈwʌrid/ (w), weather /ˈweðə/ (w), weekend (w)."
+      },
+      {
+        "text": "Vera will visit us in the village next week.",
+        "note": "Vera /ˈvɪərə/, visit /ˈvɪzɪt/, village /ˈvɪlɪdʒ/ : /v/ avec la lèvre du bas ; will /wɪl/ : /w/ arrondi."
+      },
+      {
+        "text": "I wasn't sure whether we'd have a very good view.",
+        "note": "wasn't, whether, view : alterne /w/ et /v/ ; « whether » commence par /w/."
+      },
+      {
+        "text": "We've booked a flight, and we're leaving on Wednesday.",
+        "note": "we've /wiːv/ : /w/ puis /v/ en finale ; we're, Wednesday /ˈwenzdeɪ/ : le « d » est muet."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Vera's very wet vest was west of Will's wonderful white van.",
+      "tip": "Va lentement : lèvres arrondies pour w, dents sur la lèvre pour v. Accélère ensuite."
+    },
+    "protocol_html": "<p>1) Place-toi devant un miroir et dis les paires (west – vest, wine – vine…) : tu dois <b>voir</b> la différence. 2) Enregistre-toi avec ton téléphone. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> et les boutons 🔊 du site. 4) Réécoute : chaque /w/ doit sonner comme « ou », chaque /v/ doit vibrer avec les dents sur la lèvre.</p>"
+  },
+  "reading": {
+    "title": "Deux semaines de congé",
+    "text": "Tom has worked hard all year, and now he finally has two weeks of annual leave. He wants to get away from the city, so he is visiting his cousin Vera in a small village by the sea. Last week he booked a flight and asked his wife to take time off too.\n\nOn Wednesday there is a public holiday, so the shops will be closed and the roads will be very busy. Tom has made a list of things to pack: warm clothes, a good book and a camera. Vera has promised a wonderful dinner on the first evening.\n\n\"What will you do all week?\" his colleague asked. \"Nothing much,\" Tom said. \"I want to sleep in, go for long walks and unwind. If the weather is bad, we'll stay in and play cards.\" His boss was flexible about the dates, and a coworker agreed to cover for him. Tom is very grateful. Fingers crossed for sunshine!",
+    "glossary": {
+      "annual leave": "congés payés",
+      "get away": "partir, s'évader",
+      "village": {
+        "ipa": "/ˈvɪlɪdʒ/",
+        "fr": "village"
+      },
+      "cousin": {
+        "ipa": "/ˈkʌzn/",
+        "fr": "cousin, cousine"
+      },
+      "booked": "a réservé (book)",
+      "booked a flight": "a réservé un vol",
+      "asked": "a demandé (ask)",
+      "take time off": "prendre un congé",
+      "time off": "congé, temps libre",
+      "public holiday": "jour férié",
+      "shops": "magasins",
+      "closed": "fermés",
+      "roads": "routes",
+      "busy": "chargées, occupées",
+      "made a list": "a fait une liste",
+      "list": "liste",
+      "pack": "faire les valises",
+      "clothes": {
+        "ipa": "/kləʊðz/",
+        "fr": "vêtements"
+      },
+      "camera": {
+        "ipa": "/ˈkæmərə/",
+        "fr": "appareil photo"
+      },
+      "promised": "a promis (promise)",
+      "wonderful": {
+        "ipa": "/ˈwʌndəfl/",
+        "fr": "merveilleux"
+      },
+      "colleague": {
+        "ipa": "/ˈkɒliːɡ/",
+        "fr": "collègue"
+      },
+      "coworker": "collègue de travail",
+      "sleep in": "faire la grasse matinée",
+      "unwind": "se détendre",
+      "long walks": "longues promenades",
+      "walks": "promenades",
+      "weather": {
+        "ipa": "/ˈweðə/",
+        "fr": "météo, temps"
+      },
+      "stay in": "rester à la maison",
+      "play cards": "jouer aux cartes",
+      "cards": "cartes",
+      "boss": "chef, patron",
+      "flexible": "souple, flexible",
+      "dates": "dates",
+      "agreed": "a accepté (agree)",
+      "agreed to": "a accepté de",
+      "cover for": "remplacer pendant l'absence",
+      "grateful": {
+        "ipa": "/ˈɡreɪtfl/",
+        "fr": "reconnaissant"
+      },
+      "fingers crossed": "croisons les doigts",
+      "sunshine": "soleil",
+      "worked hard": "a travaillé dur",
+      "finally": "enfin",
+      "nothing much": "pas grand-chose",
+      "sea": "mer",
+      "wants": "veut",
+      "wife": "épouse, femme",
+      "first evening": "premier soir",
+      "evening": "soir"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Où Tom va-t-il passer ses congés ?",
+        "options": [
+          "Dans une grande ville",
+          "Chez sa cousine, dans un petit village au bord de la mer",
+          "À l'étranger, à l'hôtel"
+        ],
+        "answer": 1,
+        "explanation": "« visiting his cousin Vera in a small village by the sea »."
+      },
+      {
+        "type": "tf",
+        "q": "Mercredi est un jour férié.",
+        "answer": true,
+        "explanation": "« On Wednesday there is a public holiday »."
+      },
+      {
+        "type": "mcq",
+        "q": "Que veut faire Tom pendant ses congés ?",
+        "options": [
+          "Travailler à distance",
+          "Dormir tard, se promener et se détendre",
+          "Visiter plusieurs musées"
+        ],
+        "answer": 1,
+        "explanation": "« sleep in, go for long walks and unwind »."
+      },
+      {
+        "type": "short",
+        "q": "Qui remplace Tom pendant son absence, et que pense son chef des dates ?",
+        "answer": "Un collègue le remplace (cover for him) et son chef est flexible sur les dates.",
+        "explanation": "« His boss was flexible about the dates, and a coworker agreed to cover for him »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Might, may, could, must, can't : possibilité et déduction",
+    "explanation_html": "<p><b>Possibilité (peut-être)</b> : <i>might</i>, <i>may</i> et <i>could</i> + verbe sans to. <i>We might leave on Monday.</i> (peut-être qu'on partira lundi). <i>It may rain.</i> <i>He could be late.</i> Ces modaux ne prennent <b>pas de -s</b> à la 3e personne : <i>she might</i>, jamais <i>she mights</i>.</p><p><b>Négatif</b> : <i>might not</i> / <i>may not</i> (peut-être pas). <i>It might not be open.</i> Attention : <i>could not</i> = ne pas pouvoir, pas « peut-être pas ».</p><p><b>Déduction</b> : <i>must be</i> = c'est sûrement (très probable) ; <i>can't be</i> = ce n'est sûrement pas (très improbable). <i>The light is on, so she must be at home.</i> <i>He's on holiday, so he can't be at work.</i> Ne dis pas « mustn't be » pour la déduction.</p><p>Avec un verbe d'action en cours : <i>might be</i> + -ing. <i>She might be working late.</i></p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "I'm not sure. It ______ rain tomorrow.",
+        "answer": [
+          "might",
+          "may",
+          "could"
+        ],
+        "explanation": "might / may / could + infinitif exprime une possibilité."
+      },
+      {
+        "type": "fill",
+        "q": "The light is on, so she ______ be at home. (sûrement)",
+        "answer": [
+          "must"
+        ],
+        "explanation": "must be = déduction presque certaine."
+      },
+      {
+        "type": "fill",
+        "q": "He's on holiday in Fiji, so he ______ be at the office. (c'est impossible)",
+        "answer": [
+          "can't",
+          "cannot",
+          "can not"
+        ],
+        "explanation": "can't be = c'est sûrement faux."
+      },
+      {
+        "type": "mcq",
+        "q": "« Peut-être qu'on partira lundi. »",
+        "options": [
+          "We might leave on Monday.",
+          "We might to leave on Monday.",
+          "We mights leave on Monday."
+        ],
+        "answer": 0,
+        "explanation": "might + verbe sans to, sans -s."
+      },
+      {
+        "type": "fill",
+        "q": "Perhaps she is working late. = She ______ working late.",
+        "answer": [
+          "might be",
+          "may be",
+          "could be"
+        ],
+        "explanation": "might / may / could + be + -ing."
+      },
+      {
+        "type": "mcq",
+        "q": "« Il se peut que ce ne soit pas ouvert pendant le jour férié. »",
+        "options": [
+          "It doesn't might be open on the public holiday.",
+          "It might not be open on the public holiday.",
+          "It mightn't to be open on the public holiday."
+        ],
+        "answer": 1,
+        "explanation": "Négation : might not + verbe sans to."
+      }
+    ]
+  },
+  "production": {
+    "type": "speak",
+    "intro": "Enregistre-toi avec ton téléphone pendant environ 45 secondes : tu parles de tes projets pour les fêtes ou tes prochaines vacances (où, avec qui, ce que tu vas faire, ce que tu espères). Utilise au moins 4 mots du jour (time off, get away, sleep in, stay in, fingers crossed, unwind…) et au moins une phrase avec might. Surveille tes /w/ et tes /v/. Puis compare avec le modèle.",
+    "seconds": 45,
+    "items": [
+      {
+        "prompt": "« What are you doing for the holidays? »",
+        "model": "I've got some time off, so I'm going to get away for a few days. My wife and I are visiting friends in a small village near the sea. We might go for long walks if the weather is good, and we'll stay in if it rains. I'm also planning to sleep in every morning and unwind a little after a very busy year. Fingers crossed, it will be a wonderful week. Then I'll be back at work on the second of January."
+      }
+    ]
+  }
+}
