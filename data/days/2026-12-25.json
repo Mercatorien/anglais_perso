@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-25",
+  "title": "Premier jour dans un nouveau travail ; la voyelle /ɜː/",
+  "theme": "Recherche d'emploi : commencer un nouveau travail et s'intégrer",
+  "pronunciation_focus": "La voyelle /ɜː/ (work, first) et /ɔː/ (walk, short)",
+  "review": {
+    "intro": "5 questions sur hier (/w/ et /v/, congés, might / must / can't) et 2 rappels de la séance du 18 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Quel mot commence par le son /w/ ?",
+        "options": [
+          "vest",
+          "west",
+          "very"
+        ],
+        "answer": 1,
+        "explanation": "west /west/ commence par /w/ (lèvres arrondies). vest et very commencent par /v/ (dents sur la lèvre du bas)."
+      },
+      {
+        "type": "mcq",
+        "q": "« Full-time staff are entitled to four weeks of leave » signifie :",
+        "options": [
+          "Le personnel doit prendre quatre semaines de congé",
+          "Le personnel a droit à quatre semaines de congé",
+          "Le personnel peut demander quatre semaines de congé sans solde"
+        ],
+        "answer": 1,
+        "explanation": "entitled to = avoir droit à."
+      },
+      {
+        "type": "fill",
+        "q": "He's on holiday in Fiji, so he ______ be at the office. (c'est impossible)",
+        "answer": [
+          "can't",
+          "cannot",
+          "can not"
+        ],
+        "explanation": "can't be = déduction négative presque certaine."
+      },
+      {
+        "type": "tf",
+        "q": "Dans « answer », le « w » se prononce /w/.",
+        "answer": false,
+        "explanation": "Le w est muet : /ˈɑːnsə/."
+      },
+      {
+        "type": "mcq",
+        "q": "« Peut-être qu'on restera à la maison. » → We ______ stay in.",
+        "options": [
+          "might",
+          "must",
+          "can't"
+        ],
+        "answer": 0,
+        "explanation": "might + verbe sans to exprime une possibilité."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 18 décembre) Quelle lettre est muette dans « listen » ?",
+        "options": [
+          "l",
+          "t",
+          "n"
+        ],
+        "answer": 1,
+        "explanation": "listen se prononce /ˈlɪsn/ : le t est muet."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 18 décembre) While I ______ for my flight, I met an old friend. (wait)",
+        "answer": [
+          "was waiting"
+        ],
+        "explanation": "Past continuous (was/were + -ing) pour l'action en cours, interrompue par le past simple « met »."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "first day",
+      "ipa": "/ˌfɜːst ˈdeɪ/",
+      "fr": "premier jour",
+      "example": "I was nervous on my first day, but everyone was kind.",
+      "level": "courant"
+    },
+    {
+      "word": "line manager",
+      "ipa": "/ˌlaɪn ˈmænɪdʒə/",
+      "fr": "supérieur hiérarchique direct",
+      "example": "My line manager approved my request for Friday off.",
+      "level": "courant"
+    },
+    {
+      "word": "job title",
+      "ipa": "/ˈdʒɒb ˌtaɪtl/",
+      "fr": "intitulé de poste",
+      "example": "What's your job title at the moment?",
+      "level": "courant"
+    },
+    {
+      "word": "shift",
+      "ipa": "/ʃɪft/",
+      "fr": "service, équipe (horaires)",
+      "example": "I'm working the night shift this week.",
+      "level": "courant"
+    },
+    {
+      "word": "working hours",
+      "ipa": "/ˌwɜːkɪŋ ˈaʊəz/",
+      "fr": "horaires de travail",
+      "example": "Our working hours are nine to five, Monday to Friday.",
+      "level": "courant"
+    },
+    {
+      "word": "start date",
+      "ipa": "/ˈstɑːt ˌdeɪt/",
+      "fr": "date de début",
+      "example": "Your start date is the first of February.",
+      "level": "courant"
+    },
+    {
+      "word": "payslip",
+      "ipa": "/ˈpeɪslɪp/",
+      "fr": "fiche de paie",
+      "example": "Check your payslip to see how much tax was taken.",
+      "level": "courant"
+    },
+    {
+      "word": "learn the ropes",
+      "ipa": "/ˌlɜːn ðə ˈrəʊps/",
+      "fr": "apprendre les ficelles du métier",
+      "example": "It takes a few weeks to learn the ropes in a new job.",
+      "level": "courant"
+    },
+    {
+      "word": "show someone around",
+      "ipa": "/ˌʃəʊ ˌsʌmwʌn əˈraʊnd/",
+      "fr": "faire visiter à quelqu'un",
+      "example": "Could you show our new colleague around the office?",
+      "level": "courant"
+    },
+    {
+      "word": "settle in",
+      "ipa": "/ˌsetl ˈɪn/",
+      "fr": "s'installer, s'habituer",
+      "example": "How are you settling in at the new place?",
+      "level": "courant"
+    },
+    {
+      "word": "overtime",
+      "ipa": "/ˈəʊvətaɪm/",
+      "fr": "heures supplémentaires",
+      "example": "I did two hours of overtime last night.",
+      "level": "courant"
+    },
+    {
+      "word": "clock in",
+      "ipa": "/ˌklɒk ˈɪn/",
+      "fr": "pointer (à l'arrivée)",
+      "example": "Don't forget to clock in when you arrive.",
+      "level": "courant"
+    },
+    {
+      "word": "lunch break",
+      "ipa": "/ˈlʌntʃ ˌbreɪk/",
+      "fr": "pause déjeuner",
+      "example": "I usually take my lunch break at half past twelve.",
+      "level": "courant"
+    },
+    {
+      "word": "induction",
+      "ipa": "/ɪnˈdʌkʃn/",
+      "fr": "séance d'accueil et de formation initiale",
+      "example": "All new staff attend an induction on their first day.",
+      "level": "avancé"
+    },
+    {
+      "word": "supervisor",
+      "ipa": "/ˈsuːpəvaɪzə/",
+      "fr": "responsable, encadrant",
+      "example": "Please ask your supervisor before you leave early.",
+      "level": "avancé"
+    },
+    {
+      "word": "mentor",
+      "ipa": "/ˈmentɔː/",
+      "fr": "mentor, tuteur",
+      "example": "My mentor gave me great advice about my career.",
+      "level": "avancé"
+    },
+    {
+      "word": "workplace",
+      "ipa": "/ˈwɜːkpleɪs/",
+      "fr": "lieu de travail",
+      "example": "A friendly workplace makes a big difference.",
+      "level": "avancé"
+    },
+    {
+      "word": "employee",
+      "ipa": "/ɪmˈplɔɪiː/",
+      "fr": "employé(e), salarié(e)",
+      "example": "The company has about two hundred employees.",
+      "level": "avancé"
+    },
+    {
+      "word": "responsibility",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "fr": "responsabilité",
+      "example": "Safety is everyone's responsibility.",
+      "level": "avancé"
+    },
+    {
+      "word": "confidential",
+      "ipa": "/ˌkɒnfɪˈdenʃl/",
+      "fr": "confidentiel",
+      "example": "Please keep this information confidential.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Piège : « employee » /ɪmˈplɔɪiː/ est accentué sur la fin, alors que « employer » /ɪmˈplɔɪə/ (employeur) est accentué sur « -ploy ». « Supervisor » n'est pas un « superviseur » au sens informatique : c'est le responsable qui encadre l'équipe.",
+  "pronunciation": {
+    "title": "La voyelle /ɜː/ (work, first) et /ɔː/ (walk, short)",
+    "explanation_html": "<p>Le son <b>/ɜː/</b> est une voyelle <b>longue</b> que le français n'a pas. Elle s'écrit <i>or</i> (work), <i>ir</i> (first), <i>ur</i> (turn), <i>er</i> (her), <i>ear</i> (learn).</p><ul><li><b>/ɜː/</b> : lèvres <b>détendues, non arrondies</b> (presque comme pour sourire à peine), mâchoire à demi ouverte, langue au milieu de la bouche. C'est proche du « eu » de « heure », mais <b>sans arrondir les lèvres</b>, et on la tient plus longtemps. Pas de /r/ : en anglais britannique et néo-zélandais, le r écrit n'est pas prononcé (<i>bird</i> /bɜːd/ ; en américain, on entend un r : /bɝːd/).</li><li><b>/ɔː/</b> : lèvres <b>arrondies</b>, langue en arrière, voyelle longue comme le « o » de « or » en français, mais plus fermée et tenue (<i>short</i>, <i>walk</i>, <i>four</i>). Là aussi, pas de r final.</li></ul><p>Astuce : pour /ɜː/ garde les lèvres neutres ; pour /ɔː/ fais un « o » bien rond. La différence se voit dans un miroir.</p>",
+    "french_pitfall": "Arrondir les lèvres (« eu » français) pour /ɜː/, ou prononcer le r (« wor-k », « fir-st »). Autre piège : dire /ɔː/ à la place de /ɜː/ (« walk » pour « work »).",
+    "pairs": [
+      {
+        "a": "work",
+        "a_ipa": "/wɜːk/",
+        "b": "walk",
+        "b_ipa": "/wɔːk/"
+      },
+      {
+        "a": "firm",
+        "a_ipa": "/fɜːm/",
+        "b": "form",
+        "b_ipa": "/fɔːm/"
+      },
+      {
+        "a": "turn",
+        "a_ipa": "/tɜːn/",
+        "b": "torn",
+        "b_ipa": "/tɔːn/"
+      },
+      {
+        "a": "shirt",
+        "a_ipa": "/ʃɜːt/",
+        "b": "short",
+        "b_ipa": "/ʃɔːt/"
+      },
+      {
+        "a": "bird",
+        "a_ipa": "/bɜːd/",
+        "b": "board",
+        "b_ipa": "/bɔːd/"
+      },
+      {
+        "a": "fur",
+        "a_ipa": "/fɜː/",
+        "b": "four",
+        "b_ipa": "/fɔː/"
+      },
+      {
+        "a": "word",
+        "a_ipa": "/wɜːd/",
+        "b": "ward",
+        "b_ipa": "/wɔːd/"
+      }
+    ],
+    "words": [
+      {
+        "word": "first",
+        "ipa": "/fɜːst/"
+      },
+      {
+        "word": "learn",
+        "ipa": "/lɜːn/"
+      },
+      {
+        "word": "world",
+        "ipa": "/wɜːld/"
+      },
+      {
+        "word": "early",
+        "ipa": "/ˈɜːli/"
+      },
+      {
+        "word": "thirty",
+        "ipa": "/ˈθɜːti/"
+      },
+      {
+        "word": "service",
+        "ipa": "/ˈsɜːvɪs/"
+      },
+      {
+        "word": "Thursday",
+        "ipa": "/ˈθɜːzdeɪ/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "Thursday is the first day of the third week.",
+        "note": "Thursday, first, third : /ɜː/ long, lèvres neutres. Pas de r."
+      },
+      {
+        "text": "I'd like to learn more about the work here.",
+        "note": "learn, work : /ɜː/ ; « to » faible /tə/ et « about » /əˈbaʊt/."
+      },
+      {
+        "text": "She works for a firm that serves the whole world.",
+        "note": "works, firm, serves, world : quatre /ɜː/ ; « for » faible /fə/."
+      },
+      {
+        "text": "The worker in the short shirt walked to the first door.",
+        "note": "Contraste : worker /ɜː/, short /ɔː/, shirt /ɜː/, walked /ɔː/, first /ɜː/, door /ɔː/."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Bert's third shirt was worth thirty dollars, but his shorts were short.",
+      "tip": "Tiens bien les voyelles longues /ɜː/ sans arrondir les lèvres, puis arrondis-les pour « shorts » et « short »."
+    },
+    "protocol_html": "<p>1) Dis chaque paire (work – walk, shirt – short…) devant un miroir : lèvres neutres pour /ɜː/, lèvres rondes pour /ɔː/. 2) Enregistre-toi avec ton téléphone. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (choisis la prononciation UK) et avec les boutons 🔊 du site. 4) Réécoute : la voyelle doit durer assez longtemps et ne contenir aucun r.</p>"
+  },
+  "reading": {
+    "title": "Maria's first day",
+    "text": "It is Maria's first day at her new job. She arrived early, and her line manager, Kirsten, showed her around the workplace. \"First, you'll have an induction,\" Kirsten said. \"Then you'll meet your mentor, Ben. He has worked here for thirty years, so he can help you learn the ropes.\"\n\nMaria learned a lot that morning. She signed her contract, set up her work email and heard about the working hours: nine to five, with a one-hour lunch break. Overtime is paid, but only if the supervisor agrees first. Every employee has to keep client information confidential.\n\nAt lunch, Maria felt a little nervous but happy. \"Everyone is so friendly,\" she told her sister on the phone. \"I think it will take a few weeks to settle in, but I'm sure I'll learn quickly.\" Her first payslip will arrive at the end of the month.",
+    "glossary": {
+      "first day": "premier jour",
+      "job": "travail, emploi",
+      "arrived": "est arrivée (arrive)",
+      "early": {
+        "ipa": "/ˈɜːli/",
+        "fr": "tôt, en avance"
+      },
+      "line manager": "supérieur hiérarchique direct",
+      "showed her around": "lui a fait visiter (show someone around)",
+      "showed": "a montré (show)",
+      "around": "autour, partout",
+      "workplace": "lieu de travail",
+      "induction": "séance d'accueil et de formation initiale",
+      "mentor": "mentor, tuteur",
+      "thirty": {
+        "ipa": "/ˈθɜːti/",
+        "fr": "trente"
+      },
+      "years": "ans, années",
+      "learn the ropes": "apprendre les ficelles du métier",
+      "ropes": "cordes (ici : les ficelles du métier)",
+      "learned": "a appris (learn)",
+      "signed": "a signé (sign)",
+      "contract": {
+        "ipa": "/ˈkɒntrækt/",
+        "fr": "contrat"
+      },
+      "set up": "a configuré, mis en place",
+      "heard": {
+        "ipa": "/hɜːd/",
+        "fr": "a entendu (hear)"
+      },
+      "working hours": "horaires de travail",
+      "nine to five": "de neuf heures à dix-sept heures (horaires de bureau classiques)",
+      "lunch break": "pause déjeuner",
+      "overtime": {
+        "ipa": "/ˈəʊvətaɪm/",
+        "fr": "heures supplémentaires"
+      },
+      "paid": "payées (pay)",
+      "supervisor": "responsable, encadrant",
+      "agrees": "est d'accord, donne son accord (agree)",
+      "employee": {
+        "ipa": "/ɪmˈplɔɪiː/",
+        "fr": "employé(e), salarié(e)"
+      },
+      "has to": "doit (obligation)",
+      "client": {
+        "ipa": "/ˈklaɪənt/",
+        "fr": "client"
+      },
+      "information": "informations, renseignements",
+      "confidential": {
+        "ipa": "/ˌkɒnfɪˈdenʃl/",
+        "fr": "confidentiel"
+      },
+      "nervous": {
+        "ipa": "/ˈnɜːvəs/",
+        "fr": "nerveux, anxieux"
+      },
+      "a little": "un peu",
+      "friendly": {
+        "ipa": "/ˈfrendli/",
+        "fr": "sympathique, accueillant"
+      },
+      "settle in": "s'installer, s'habituer",
+      "quickly": "rapidement",
+      "payslip": {
+        "ipa": "/ˈpeɪslɪp/",
+        "fr": "fiche de paie"
+      },
+      "arrive": "arriver, être reçu",
+      "end of the month": "fin du mois",
+      "sure": {
+        "ipa": "/ʃɔː/",
+        "fr": "sûr, certain"
+      }
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Qui fait visiter le lieu de travail à Maria ?",
+        "options": [
+          "Ben, son mentor",
+          "Kirsten, sa responsable",
+          "Sa sœur"
+        ],
+        "answer": 1,
+        "explanation": "« her line manager, Kirsten, showed her around the workplace »."
+      },
+      {
+        "type": "tf",
+        "q": "Ben vient d'arriver dans l'entreprise, comme Maria.",
+        "answer": false,
+        "explanation": "Il travaille dans l'entreprise depuis trente ans (« has worked here for thirty years »)."
+      },
+      {
+        "type": "mcq",
+        "q": "Quand les heures supplémentaires sont-elles payées ?",
+        "options": [
+          "Toujours",
+          "Seulement si le supérieur est d'accord au préalable",
+          "Jamais"
+        ],
+        "answer": 1,
+        "explanation": "« Overtime is paid, but only if the supervisor agrees first »."
+      },
+      {
+        "type": "short",
+        "q": "Comment Maria se sent-elle à midi, et combien de temps pense-t-elle devoir pour s'installer ?",
+        "answer": "Un peu nerveuse mais heureuse ; elle pense qu'il lui faudra quelques semaines pour s'installer.",
+        "explanation": "« felt a little nervous but happy » ; « it will take a few weeks to settle in »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "La voix passive : is / was + participe passé",
+    "explanation_html": "<p>En français, on utilise souvent « on » : « On parle anglais ici ». En anglais, on préfère le <b>passif</b> quand l'action compte plus que celui qui la fait : <i>English is spoken here.</i></p><p><b>Formation</b> : <i>be</i> + participe passé. Présent : <i>is / are + participe</i> (<i>Overtime is paid.</i>). Passé : <i>was / were + participe</i> (<i>The contract was signed yesterday.</i>).</p><p><b>Négation et question</b> : <i>The form isn't checked.</i> / <i>Was the job advertised?</i></p><p>On ajoute <i>by</i> + agent seulement si c'est utile : <i>The report was written by Sam.</i></p><p>Attention : on peut dire <i>I was given a laptop</i> (= on m'a donné un ordinateur), ce qui est impossible en français avec « je ». Et ne confonds pas avec <i>I'm tired</i> (adjectif).</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "English ______ in many countries. (speak)",
+        "answer": [
+          "is spoken"
+        ],
+        "explanation": "Présent passif : is + participe passé (spoken)."
+      },
+      {
+        "type": "fill",
+        "q": "The contract ______ yesterday. (sign)",
+        "answer": [
+          "was signed"
+        ],
+        "explanation": "Passé passif : was + signed."
+      },
+      {
+        "type": "fill",
+        "q": "New employees ______ an induction every Monday. (give)",
+        "answer": [
+          "are given"
+        ],
+        "explanation": "Sujet pluriel : are + given."
+      },
+      {
+        "type": "mcq",
+        "q": "« Ce poste a été pourvu hier. »",
+        "options": [
+          "The position was filled yesterday.",
+          "The position filled yesterday.",
+          "The position was fill yesterday."
+        ],
+        "answer": 0,
+        "explanation": "was + participe passé (filled)."
+      },
+      {
+        "type": "fill",
+        "q": "The report ______ by the manager last week. (write)",
+        "answer": [
+          "was written"
+        ],
+        "explanation": "write – wrote – written : was written."
+      },
+      {
+        "type": "fill",
+        "q": "Overtime ______ at a higher rate. (pay)",
+        "answer": [
+          "is paid"
+        ],
+        "explanation": "Présent passif : is paid (pay – paid – paid)."
+      }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "La veille de ton premier jour, écris un court e-mail (3 à 5 phrases) à ton responsable pour confirmer l'heure d'arrivée et poser une ou deux questions pratiques. Puis compare avec le modèle.",
+    "checklist": [
+      "Salue et remercie pour l'accueil",
+      "Confirme l'heure et le lieu d'arrivée",
+      "Pose une question (tenue, parking, repas…)",
+      "Termine poliment (Kind regards)"
+    ],
+    "items": [
+      {
+        "prompt": "Écris à ta responsable, Kirsten : tu commences demain à 8 h 30 et tu veux savoir où te garer et si tu dois apporter ton déjeuner.",
+        "model": "Hi Kirsten,\n\nThank you for the warm welcome. I just wanted to confirm that I'll arrive at 8:30 tomorrow morning. Could you tell me where I should park? Also, should I bring my own lunch, or is there a café nearby? I'm really looking forward to meeting the team.\n\nKind regards,\nMaria"
+      }
+    ]
+  }
+}
