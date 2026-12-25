@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-26",
+  "title": "Démarches administratives et poste ; les terminaisons en -s",
+  "theme": "Voyages et administratif : poste, colis, permis de conduire et démarches",
+  "pronunciation_focus": "Les terminaisons -s / -es : /s/, /z/ et /ɪz/ (cats, dogs, passes)",
+  "review": {
+    "intro": "5 questions sur hier (/ɜː/ et /ɔː/, premier jour, passif) et 2 rappels de la séance du 19 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Quel mot contient la voyelle /ɜː/ ?",
+        "options": [
+          "walk",
+          "work",
+          "short"
+        ],
+        "answer": 1,
+        "explanation": "work /wɜːk/. Walk /wɔːk/ et short /ʃɔːt/ ont la voyelle /ɔː/ (lèvres arrondies)."
+      },
+      {
+        "type": "tf",
+        "q": "En anglais britannique et néo-zélandais, on prononce le r de « bird ».",
+        "answer": false,
+        "explanation": "Le r n'est pas prononcé : /bɜːd/. En américain, on entend un r : /bɝːd/."
+      },
+      {
+        "type": "fill",
+        "q": "The meeting ______ last week. (cancel)",
+        "answer": [
+          "was cancelled",
+          "was canceled"
+        ],
+        "explanation": "Passif au passé : was + participe passé. Cancelled (UK/NZ) ou canceled (US)."
+      },
+      {
+        "type": "mcq",
+        "q": "Ton « line manager », c'est…",
+        "options": [
+          "ton collègue de bureau",
+          "ton supérieur direct",
+          "ton mentor extérieur"
+        ],
+        "answer": 1,
+        "explanation": "line manager = supérieur hiérarchique direct."
+      },
+      {
+        "type": "mcq",
+        "q": "« Overtime » signifie :",
+        "options": [
+          "pause déjeuner",
+          "heures supplémentaires",
+          "horaires de travail"
+        ],
+        "answer": 1,
+        "explanation": "overtime = heures supplémentaires. Pause déjeuner = lunch break."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 19 décembre) Quel mot contient le son long /uː/ ?",
+        "options": [
+          "full",
+          "pull",
+          "food"
+        ],
+        "answer": 2,
+        "explanation": "food /fuːd/ a le /uː/ long ; full /fʊl/ et pull /pʊl/ ont le /ʊ/ court."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 19 décembre) The meeting is ______ Tuesday.",
+        "answer": [
+          "on"
+        ],
+        "explanation": "On utilise on avec les jours : on Tuesday, on 5 May. (in + mois/année, at + heure.)"
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "post office",
+      "ipa": "/ˈpəʊst ˌɒfɪs/",
+      "fr": "bureau de poste",
+      "example": "I need to go to the post office before it closes.",
+      "level": "courant"
+    },
+    {
+      "word": "parcel",
+      "ipa": "/ˈpɑːsl/",
+      "fr": "colis",
+      "example": "A parcel arrived for you this morning.",
+      "level": "courant"
+    },
+    {
+      "word": "fill out",
+      "ipa": "/ˌfɪl ˈaʊt/",
+      "fr": "remplir (un formulaire)",
+      "example": "Please fill out this form in capital letters.",
+      "level": "courant"
+    },
+    {
+      "word": "proof of address",
+      "ipa": "/ˌpruːf əv əˈdres/",
+      "fr": "justificatif de domicile",
+      "example": "A recent bill is fine as proof of address.",
+      "level": "courant"
+    },
+    {
+      "word": "photo ID",
+      "ipa": "/ˌfəʊtəʊ aɪ ˈdiː/",
+      "fr": "pièce d'identité avec photo",
+      "example": "Bring photo ID, such as a passport.",
+      "level": "courant"
+    },
+    {
+      "word": "driver's licence",
+      "ipa": "/ˈdraɪvəz ˌlaɪsns/",
+      "fr": "permis de conduire",
+      "example": "She got her driver's licence last spring.",
+      "level": "courant"
+    },
+    {
+      "word": "insurance",
+      "ipa": "/ɪnˈʃɔːrəns/",
+      "fr": "assurance",
+      "example": "Does your insurance cover theft?",
+      "level": "courant"
+    },
+    {
+      "word": "in person",
+      "ipa": "/ɪn ˈpɜːsn/",
+      "fr": "en personne, sur place",
+      "example": "You have to collect the card in person.",
+      "level": "courant"
+    },
+    {
+      "word": "take a number",
+      "ipa": "/ˌteɪk ə ˈnʌmbə/",
+      "fr": "prendre un ticket d'attente",
+      "example": "Take a number and wait until it's called.",
+      "level": "courant"
+    },
+    {
+      "word": "sign for",
+      "ipa": "/ˈsaɪn fɔː/",
+      "fr": "signer à la réception (d'un colis)",
+      "example": "Someone has to sign for the delivery.",
+      "level": "courant"
+    },
+    {
+      "word": "tracking number",
+      "ipa": "/ˈtrækɪŋ ˌnʌmbə/",
+      "fr": "numéro de suivi",
+      "example": "I'll send you the tracking number by email.",
+      "level": "courant"
+    },
+    {
+      "word": "change of address",
+      "ipa": "/ˌtʃeɪndʒ əv əˈdres/",
+      "fr": "changement d'adresse",
+      "example": "Have you told the bank about your change of address?",
+      "level": "courant"
+    },
+    {
+      "word": "by post",
+      "ipa": "/baɪ ˈpəʊst/",
+      "fr": "par courrier",
+      "example": "They'll send the results by post.",
+      "level": "courant"
+    },
+    {
+      "word": "submit",
+      "ipa": "/səbˈmɪt/",
+      "fr": "soumettre, déposer",
+      "example": "You must submit the form before Friday.",
+      "level": "avancé"
+    },
+    {
+      "word": "requirement",
+      "ipa": "/rɪˈkwaɪəmənt/",
+      "fr": "condition requise, exigence",
+      "example": "What are the requirements for a work visa?",
+      "level": "avancé"
+    },
+    {
+      "word": "documentation",
+      "ipa": "/ˌdɒkjumenˈteɪʃn/",
+      "fr": "documents, justificatifs",
+      "example": "Please bring all the necessary documentation.",
+      "level": "avancé"
+    },
+    {
+      "word": "renewal",
+      "ipa": "/rɪˈnjuːəl/",
+      "fr": "renouvellement",
+      "example": "The renewal takes about ten working days.",
+      "level": "avancé"
+    },
+    {
+      "word": "discrepancy",
+      "ipa": "/dɪˈskrepənsi/",
+      "fr": "écart, incohérence",
+      "example": "There is a discrepancy between the two invoices.",
+      "level": "avancé"
+    },
+    {
+      "word": "authorise",
+      "ipa": "/ˈɔːθəraɪz/",
+      "fr": "autoriser",
+      "example": "My manager has to authorise the payment.",
+      "level": "avancé"
+    },
+    {
+      "word": "certificate",
+      "ipa": "/səˈtɪfɪkət/",
+      "fr": "certificat, attestation",
+      "example": "You will receive a certificate after the course.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Orthographe : « licence » (nom) en anglais britannique et néo-zélandais, mais « license » pour le verbe (to license). En américain, « license » pour les deux. Et « parcel » (colis) : on dit aussi « package » en américain.",
+  "pronunciation": {
+    "title": "Les terminaisons -s / -es : /s/, /z/ et /ɪz/",
+    "explanation_html": "<p>Le « s » de fin (pluriel, 3e personne du singulier : <i>he works</i>, possessif : <i>Sam's</i>) a <b>trois prononciations</b>. Tout dépend du <b>dernier son</b> du mot, pas de la dernière lettre.</p><ul><li><b>/s/</b> après un son <b>sourd</b> (/p t k f θ/) : <i>stamps</i> /stæmps/, <i>cats</i>, <i>works</i> /wɜːks/. Souffle seul, sans vibration.</li><li><b>/z/</b> après un son <b>voisé</b> (voyelle, /b d ɡ v m n l/…) : <i>forms</i> /fɔːmz/, <i>parcels</i> /ˈpɑːslz/, <i>days</i> /deɪz/. Pose la main sur la gorge : tu dois sentir une vibration, comme dans le « z » de « zéro ».</li><li><b>/ɪz/</b> après un son sifflant (/s z ʃ ʒ tʃ dʒ/) : <i>passes</i> /ˈpɑːsɪz/, <i>changes</i> /ˈtʃeɪndʒɪz/, <i>wishes</i> /ˈwɪʃɪz/. On ajoute une syllabe en plus.</li></ul><p>Cette règle marche aussi pour <i>-es</i> et pour <i>'s</i> : <i>the boss's office</i> /ˈbɒsɪz/. Exceptions : <i>does</i> /dʌz/, <i>says</i> /sez/.</p><p>Variante américaine : <i>passes</i> se dit /ˈpæsɪz/ (voyelle /æ/ au lieu de /ɑː/).</p>",
+    "french_pitfall": "Dire toujours /s/ (« dogs » → /dɒɡs/ au lieu de /dɒɡz/), ou ne pas ajouter la syllabe /ɪz/ (« passes » dit comme « pass »). En français, le s final est muet : pense à le prononcer vraiment en anglais, mais avec le bon son.",
+    "pairs": [
+      {
+        "a": "rice",
+        "a_ipa": "/raɪs/",
+        "b": "rise",
+        "b_ipa": "/raɪz/"
+      },
+      {
+        "a": "peace",
+        "a_ipa": "/piːs/",
+        "b": "peas",
+        "b_ipa": "/piːz/"
+      },
+      {
+        "a": "price",
+        "a_ipa": "/praɪs/",
+        "b": "prize",
+        "b_ipa": "/praɪz/"
+      },
+      {
+        "a": "face",
+        "a_ipa": "/feɪs/",
+        "b": "phase",
+        "b_ipa": "/feɪz/"
+      },
+      {
+        "a": "bus",
+        "a_ipa": "/bʌs/",
+        "b": "buzz",
+        "b_ipa": "/bʌz/"
+      },
+      {
+        "a": "ice",
+        "a_ipa": "/aɪs/",
+        "b": "eyes",
+        "b_ipa": "/aɪz/"
+      }
+    ],
+    "words": [
+      {
+        "word": "stamps",
+        "ipa": "/stæmps/"
+      },
+      {
+        "word": "works",
+        "ipa": "/wɜːks/"
+      },
+      {
+        "word": "forms",
+        "ipa": "/fɔːmz/"
+      },
+      {
+        "word": "parcels",
+        "ipa": "/ˈpɑːslz/"
+      },
+      {
+        "word": "passes",
+        "ipa": "/ˈpɑːsɪz/"
+      },
+      {
+        "word": "changes",
+        "ipa": "/ˈtʃeɪndʒɪz/"
+      },
+      {
+        "word": "offices",
+        "ipa": "/ˈɒfɪsɪz/"
+      },
+      {
+        "word": "wishes",
+        "ipa": "/ˈwɪʃɪz/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "She posts the parcels and checks the forms.",
+        "note": "posts /pəʊsts/ et checks /tʃeks/ : /s/ ; parcels /ˈpɑːslz/ et forms /fɔːmz/ : /z/."
+      },
+      {
+        "text": "He changes his address and fixes the errors.",
+        "note": "changes /ˈtʃeɪndʒɪz/ et fixes /ˈfɪksɪz/ : /ɪz/ ; errors /ˈerəz/ : /z/."
+      },
+      {
+        "text": "The offices open at nine, but the banks close early.",
+        "note": "offices /ˈɒfɪsɪz/ : /ɪz/ ; banks /bæŋks/ : /s/ ; close /kləʊz/ : le s final du verbe est un /z/ de base."
+      },
+      {
+        "text": "Her cousin's friends work in two post offices.",
+        "note": "cousin's /ˈkʌznz/ et friends /frendz/ : /z/ ; offices : /ɪz/."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Max's boss fixes boxes, washes watches and passes six cheques.",
+      "tip": "Les terminaisons /ɪz/ reviennent quatre fois : Max's /ˈmæksɪz/, fixes, boxes, washes… Marque bien la syllabe en plus, sans accélérer."
+    },
+    "protocol_html": "<p>1) Dis chaque paire (rice – rise, peace – peas…) en posant la main sur la gorge : vibration pour /z/, rien pour /s/. 2) Enregistre-toi avec ton téléphone en lisant les mots et les phrases. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (prononciation UK) et avec les boutons 🔊 du site. 4) Réécoute : chaque -s final doit être audible, avec le bon son.</p>"
+  },
+  "reading": {
+    "title": "A day of paperwork",
+    "text": "Sam has just moved to a new town, and today he has a lot of paperwork to do. First, he goes to the post office. He fills out a change of address form and shows his photo ID. The clerk checks the documents. \"You also need proof of address,\" she says. \"A recent bank statement is fine.\"\n\nNext, Sam wants to renew his driver's licence. He takes a number and waits for twenty minutes. Then an officer calls him. She notes one small discrepancy: his name is spelt differently on his passport. He has to submit a certified copy by post, so the renewal takes longer than he hoped.\n\nBack home, a parcel is waiting. The courier asks him to sign for it. Sam laughs. \"What a day! At least the parcel has arrived.\"",
+    "glossary": {
+      "moved": "a déménagé (move)",
+      "paperwork": "paperasse, démarches administratives",
+      "form": "formulaire",
+      "fills out": "remplit (fill out)",
+      "shows": "montre (show)",
+      "clerk": {
+        "ipa": "/klɑːk/",
+        "fr": "employé(e) de guichet (US : /klɜːrk/)"
+      },
+      "checks": "vérifie (check)",
+      "documents": "documents",
+      "recent": {
+        "ipa": "/ˈriːsnt/",
+        "fr": "récent"
+      },
+      "bank statement": "relevé bancaire",
+      "fine": "bien, acceptable",
+      "next": "ensuite",
+      "takes a number": "prend un ticket d'attente",
+      "waits": "attend (wait)",
+      "minutes": "minutes",
+      "officer": {
+        "ipa": "/ˈɒfɪsə/",
+        "fr": "agent, fonctionnaire"
+      },
+      "calls": "appelle (call)",
+      "notes": "remarque, note (note)",
+      "small": "petit",
+      "spelt": "orthographié (spell, forme britannique ; américain : spelled)",
+      "differently": {
+        "ipa": "/ˈdɪfrəntli/",
+        "fr": "différemment"
+      },
+      "passport": {
+        "ipa": "/ˈpɑːspɔːt/",
+        "fr": "passeport"
+      },
+      "certified copy": "copie certifiée conforme",
+      "certified": {
+        "ipa": "/ˈsɜːtɪfaɪd/",
+        "fr": "certifié(e)"
+      },
+      "longer": "plus longtemps",
+      "hoped": "espérait (hope)",
+      "courier": {
+        "ipa": "/ˈkʊriə/",
+        "fr": "coursier, livreur"
+      },
+      "laughs": {
+        "ipa": "/lɑːfs/",
+        "fr": "rit (laugh)"
+      },
+      "What a day": "Quelle journée !",
+      "at least": "au moins",
+      "has arrived": "est arrivé(e)",
+      "waiting": "en attente",
+      "paperwork to do": "démarches à faire",
+      "post office": "bureau de poste",
+      "change of address": "changement d'adresse",
+      "photo ID": "pièce d'identité avec photo",
+      "proof of address": "justificatif de domicile",
+      "renew": {
+        "ipa": "/rɪˈnjuː/",
+        "fr": "renouveler"
+      },
+      "driver's licence": "permis de conduire",
+      "take a number": "prendre un ticket d'attente",
+      "discrepancy": {
+        "ipa": "/dɪˈskrepənsi/",
+        "fr": "écart, incohérence"
+      },
+      "submit": "soumettre, déposer",
+      "by post": "par courrier",
+      "renewal": {
+        "ipa": "/rɪˈnjuːəl/",
+        "fr": "renouvellement"
+      },
+      "parcel": {
+        "ipa": "/ˈpɑːsl/",
+        "fr": "colis"
+      },
+      "sign for": "signer à la réception",
+      "has to": "doit (obligation)",
+      "wants to": "veut",
+      "goes": "va (go)",
+      "town": "ville (petite)",
+      "has just moved": "vient de déménager",
+      "asks": "demande (ask)",
+      "name": "nom",
+      "back home": "de retour à la maison",
+      "bank": "banque"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi l'employée demande-t-elle un autre document à Sam ?",
+        "options": [
+          "Son passeport est périmé",
+          "Il lui faut un justificatif de domicile",
+          "Il n'a pas de pièce d'identité"
+        ],
+        "answer": 1,
+        "explanation": "« You also need proof of address »."
+      },
+      {
+        "type": "tf",
+        "q": "L'agent trouve un problème avec la photo du passeport de Sam.",
+        "answer": false,
+        "explanation": "Le problème : son nom est orthographié différemment sur son passeport (« spelt differently »)."
+      },
+      {
+        "type": "mcq",
+        "q": "Comment Sam doit-il envoyer la copie certifiée ?",
+        "options": [
+          "En personne",
+          "Par courrier",
+          "En ligne"
+        ],
+        "answer": 1,
+        "explanation": "« submit a certified copy by post »."
+      },
+      {
+        "type": "short",
+        "q": "Qu'est-ce qui attend Sam à la maison, et que doit-il faire ?",
+        "answer": "Un colis l'attend ; il doit signer à la réception auprès du livreur.",
+        "explanation": "« a parcel is waiting. The courier asks him to sign for it »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Quantités : much, many, a lot of, a few, a little, some, any",
+    "explanation_html": "<p>Le choix dépend du nom : <b>dénombrable</b> (on peut compter : <i>forms, parcels</i>) ou <b>indénombrable</b> (<i>money, time, paperwork</i>).</p><ul><li><b>many</b> + dénombrable pluriel, <b>much</b> + indénombrable. Surtout en questions et négations : <i>How many forms? How much money? I don't have much time.</i></li><li>À la forme affirmative, on préfère <b>a lot of</b> : <i>There are a lot of people here.</i> (et non « There are many people » : correct mais formel).</li><li><b>a few</b> (dénombrable) et <b>a little</b> (indénombrable) = <i>quelques, un peu</i> (positif). <b>few</b> / <b>little</b> sans « a » = <i>très peu, presque pas</i> (négatif).</li><li><b>some</b> en phrase affirmative, <b>any</b> en négation et en question : <i>I have some cash. / I haven't got any cash. / Do you have any cash?</i></li></ul><p>Piège : en anglais, <i>advice, information, news, luggage, paperwork, furniture</i> sont <b>indénombrables</b> : pas de « s » ni de « a ». On dit <i>some advice, a piece of advice</i>.</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "How ______ money do you need for the fees?",
+        "answer": [
+          "much"
+        ],
+        "explanation": "money est indénombrable : how much."
+      },
+      {
+        "type": "fill",
+        "q": "How ______ forms do I have to fill out?",
+        "answer": [
+          "many"
+        ],
+        "explanation": "forms est dénombrable pluriel : how many."
+      },
+      {
+        "type": "fill",
+        "q": "We have ______ time left, so let's grab a coffee. (un peu de)",
+        "answer": [
+          "a little"
+        ],
+        "explanation": "time est indénombrable ; a little = un peu (positif)."
+      },
+      {
+        "type": "mcq",
+        "q": "« J'ai besoin de conseils. »",
+        "options": [
+          "I need some advices.",
+          "I need some advice.",
+          "I need an advice."
+        ],
+        "answer": 1,
+        "explanation": "advice est indénombrable : pas de s, pas de an."
+      },
+      {
+        "type": "fill",
+        "q": "I haven't got ______ cash on me today.",
+        "answer": [
+          "any"
+        ],
+        "explanation": "any en phrase négative."
+      },
+      {
+        "type": "mcq",
+        "q": "« Il y a beaucoup de monde à la poste. »",
+        "options": [
+          "There are much people at the post office.",
+          "There are a lot of people at the post office.",
+          "There is many people at the post office."
+        ],
+        "answer": 1,
+        "explanation": "a lot of fonctionne avec le dénombrable (people est pluriel : there are)."
+      }
+    ]
+  },
+  "production": {
+    "type": "translate",
+    "intro": "Traduis ces 4 phrases en anglais, à l'écrit ou à voix haute, puis compare avec le modèle. Fais attention aux terminaisons en -s !",
+    "items": [
+      {
+        "prompt": "Je voudrais envoyer ce colis en Nouvelle-Zélande.",
+        "model": "I'd like to send this parcel to New Zealand."
+      },
+      {
+        "prompt": "Tu as besoin d'une pièce d'identité avec photo et d'un justificatif de domicile.",
+        "model": "You need photo ID and proof of address."
+      },
+      {
+        "prompt": "Peux-tu me dire combien coûte le renouvellement de mon permis de conduire ?",
+        "model": "Could you tell me how much it costs to renew my driver's licence?"
+      },
+      {
+        "prompt": "J'ai changé d'adresse le mois dernier, mais je n'ai pas encore reçu mon courrier.",
+        "model": "I changed my address last month, but I haven't received my mail yet."
+      }
+    ]
+  }
+}
