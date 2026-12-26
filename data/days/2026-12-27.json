@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-27",
+  "title": "Expressions idiomatiques au travail ; les groupes de consonnes",
+  "theme": "Expressions idiomatiques courantes (3) : décider, s'organiser, rester positif",
+  "pronunciation_focus": "Les groupes de consonnes : s + consonne (street, school) et finales (months, texts)",
+  "review": {
+    "intro": "5 questions sur hier (terminaisons en -s, quantités, démarches) et 2 rappels de la séance du 20 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Comment se prononce le -s final de « parcels » ?",
+        "options": [
+          "/s/",
+          "/z/",
+          "/ɪz/"
+        ],
+        "answer": 1,
+        "explanation": "Après /l/ (son voisé), le s se prononce /z/ : /ˈpɑːslz/."
+      },
+      {
+        "type": "mcq",
+        "q": "Combien de syllabes dans « changes » /ˈtʃeɪndʒɪz/ ?",
+        "options": [
+          "1",
+          "2",
+          "3"
+        ],
+        "answer": 1,
+        "explanation": "Après /dʒ/, on ajoute /ɪz/ : chan-ges = 2 syllabes."
+      },
+      {
+        "type": "fill",
+        "q": "There isn't ______ paperwork left. (beaucoup de)",
+        "answer": [
+          "much"
+        ],
+        "explanation": "paperwork est indénombrable : much en négation."
+      },
+      {
+        "type": "mcq",
+        "q": "Une « discrepancy » entre deux documents, c'est…",
+        "options": [
+          "une copie",
+          "un écart, une incohérence",
+          "un retard"
+        ],
+        "answer": 1,
+        "explanation": "discrepancy = écart, incohérence."
+      },
+      {
+        "type": "tf",
+        "q": "« Sign for a parcel » signifie signer à la réception d'un colis.",
+        "answer": true,
+        "explanation": "Oui : le livreur te demande de signer pour prouver que tu l'as reçu."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 20 décembre) If it rains tomorrow, we ______ at home. (stay)",
+        "answer": [
+          "will stay",
+          "'ll stay"
+        ],
+        "explanation": "Premier conditionnel : if + présent, will + verbe."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 20 décembre) Dans une liaison, « turn it off » sonne comme…",
+        "options": [
+          "turn / it / off (trois mots séparés)",
+          "tur-ni-toff (enchaîné)",
+          "turn-itoff"
+        ],
+        "answer": 1,
+        "explanation": "La consonne finale passe à la voyelle suivante : /ˈtɜː.nɪ.tɒf/."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "in the loop",
+      "ipa": "/ɪn ðə ˈluːp/",
+      "fr": "au courant, tenu informé",
+      "example": "Please keep me in the loop on the new project.",
+      "level": "courant"
+    },
+    {
+      "word": "ballpark figure",
+      "ipa": "/ˈbɔːlpɑːk ˌfɪɡə/",
+      "fr": "chiffre approximatif",
+      "example": "Can you give me a ballpark figure for the repairs?",
+      "level": "courant"
+    },
+    {
+      "word": "back to square one",
+      "ipa": "/ˌbæk tə ˈskweə wʌn/",
+      "fr": "retour à la case départ",
+      "example": "The client rejected the plan, so we're back to square one.",
+      "level": "courant"
+    },
+    {
+      "word": "on the fence",
+      "ipa": "/ɒn ðə ˈfens/",
+      "fr": "hésitant, indécis",
+      "example": "I'm still on the fence about the job offer.",
+      "level": "courant"
+    },
+    {
+      "word": "bite the bullet",
+      "ipa": "/ˌbaɪt ðə ˈbʊlɪt/",
+      "fr": "serrer les dents et se lancer",
+      "example": "I decided to bite the bullet and ask for a pay rise.",
+      "level": "courant"
+    },
+    {
+      "word": "bottom line",
+      "ipa": "/ˈbɒtəm laɪn/",
+      "fr": "l'essentiel, ce qui compte au final",
+      "example": "The bottom line is that we can't afford it.",
+      "level": "courant"
+    },
+    {
+      "word": "play it by ear",
+      "ipa": "/ˌpleɪ ɪt baɪ ˈɪə/",
+      "fr": "improviser, voir au fur et à mesure",
+      "example": "We don't have a plan, so let's play it by ear.",
+      "level": "courant"
+    },
+    {
+      "word": "think it over",
+      "ipa": "/ˌθɪŋk ɪt ˈəʊvə/",
+      "fr": "y réfléchir",
+      "example": "Thanks for the offer. I'd like to think it over.",
+      "level": "courant"
+    },
+    {
+      "word": "run late",
+      "ipa": "/ˌrʌn ˈleɪt/",
+      "fr": "être en retard",
+      "example": "Sorry, I'm running late, so start without me.",
+      "level": "courant"
+    },
+    {
+      "word": "keep up with",
+      "ipa": "/ˌkiːp ˈʌp wɪð/",
+      "fr": "suivre le rythme de, rester au courant de",
+      "example": "It's hard to keep up with all the emails.",
+      "level": "courant"
+    },
+    {
+      "word": "look on the bright side",
+      "ipa": "/ˌlʊk ɒn ðə ˌbraɪt ˈsaɪd/",
+      "fr": "voir le bon côté des choses",
+      "example": "Look on the bright side: at least we found the error early.",
+      "level": "courant"
+    },
+    {
+      "word": "come in handy",
+      "ipa": "/ˌkʌm ɪn ˈhændi/",
+      "fr": "être utile, servir",
+      "example": "A spare charger always comes in handy.",
+      "level": "courant"
+    },
+    {
+      "word": "at the end of the day",
+      "ipa": "/ət ði ˌend əv ðə ˈdeɪ/",
+      "fr": "au final, en fin de compte",
+      "example": "At the end of the day, it's your decision.",
+      "level": "courant"
+    },
+    {
+      "word": "compromise",
+      "ipa": "/ˈkɒmprəmaɪz/",
+      "fr": "compromis ; faire un compromis",
+      "example": "We reached a compromise on the schedule.",
+      "level": "avancé"
+    },
+    {
+      "word": "outcome",
+      "ipa": "/ˈaʊtkʌm/",
+      "fr": "résultat, issue",
+      "example": "Everyone was happy with the outcome of the meeting.",
+      "level": "avancé"
+    },
+    {
+      "word": "consensus",
+      "ipa": "/kənˈsensəs/",
+      "fr": "consensus, accord général",
+      "example": "The team reached a consensus after a long discussion.",
+      "level": "avancé"
+    },
+    {
+      "word": "setback",
+      "ipa": "/ˈsetbæk/",
+      "fr": "contretemps, revers",
+      "example": "The delay was a minor setback, not a disaster.",
+      "level": "avancé"
+    },
+    {
+      "word": "pending",
+      "ipa": "/ˈpendɪŋ/",
+      "fr": "en attente, en cours",
+      "example": "The decision is still pending.",
+      "level": "avancé"
+    },
+    {
+      "word": "tentative",
+      "ipa": "/ˈtentətɪv/",
+      "fr": "provisoire, pas définitif",
+      "example": "We have a tentative plan, but nothing is final.",
+      "level": "avancé"
+    },
+    {
+      "word": "ambiguous",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "fr": "ambigu, pas clair",
+      "example": "The instructions were ambiguous, so I asked for details.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Attention : « tentative » veut dire « provisoire », pas « tentative » au sens de « essai ». Et « pending » = en attente (pas « pendant »).",
+  "pronunciation": {
+    "title": "Les groupes de consonnes : s + consonne (street, school) et les finales (months, texts)",
+    "explanation_html": "<p>En français, on glisse souvent un petit « e » devant s + consonne : « école », « estation ». En anglais, <b>aucune voyelle</b> n'est ajoutée : <i>school</i> /skuːl/, <i>street</i> /striːt/, <i>spring</i> /sprɪŋ/.</p><ul><li><b>Début de mot</b> : commence par un /s/ long et sifflé, puis enchaîne tout de suite la consonne suivante. Dis « sssss-kool », pas « es-kool ».</li><li><b>Groupes de trois</b> : /str/, /spr/, /skr/ : <i>street, spring, scratch</i> /skrætʃ/. Prépare la langue pour le /r/ pendant le /s/.</li><li><b>Fin de mot</b> : n'ajoute pas de « e » entre les consonnes. <i>texts</i> /teksts/, <i>months</i> /mʌnθs/, <i>strengths</i> /streŋθs/ (on entend aussi /streŋkθs/). Dans une conversation rapide, les natifs simplifient souvent <i>months</i> en /mʌns/ : c'est normal.</li></ul><p>Variante américaine : <i>strong</i> se dit /strɔːŋ/ (UK /strɒŋ/).</p>",
+    "french_pitfall": "Ajouter un « é » devant : « eschool », « estreet », « espeak ». Ou ajouter un e après la consonne finale (« texte-s », « month-e-s »).",
+    "pairs": [
+      {
+        "a": "sport",
+        "a_ipa": "/spɔːt/",
+        "b": "port",
+        "b_ipa": "/pɔːt/"
+      },
+      {
+        "a": "stop",
+        "a_ipa": "/stɒp/",
+        "b": "top",
+        "b_ipa": "/tɒp/"
+      },
+      {
+        "a": "skill",
+        "a_ipa": "/skɪl/",
+        "b": "kill",
+        "b_ipa": "/kɪl/"
+      },
+      {
+        "a": "spin",
+        "a_ipa": "/spɪn/",
+        "b": "pin",
+        "b_ipa": "/pɪn/"
+      },
+      {
+        "a": "speak",
+        "a_ipa": "/spiːk/",
+        "b": "peak",
+        "b_ipa": "/piːk/"
+      },
+      {
+        "a": "scare",
+        "a_ipa": "/skeə/",
+        "b": "care",
+        "b_ipa": "/keə/"
+      }
+    ],
+    "words": [
+      {
+        "word": "street",
+        "ipa": "/striːt/"
+      },
+      {
+        "word": "school",
+        "ipa": "/skuːl/"
+      },
+      {
+        "word": "spring",
+        "ipa": "/sprɪŋ/"
+      },
+      {
+        "word": "strong",
+        "ipa": "/strɒŋ/"
+      },
+      {
+        "word": "stress",
+        "ipa": "/stres/"
+      },
+      {
+        "word": "months",
+        "ipa": "/mʌnθs/"
+      },
+      {
+        "word": "texts",
+        "ipa": "/teksts/"
+      },
+      {
+        "word": "strengths",
+        "ipa": "/streŋθs/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "Stella started school in the spring.",
+        "note": "Stella /ˈstelə/, started /ˈstɑːtɪd/, school /skuːl/ : pas de voyelle avant le s."
+      },
+      {
+        "text": "Our street has a small school and a sports club.",
+        "note": "street /striːt/, school /skuːl/, sports /spɔːts/ : trois groupes s + consonne."
+      },
+      {
+        "text": "Her strengths are speaking and staying calm under stress.",
+        "note": "strengths /streŋθs/ : finale difficile, va doucement."
+      },
+      {
+        "text": "She texts about the tests, the costs and the next steps.",
+        "note": "texts /teksts/, tests /tests/, costs /kɒsts/, steps /steps/ : finales en /s/ sans voyelle."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Six stressed students study strong strategies at the school sports stadium.",
+      "tip": "Garde le /s/ long et sans voyelle devant chaque groupe. Commence lentement, puis accélère."
+    },
+    "protocol_html": "<p>1) Dis chaque paire (sport – port, stop – top…) : le /s/ initial doit être un souffle continu, sans « e ». 2) Enregistre-toi avec ton téléphone en lisant les mots et les phrases. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (prononciation UK) et avec les boutons 🔊 du site. 4) Réécoute : aucun « é » ne doit apparaître avant les groupes.</p>"
+  },
+  "reading": {
+    "title": "A tense meeting",
+    "text": "Lena's team is planning a new project, and the meeting on Monday starts badly. Nobody agrees, and the discussion goes round in circles. Her manager, Tom, is still on the fence about the budget. \"Can someone give me a ballpark figure?\" he asks. Lena says, \"About fifty thousand dollars, but it's only a rough estimate.\"\n\nThen comes a setback: the supplier is running late, and the schedule is ambiguous. \"So we're back to square one,\" Tom sighs. Lena tries to look on the bright side. \"At least we found the problem early. Let's think it over and keep everyone in the loop.\"\n\nAfter an hour, the team reaches a consensus. They agree on a tentative plan and a small compromise: a shorter first stage, with stronger checks. \"At the end of the day, the bottom line is simple,\" Tom says. \"We have to bite the bullet and start. We can play the rest by ear.\" Everyone smiles, and the meeting ends on a positive note.",
+    "glossary": {
+      "planning": "en train de planifier (plan)",
+      "project": {
+        "ipa": "/ˈprɒdʒekt/",
+        "fr": "projet"
+      },
+      "starts badly": "commence mal",
+      "badly": "mal",
+      "Nobody": "personne",
+      "agrees": "est d'accord (agree)",
+      "agree": "être d'accord",
+      "discussion": "discussion",
+      "goes round in circles": "tourne en rond",
+      "round": "autour",
+      "circles": "cercles",
+      "manager": "responsable, chef",
+      "still": "encore, toujours",
+      "on the fence": "hésitant, indécis",
+      "budget": {
+        "ipa": "/ˈbʌdʒɪt/",
+        "fr": "budget"
+      },
+      "someone": "quelqu'un",
+      "ballpark figure": "chiffre approximatif",
+      "figure": "chiffre",
+      "asks": "demande (ask)",
+      "About": "environ",
+      "fifty": "cinquante",
+      "thousand": {
+        "ipa": "/ˈθaʊznd/",
+        "fr": "mille"
+      },
+      "rough": {
+        "ipa": "/rʌf/",
+        "fr": "approximatif, grossier"
+      },
+      "estimate": {
+        "ipa": "/ˈestɪmət/",
+        "fr": "estimation (nom)"
+      },
+      "comes": "arrive (come)",
+      "setback": "contretemps, revers",
+      "supplier": {
+        "ipa": "/səˈplaɪə/",
+        "fr": "fournisseur"
+      },
+      "running late": "en retard (run late)",
+      "schedule": {
+        "ipa": "/ˈʃedjuːl/",
+        "fr": "planning, calendrier (US : /ˈskedʒuːl/)"
+      },
+      "ambiguous": {
+        "ipa": "/æmˈbɪɡjuəs/",
+        "fr": "ambigu, pas clair"
+      },
+      "back to square one": "retour à la case départ",
+      "sighs": {
+        "ipa": "/saɪz/",
+        "fr": "soupire (sigh)"
+      },
+      "tries": "essaie (try)",
+      "look on the bright side": "voir le bon côté des choses",
+      "bright": "lumineux, positif",
+      "side": "côté",
+      "At least": "au moins",
+      "found": "avons trouvé (find)",
+      "problem": "problème",
+      "early": {
+        "ipa": "/ˈɜːli/",
+        "fr": "tôt"
+      },
+      "think it over": "y réfléchir",
+      "keep everyone in the loop": "tenir tout le monde informé",
+      "in the loop": "au courant, tenu informé",
+      "everyone": "tout le monde",
+      "hour": {
+        "ipa": "/ˈaʊə/",
+        "fr": "heure (durée)"
+      },
+      "reaches": "atteint (reach)",
+      "consensus": {
+        "ipa": "/kənˈsensəs/",
+        "fr": "consensus, accord général"
+      },
+      "tentative": {
+        "ipa": "/ˈtentətɪv/",
+        "fr": "provisoire, pas définitif"
+      },
+      "plan": "plan",
+      "compromise": {
+        "ipa": "/ˈkɒmprəmaɪz/",
+        "fr": "compromis"
+      },
+      "stage": "étape, phase",
+      "stronger": "plus solides (strong)",
+      "checks": "contrôles, vérifications",
+      "At the end of the day": "au final, en fin de compte",
+      "bottom line": "l'essentiel, ce qui compte au final",
+      "simple": "simple",
+      "bite the bullet": "serrer les dents et se lancer",
+      "have to": "devoir",
+      "play the rest by ear": "improviser pour le reste",
+      "play it by ear": "improviser, voir au fur et à mesure",
+      "rest": "le reste",
+      "smiles": "sourit (smile)",
+      "ends": "se termine (end)",
+      "positive note": "note positive",
+      "note": "note",
+      "meeting": "réunion",
+      "team": "équipe",
+      "new": "nouveau",
+      "Monday": {
+        "ipa": "/ˈmʌndeɪ/",
+        "fr": "lundi"
+      },
+      "says": {
+        "ipa": "/sez/",
+        "fr": "dit (say)"
+      }
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Pourquoi Tom est-il « on the fence » ?",
+        "options": [
+          "Il hésite à propos du budget",
+          "Il est en retard",
+          "Il refuse le projet"
+        ],
+        "answer": 0,
+        "explanation": "« still on the fence about the budget » = il hésite encore."
+      },
+      {
+        "type": "tf",
+        "q": "Lena donne un chiffre exact pour le budget.",
+        "answer": false,
+        "explanation": "Elle dit « about fifty thousand dollars, but it's only a rough estimate » : c'est approximatif."
+      },
+      {
+        "type": "mcq",
+        "q": "Quel est le contretemps ?",
+        "options": [
+          "Le fournisseur est en retard",
+          "Le budget est refusé",
+          "Lena est absente"
+        ],
+        "answer": 0,
+        "explanation": "« the supplier is running late »."
+      },
+      {
+        "type": "short",
+        "q": "À la fin, que décide l'équipe ?",
+        "answer": "Elle s'accorde sur un plan provisoire avec un compromis : une première étape plus courte, avec des contrôles plus solides.",
+        "explanation": "« a tentative plan and a small compromise: a shorter first stage, with stronger checks »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Present perfect continuous : have/has been + -ing",
+    "explanation_html": "<p>Formation : <b>have / has been + verbe en -ing</b>. On l'utilise pour une action qui <b>a commencé dans le passé et continue</b> (ou vient de s'arrêter), surtout avec <b>for</b> et <b>since</b>.</p><ul><li><i>I've been working here for two years.</i> (= je travaille ici depuis deux ans, et ça continue)</li><li><i>How long have you been waiting?</i> (Tu attends depuis combien de temps ?)</li><li>Résultat visible d'une action récente : <i>She's tired because she's been running.</i></li></ul><p>Piège français : « J'attends depuis deux heures » n'est <b>pas</b> « I wait for two hours », mais <i>I've been waiting for two hours.</i></p><p><b>Continuous ou simple ?</b> Le continuous insiste sur la <b>durée</b> (<i>I've been writing emails all morning</i>), le simple sur le <b>résultat ou le nombre</b> (<i>I've written ten emails</i>). Les verbes d'état (<i>know, like, have</i> = posséder) ne se mettent pas au continuous : <i>I've known him for years.</i></p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "I ______ here since March. (work)",
+        "answer": [
+          "have been working",
+          "'ve been working"
+        ],
+        "explanation": "Action commencée en mars et toujours en cours : have been + -ing."
+      },
+      {
+        "type": "fill",
+        "q": "How long ______ waiting for the bus? (tu)",
+        "answer": [
+          "have you been"
+        ],
+        "explanation": "Question : have + sujet + been + -ing."
+      },
+      {
+        "type": "mcq",
+        "q": "« Elle apprend l'anglais depuis deux ans. »",
+        "options": [
+          "She learns English for two years.",
+          "She has been learning English for two years.",
+          "She is learning English since two years."
+        ],
+        "answer": 1,
+        "explanation": "Durée avec for : present perfect continuous."
+      },
+      {
+        "type": "fill",
+        "q": "We ______ about the budget for an hour, and we still can't decide. (talk)",
+        "answer": [
+          "have been talking",
+          "'ve been talking"
+        ],
+        "explanation": "Durée jusqu'à maintenant : have been talking."
+      },
+      {
+        "type": "mcq",
+        "q": "« Je le connais depuis des années. »",
+        "options": [
+          "I've been knowing him for years.",
+          "I've known him for years.",
+          "I know him for years."
+        ],
+        "answer": 1,
+        "explanation": "know est un verbe d'état : pas de forme en -ing, donc present perfect simple."
+      },
+      {
+        "type": "fill",
+        "q": "She's tired because she ______ all morning. (run)",
+        "answer": [
+          "has been running",
+          "'s been running"
+        ],
+        "explanation": "Cause visible d'une action récente : has been running."
+      }
+    ]
+  },
+  "production": {
+    "type": "speak",
+    "intro": "Enregistre-toi avec ton téléphone pendant environ 45 secondes. Tu parles à un collègue : explique sur quel projet (ou quelle tâche) tu travailles depuis quelque temps.",
+    "seconds": 45,
+    "checklist": [
+      "Dis depuis quand tu y travailles (for / since)",
+      "Utilise au moins une fois « I've been + -ing »",
+      "Utilise au moins une expression du jour (on the fence, think it over, back to square one…)",
+      "Garde un /s/ sans « é » dans street, school, spring…"
+    ],
+    "items": [
+      {
+        "prompt": "Parle de ton projet ou de ta tâche actuelle et de ce qui a bien ou mal avancé.",
+        "model": "I've been working on my English project for about three months. At first I was on the fence about the plan, but I decided to bite the bullet and start. I've been studying every morning, and I've been recording myself to improve my pronunciation. We had a small setback last week, so I felt back to square one, but I tried to look on the bright side. At the end of the day, my speaking has been getting better."
+      }
+    ]
+  }
+}
