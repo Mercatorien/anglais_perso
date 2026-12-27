@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-28",
+  "title": "Internet en panne : réparer, brancher, se connecter ; les finales -tion et -sion",
+  "theme": "Vie quotidienne : téléphone, internet et réparations à la maison",
+  "pronunciation_focus": "Les finales -tion /ʃn/ et -sion /ʃn/ ou /ʒn/ (information, decision)",
+  "review": {
+    "intro": "5 questions sur hier (groupes de consonnes, present perfect continuous, expressions) et 2 rappels de la séance du 21 décembre.",
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Quelle prononciation est correcte pour « street » ?",
+        "options": [
+          "/estriːt/",
+          "/striːt/",
+          "/sətriːt/"
+        ],
+        "answer": 1,
+        "explanation": "Aucune voyelle avant le s : /striːt/."
+      },
+      {
+        "type": "fill",
+        "q": "I ______ for you for thirty minutes! (wait)",
+        "answer": [
+          "have been waiting",
+          "'ve been waiting"
+        ],
+        "explanation": "Durée jusqu'à maintenant : have been + -ing."
+      },
+      {
+        "type": "mcq",
+        "q": "« I'm on the fence about it » signifie…",
+        "options": [
+          "Je suis en colère",
+          "J'hésite encore",
+          "Je suis d'accord"
+        ],
+        "answer": 1,
+        "explanation": "on the fence = hésitant, indécis."
+      },
+      {
+        "type": "mcq",
+        "q": "« The bottom line » désigne…",
+        "options": [
+          "le bas de la page",
+          "l'essentiel, ce qui compte au final",
+          "un retard"
+        ],
+        "answer": 1,
+        "explanation": "bottom line = l'essentiel."
+      },
+      {
+        "type": "tf",
+        "q": "« I've been knowing him for years » est correct.",
+        "answer": false,
+        "explanation": "know est un verbe d'état : I've known him for years."
+      },
+      {
+        "type": "fill",
+        "q": "(Rappel du 21 décembre) I decided ______ the job. (take)",
+        "answer": [
+          "to take"
+        ],
+        "explanation": "decide + to + infinitif."
+      },
+      {
+        "type": "mcq",
+        "q": "(Rappel du 21 décembre) Dans « I WANT to GO home », quels mots sont accentués ?",
+        "options": [
+          "want, go, home",
+          "I, to",
+          "tous les mots de la même façon"
+        ],
+        "answer": 0,
+        "explanation": "Les mots de contenu sont accentués ; to est faible /tə/."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "word": "plug in",
+      "ipa": "/ˌplʌɡ ˈɪn/",
+      "fr": "brancher",
+      "example": "Can you plug in the kettle, please?",
+      "level": "courant"
+    },
+    {
+      "word": "switch off",
+      "ipa": "/ˌswɪtʃ ˈɒf/",
+      "fr": "éteindre",
+      "example": "Please switch off your phone during the meeting.",
+      "level": "courant"
+    },
+    {
+      "word": "break down",
+      "ipa": "/ˌbreɪk ˈdaʊn/",
+      "fr": "tomber en panne",
+      "example": "My car broke down on the way to work.",
+      "level": "courant"
+    },
+    {
+      "word": "fix",
+      "ipa": "/fɪks/",
+      "fr": "réparer, arranger",
+      "example": "Can you fix the tap in the kitchen?",
+      "level": "courant"
+    },
+    {
+      "word": "leak",
+      "ipa": "/liːk/",
+      "fr": "fuite ; fuir",
+      "example": "There's a leak under the sink.",
+      "level": "courant"
+    },
+    {
+      "word": "out of order",
+      "ipa": "/ˌaʊt əv ˈɔːdə/",
+      "fr": "en panne (hors service)",
+      "example": "The lift is out of order today.",
+      "level": "courant"
+    },
+    {
+      "word": "plumber",
+      "ipa": "/ˈplʌmə/",
+      "fr": "plombier",
+      "example": "We called a plumber to fix the pipe.",
+      "level": "courant"
+    },
+    {
+      "word": "password",
+      "ipa": "/ˈpɑːswɜːd/",
+      "fr": "mot de passe",
+      "example": "I forgot my password again.",
+      "level": "courant"
+    },
+    {
+      "word": "sign in",
+      "ipa": "/ˌsaɪn ˈɪn/",
+      "fr": "se connecter",
+      "example": "You need to sign in to see your account.",
+      "level": "courant"
+    },
+    {
+      "word": "download",
+      "ipa": "/ˌdaʊnˈləʊd/",
+      "fr": "télécharger",
+      "example": "Where can I download the form?",
+      "level": "courant"
+    },
+    {
+      "word": "back up",
+      "ipa": "/ˌbæk ˈʌp/",
+      "fr": "sauvegarder",
+      "example": "Remember to back up your files every week.",
+      "level": "courant"
+    },
+    {
+      "word": "up and running",
+      "ipa": "/ˌʌp ən ˈrʌnɪŋ/",
+      "fr": "opérationnel, en marche",
+      "example": "The new system should be up and running by Monday.",
+      "level": "courant"
+    },
+    {
+      "word": "signal",
+      "ipa": "/ˈsɪɡnəl/",
+      "fr": "signal, réseau",
+      "example": "I can't get a signal in this building.",
+      "level": "courant"
+    },
+    {
+      "word": "troubleshoot",
+      "ipa": "/ˈtrʌblʃuːt/",
+      "fr": "diagnostiquer et résoudre une panne",
+      "example": "The IT team is trying to troubleshoot the problem.",
+      "level": "avancé"
+    },
+    {
+      "word": "malfunction",
+      "ipa": "/mælˈfʌŋkʃn/",
+      "fr": "dysfonctionnement ; mal fonctionner",
+      "example": "A malfunction in the system stopped all payments.",
+      "level": "avancé"
+    },
+    {
+      "word": "installation",
+      "ipa": "/ˌɪnstəˈleɪʃn/",
+      "fr": "installation",
+      "example": "The installation takes about an hour.",
+      "level": "avancé"
+    },
+    {
+      "word": "subscription",
+      "ipa": "/səbˈskrɪpʃn/",
+      "fr": "abonnement",
+      "example": "I cancelled my subscription to the magazine.",
+      "level": "avancé"
+    },
+    {
+      "word": "resolution",
+      "ipa": "/ˌrezəˈluːʃn/",
+      "fr": "résolution, règlement (d'un problème)",
+      "example": "We hope for a quick resolution of the complaint.",
+      "level": "avancé"
+    },
+    {
+      "word": "upgrade",
+      "ipa": "/ˈʌpɡreɪd/",
+      "fr": "mise à niveau ; améliorer",
+      "example": "The company offered me a free upgrade. (verbe : /ʌpˈɡreɪd/)",
+      "level": "avancé"
+    },
+    {
+      "word": "warranty",
+      "ipa": "/ˈwɒrənti/",
+      "fr": "garantie (produit)",
+      "example": "The laptop is still under warranty.",
+      "level": "avancé"
+    }
+  ],
+  "vocab_note": "Attention : « warranty » = garantie d'un produit (pas « warrant »), et « installation » prend deux l (installation, pas « instalation »).",
+  "pronunciation": {
+    "title": "Les finales -tion et -sion : /ʃn/ et /ʒn/",
+    "explanation_html": "<p>En français, « -tion » se dit « sion » avec un « i » net. En anglais, la finale est courte et <b>sans voyelle claire</b> : <i>information</i> /ˌɪnfəˈmeɪʃn/ (« -shn »). Le son est /ʃ/ comme dans <i>she</i> : lèvres légèrement arrondies, langue en arrière, souffle continu, puis un /ən/ très faible.</p><ul><li><b>-tion, -ssion, -cian</b> : /ʃn/ → <i>nation, session, technician</i>.</li><li><b>-sion après une voyelle</b> : /ʒn/ (comme « j » en français) → <i>decision, television, vision</i>.</li><li><b>-sion après une consonne</b> : /ʃn/ → <i>tension, version</i> (UK).</li><li><b>-stion</b> : /stʃən/ → <i>question, suggestion</i> (comme /tʃ/ dans <i>chair</i>).</li></ul><p><b>L'accent tombe sur la syllabe juste avant la finale</b> : inforˈmaTION, deˈciSION, subˈscripTION. Ne l'accentue pas sur « -tion » comme en français.</p>",
+    "french_pitfall": "Prononcer « -sion » /sjɔ̃/ ou « -tion » /tjɔn/ avec une voyelle pleine, et accentuer la dernière syllabe (« informaSION »).",
+    "pairs": [
+      {
+        "a": "mission",
+        "a_ipa": "/ˈmɪʃn/",
+        "b": "vision",
+        "b_ipa": "/ˈvɪʒn/"
+      },
+      {
+        "a": "session",
+        "a_ipa": "/ˈseʃn/",
+        "b": "decision",
+        "b_ipa": "/dɪˈsɪʒn/"
+      },
+      {
+        "a": "fashion",
+        "a_ipa": "/ˈfæʃn/",
+        "b": "fusion",
+        "b_ipa": "/ˈfjuːʒn/"
+      },
+      {
+        "a": "station",
+        "a_ipa": "/ˈsteɪʃn/",
+        "b": "Asian",
+        "b_ipa": "/ˈeɪʒn/"
+      },
+      {
+        "a": "nation",
+        "a_ipa": "/ˈneɪʃn/",
+        "b": "nature",
+        "b_ipa": "/ˈneɪtʃə/"
+      },
+      {
+        "a": "session",
+        "a_ipa": "/ˈseʃn/",
+        "b": "question",
+        "b_ipa": "/ˈkwestʃən/"
+      }
+    ],
+    "words": [
+      {
+        "word": "information",
+        "ipa": "/ˌɪnfəˈmeɪʃn/"
+      },
+      {
+        "word": "education",
+        "ipa": "/ˌedʒuˈkeɪʃn/"
+      },
+      {
+        "word": "connection",
+        "ipa": "/kəˈnekʃn/"
+      },
+      {
+        "word": "conversation",
+        "ipa": "/ˌkɒnvəˈseɪʃn/"
+      },
+      {
+        "word": "television",
+        "ipa": "/ˈtelɪvɪʒn/"
+      },
+      {
+        "word": "technician",
+        "ipa": "/tekˈnɪʃn/"
+      },
+      {
+        "word": "suggestion",
+        "ipa": "/səˈdʒestʃən/"
+      },
+      {
+        "word": "expansion",
+        "ipa": "/ɪkˈspænʃn/"
+      }
+    ],
+    "sentences": [
+      {
+        "text": "I need some information about the installation.",
+        "note": "information /ˌɪnfəˈmeɪʃn/ : accent sur « -ma- »."
+      },
+      {
+        "text": "The technician made a decision about the connection.",
+        "note": "decision /dɪˈsɪʒn/ : /ʒ/ comme le « j » français."
+      },
+      {
+        "text": "We had a long conversation about the subscription.",
+        "note": "Aucune voyelle claire dans la finale : /ʃn/."
+      },
+      {
+        "text": "Is there a suggestion or a question about the television?",
+        "note": "suggestion et question : /stʃ/ comme dans chair."
+      }
+    ],
+    "tongue_twister": {
+      "text": "Patient technicians mention precision and passion in every conversation.",
+      "tip": "Garde chaque finale courte : /ʃn/, sans voyelle claire. Lentement d'abord."
+    },
+    "protocol_html": "<p>1) Lis les paires à voix haute : /ʃ/ (mission) puis /ʒ/ (vision). 2) Enregistre-toi avec ton téléphone sur les mots et les phrases. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (prononciation UK) et les boutons 🔊. 4) Vérifie deux choses : la finale est courte, et l'accent est sur la syllabe avant -tion.</p>"
+  },
+  "reading": {
+    "title": "No signal",
+    "text": "On Saturday morning, Maya's internet stopped working. The signal was weak, and the Wi-Fi kept dropping. First, she tried to troubleshoot the problem herself. She switched off the router, waited a minute, and plugged it in again. Nothing changed. Then she checked her password and signed in again, but there was still no connection.\n\nMaya called the provider's helpline and explained the situation. The technician said that the router had a malfunction. \"Don't worry,\" he said. \"We'll send a replacement. It's still under warranty, so there's no extra cost.\" He also suggested an upgrade to a faster plan, but Maya said no because she didn't want a more expensive subscription.\n\nTwo days later, the new router arrived. The installation took ten minutes, and soon everything was up and running. Then Maya decided to back up all her photos. \"Next time,\" she thought, \"I'll do it before something breaks down.\"",
+    "glossary": {
+      "signal": {
+        "ipa": "/ˈsɪɡnəl/",
+        "fr": "signal, réseau"
+      },
+      "weak": {
+        "ipa": "/wiːk/",
+        "fr": "faible"
+      },
+      "Wi-Fi": {
+        "ipa": "/ˈwaɪfaɪ/",
+        "fr": "réseau sans fil"
+      },
+      "kept dropping": "n'arrêtait pas de se couper (keep + -ing)",
+      "kept": "continuait (keep)",
+      "dropping": "qui se coupe (drop)",
+      "troubleshoot": {
+        "ipa": "/ˈtrʌblʃuːt/",
+        "fr": "diagnostiquer et résoudre une panne"
+      },
+      "herself": "elle-même",
+      "switched off": "a éteint (switch off)",
+      "switched": "a basculé (switch)",
+      "router": {
+        "ipa": "/ˈruːtə/",
+        "fr": "box, routeur (US : /ˈraʊtər/)"
+      },
+      "waited": "a attendu (wait)",
+      "plugged it in": "l'a rebranché (plug in)",
+      "plugged": "branché (plug)",
+      "Nothing changed": "Rien n'a changé",
+      "checked": "a vérifié (check)",
+      "password": {
+        "ipa": "/ˈpɑːswɜːd/",
+        "fr": "mot de passe"
+      },
+      "signed in": "s'est reconnectée (sign in)",
+      "connection": {
+        "ipa": "/kəˈnekʃn/",
+        "fr": "connexion"
+      },
+      "provider's": "du fournisseur (d'accès)",
+      "provider": {
+        "ipa": "/prəˈvaɪdə/",
+        "fr": "fournisseur"
+      },
+      "helpline": "service d'assistance téléphonique",
+      "explained": "a expliqué (explain)",
+      "situation": {
+        "ipa": "/ˌsɪtʃuˈeɪʃn/",
+        "fr": "situation"
+      },
+      "technician": {
+        "ipa": "/tekˈnɪʃn/",
+        "fr": "technicien"
+      },
+      "malfunction": {
+        "ipa": "/mælˈfʌŋkʃn/",
+        "fr": "dysfonctionnement"
+      },
+      "worry": "s'inquiéter",
+      "replacement": {
+        "ipa": "/rɪˈpleɪsmənt/",
+        "fr": "remplacement, appareil de remplacement"
+      },
+      "warranty": {
+        "ipa": "/ˈwɒrənti/",
+        "fr": "garantie"
+      },
+      "extra": "supplémentaire",
+      "cost": "coût",
+      "suggested": "a proposé (suggest)",
+      "upgrade": {
+        "ipa": "/ˈʌpɡreɪd/",
+        "fr": "mise à niveau, offre supérieure"
+      },
+      "plan": "forfait, offre",
+      "subscription": {
+        "ipa": "/səbˈskrɪpʃn/",
+        "fr": "abonnement"
+      },
+      "expensive": {
+        "ipa": "/ɪkˈspensɪv/",
+        "fr": "cher"
+      },
+      "arrived": "est arrivé (arrive)",
+      "installation": {
+        "ipa": "/ˌɪnstəˈleɪʃn/",
+        "fr": "installation"
+      },
+      "up and running": "opérationnel, en marche",
+      "back up": "sauvegarder",
+      "breaks down": "tombe en panne (break down)",
+      "Next time": "la prochaine fois",
+      "thought": {
+        "ipa": "/θɔːt/",
+        "fr": "a pensé (think)"
+      },
+      "stopped working": "a cessé de fonctionner",
+      "stopped": "s'est arrêté (stop)",
+      "photos": "photos"
+    },
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Que fait Maya en premier pour résoudre le problème ?",
+        "options": [
+          "Elle appelle le fournisseur",
+          "Elle éteint et rebranche le routeur",
+          "Elle achète un nouveau routeur"
+        ],
+        "answer": 1,
+        "explanation": "Elle a éteint le routeur, attendu une minute, puis l'a rebranché."
+      },
+      {
+        "type": "tf",
+        "q": "Le technicien dit que le routeur n'est plus sous garantie.",
+        "answer": false,
+        "explanation": "« It's still under warranty, so there's no extra cost »."
+      },
+      {
+        "type": "mcq",
+        "q": "Pourquoi Maya refuse-t-elle l'upgrade ?",
+        "options": [
+          "Elle ne veut pas d'abonnement plus cher",
+          "Le routeur marche déjà",
+          "Le technicien est impoli"
+        ],
+        "answer": 0,
+        "explanation": "« she didn't want a more expensive subscription »."
+      },
+      {
+        "type": "short",
+        "q": "Que décide de faire Maya une fois le nouveau routeur installé ?",
+        "answer": "Elle décide de sauvegarder toutes ses photos, pour le cas où quelque chose tomberait en panne.",
+        "explanation": "« Maya decided to back up all her photos »."
+      }
+    ]
+  },
+  "grammar": {
+    "title": "Les propositions relatives : who, which, that, where, whose",
+    "explanation_html": "<p>Une proposition relative précise un nom. Choisis le pronom selon ce qu'il remplace :</p><ul><li><b>who / that</b> : personnes → <i>The technician who called was helpful.</i></li><li><b>which / that</b> : choses → <i>The router which broke is old.</i></li><li><b>where</b> : lieu → <i>That's the shop where I bought it.</i></li><li><b>whose</b> : possession → <i>She's the woman whose car broke down.</i></li></ul><p>Pas de « qui / que / dont » comme en français : seul le rôle du pronom compte. Quand le pronom est le <b>complément</b>, on peut le supprimer : <i>The plumber (who) I called was quick.</i> Impossible s'il est le sujet : <i>The man who called…</i> (jamais « The man called… »).</p><p>Attention : n'ajoute pas de pronom en plus : <i>The router that I bought</i> (pas « that I bought it »).</p>",
+    "exercises": [
+      {
+        "type": "fill",
+        "q": "The technician ______ called yesterday was very helpful.",
+        "answer": [
+          "who",
+          "that"
+        ],
+        "explanation": "Personne et sujet : who ou that."
+      },
+      {
+        "type": "fill",
+        "q": "This is the router ______ stopped working.",
+        "answer": [
+          "which",
+          "that"
+        ],
+        "explanation": "Chose et sujet : which ou that."
+      },
+      {
+        "type": "mcq",
+        "q": "Quelle phrase est correcte ?",
+        "options": [
+          "The man which fixed my sink is nice.",
+          "The man who fixed my sink is nice.",
+          "The man whose fixed my sink is nice."
+        ],
+        "answer": 1,
+        "explanation": "Personne : who ou that, jamais which."
+      },
+      {
+        "type": "fill",
+        "q": "That's the café ______ we had lunch.",
+        "answer": [
+          "where"
+        ],
+        "explanation": "Lieu : where."
+      },
+      {
+        "type": "fill",
+        "q": "She's the colleague ______ laptop broke down.",
+        "answer": [
+          "whose"
+        ],
+        "explanation": "Possession : whose."
+      },
+      {
+        "type": "mcq",
+        "q": "Dans quelle phrase peut-on supprimer le pronom relatif ?",
+        "options": [
+          "The man who lives next door is a plumber.",
+          "The plumber who I called was very quick.",
+          "The router which stopped working is old."
+        ],
+        "answer": 1,
+        "explanation": "Dans la phrase 2, who est complément (I called him) : on peut le supprimer."
+      }
+    ]
+  },
+  "production": {
+    "type": "write",
+    "intro": "Ton internet est en panne depuis deux jours. Écris un court message (3 à 5 phrases) au service client de ton fournisseur. Puis compare avec le modèle.",
+    "checklist": [
+      "Salue et explique le problème",
+      "Dis ce que tu as déjà essayé (éteindre, rebrancher…)",
+      "Demande une solution ou un technicien",
+      "Termine poliment (Kind regards)"
+    ],
+    "items": [
+      {
+        "prompt": "Écris au service client : ton Wi-Fi ne marche plus depuis samedi, tu as déjà redémarré le routeur, et tu demandes l'intervention d'un technicien.",
+        "model": "Hello,\n\nMy internet has not been working since Saturday. I have switched off the router and plugged it in again, but there is still no connection. Could you please send a technician as soon as possible? I work from home, so this is quite urgent.\n\nKind regards,\nMaria"
+      }
+    ]
+  }
+}
