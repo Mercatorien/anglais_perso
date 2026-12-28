@@ -1,0 +1,556 @@
+{
+ "date": "2026-12-29",
+ "title": "Présenter en réunion : slides, public et questions ; les sons /ɒ/ et /əʊ/",
+ "theme": "Anglais professionnel : présentations et prise de parole en réunion",
+ "pronunciation_focus": "Les voyelles /ɒ/ (hot) et /əʊ/ (go)",
+ "review": {
+  "intro": "5 questions sur hier (finales -tion, relatives, vocabulaire de la maison) et 2 rappels de la séance du 22 décembre.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Où est l'accent dans « information » ?",
+    "options": [
+     "IN-for-ma-tion",
+     "in-for-MA-tion",
+     "in-for-ma-TION"
+    ],
+    "answer": 1,
+    "explanation": "L'accent tombe sur la syllabe juste avant -tion : /ˌɪnfəˈmeɪʃn/."
+   },
+   {
+    "type": "fill",
+    "q": "The woman ______ lives next door is a plumber.",
+    "answer": [
+     "who",
+     "that"
+    ],
+    "explanation": "Personne et sujet : who ou that."
+   },
+   {
+    "type": "mcq",
+    "q": "« The laptop is still under warranty » signifie…",
+    "options": [
+     "L'ordinateur est en réparation",
+     "L'ordinateur est encore sous garantie",
+     "L'ordinateur est en promotion"
+    ],
+    "answer": 1,
+    "explanation": "warranty = garantie d'un produit."
+   },
+   {
+    "type": "fill",
+    "q": "I need to ______ my photos before the update. (sauvegarder)",
+    "answer": [
+     "back up"
+    ],
+    "explanation": "back up = sauvegarder (verbe) ; backup est le nom."
+   },
+   {
+    "type": "tf",
+    "q": "Dans « question », la finale -tion se prononce /ʃn/.",
+    "answer": false,
+    "explanation": "Après un s, -tion se prononce /tʃən/ : question /ˈkwestʃən/."
+   },
+   {
+    "type": "fill",
+    "q": "(Rappel du 22 décembre) When I was a child, I ______ play outside every day.",
+    "answer": [
+     "used to"
+    ],
+    "explanation": "used to + infinitif : une habitude passée."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 22 décembre) « I'm fed up with the noise » signifie…",
+    "options": [
+     "J'en ai marre du bruit",
+     "J'aime le bruit",
+     "Je n'entends pas le bruit"
+    ],
+    "answer": 0,
+    "explanation": "fed up (with) = en avoir marre."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "give a presentation",
+   "ipa": "/ɡɪv ə ˌprezənˈteɪʃn/",
+   "fr": "faire une présentation",
+   "example": "I have to give a presentation on Friday.",
+   "level": "courant"
+  },
+  {
+   "word": "slide",
+   "ipa": "/slaɪd/",
+   "fr": "diapositive",
+   "example": "Please go back to the previous slide.",
+   "level": "courant"
+  },
+  {
+   "word": "audience",
+   "ipa": "/ˈɔːdiəns/",
+   "fr": "public, auditoire",
+   "example": "The audience laughed at his joke.",
+   "level": "courant"
+  },
+  {
+   "word": "get started",
+   "ipa": "/ˌɡet ˈstɑːtɪd/",
+   "fr": "commencer",
+   "example": "Shall we get started?",
+   "level": "courant"
+  },
+  {
+   "word": "move on to",
+   "ipa": "/ˌmuːv ˈɒn tə/",
+   "fr": "passer à",
+   "example": "Let's move on to the next point.",
+   "level": "courant"
+  },
+  {
+   "word": "sum up",
+   "ipa": "/ˌsʌm ˈʌp/",
+   "fr": "résumer",
+   "example": "To sum up, sales are up by ten per cent.",
+   "level": "courant"
+  },
+  {
+   "word": "point out",
+   "ipa": "/ˌpɔɪnt ˈaʊt/",
+   "fr": "faire remarquer",
+   "example": "She pointed out a mistake in the report.",
+   "level": "courant"
+  },
+  {
+   "word": "handout",
+   "ipa": "/ˈhændaʊt/",
+   "fr": "document distribué",
+   "example": "I'll give everyone a handout after the talk.",
+   "level": "courant"
+  },
+  {
+   "word": "chip in",
+   "ipa": "/ˌtʃɪp ˈɪn/",
+   "fr": "intervenir, participer",
+   "example": "Feel free to chip in if you have an idea.",
+   "level": "courant"
+  },
+  {
+   "word": "interrupt",
+   "ipa": "/ˌɪntəˈrʌpt/",
+   "fr": "interrompre",
+   "example": "Sorry to interrupt, but I have a quick question.",
+   "level": "courant"
+  },
+  {
+   "word": "have a look at",
+   "ipa": "/həv ə ˈlʊk ət/",
+   "fr": "jeter un œil à",
+   "example": "Can you have a look at this graph?",
+   "level": "courant"
+  },
+  {
+   "word": "figures",
+   "ipa": "/ˈfɪɡəz/",
+   "fr": "chiffres (US : /ˈfɪɡjərz/)",
+   "example": "The sales figures look good this month.",
+   "level": "courant"
+  },
+  {
+   "word": "to be honest",
+   "ipa": "/tə bi ˈɒnɪst/",
+   "fr": "pour être honnête (le h est muet)",
+   "example": "To be honest, I'm not sure it will work.",
+   "level": "courant"
+  },
+  {
+   "word": "persuasive",
+   "ipa": "/pəˈsweɪsɪv/",
+   "fr": "convaincant",
+   "example": "She gave a very persuasive presentation.",
+   "level": "avancé"
+  },
+  {
+   "word": "credibility",
+   "ipa": "/ˌkredəˈbɪləti/",
+   "fr": "crédibilité",
+   "example": "Using clear data gives you more credibility.",
+   "level": "avancé"
+  },
+  {
+   "word": "emphasise",
+   "ipa": "/ˈemfəsaɪz/",
+   "fr": "souligner, insister sur (US : emphasize)",
+   "example": "I want to emphasise that safety comes first.",
+   "level": "avancé"
+  },
+  {
+   "word": "elaborate",
+   "ipa": "/ɪˈlæbəreɪt/",
+   "fr": "développer, donner des détails",
+   "example": "Could you elaborate on that last point?",
+   "level": "avancé"
+  },
+  {
+   "word": "rehearse",
+   "ipa": "/rɪˈhɜːs/",
+   "fr": "répéter (s'entraîner)",
+   "example": "We rehearsed the talk three times.",
+   "level": "avancé"
+  },
+  {
+   "word": "engage",
+   "ipa": "/ɪnˈɡeɪdʒ/",
+   "fr": "captiver, impliquer",
+   "example": "A good story helps you engage the audience.",
+   "level": "avancé"
+  },
+  {
+   "word": "anticipate",
+   "ipa": "/ænˈtɪsɪpeɪt/",
+   "fr": "prévoir, s'attendre à",
+   "example": "We anticipate a lot of questions about the price.",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Faux-ami : « audience » = le public (pas une audience ou un rendez-vous). Et « rehearse » = s'entraîner avant (pas simplement « répéter » une phrase, qui se dit repeat).",
+ "pronunciation": {
+  "title": "Les voyelles /ɒ/ (hot) et /əʊ/ (go)",
+  "explanation_html": "<p>Le français n'a pas ces deux sons exacts, et beaucoup de francophones disent un « o » pur pour les deux : <i>not</i> et <i>note</i> deviennent identiques.</p><ul><li><b>/ɒ/ (hot, stop, job)</b> : voyelle <b>courte</b>. Bouche bien ouverte, mâchoire basse, lèvres légèrement arrondies, langue en arrière. Proche du « o » de <i>pomme</i>, mais plus ouvert et plus bref.</li><li><b>/əʊ/ (go, note, hope)</b> : <b>diphtongue</b>, deux sons enchaînés. Tu pars d'un /ə/ neutre (lèvres détendues), puis tes lèvres s'arrondissent et se resserrent vers /ʊ/. Ça sonne comme « eu-ou », jamais comme le « o » fermé de <i>eau</i>.</li></ul><p><b>Astuce d'orthographe</b> : o + consonne + e muet donne souvent /əʊ/ (<i>hope, note, phone</i>) ; o + consonne seule donne souvent /ɒ/ (<i>hop, not, shop</i>). Exceptions fréquentes : <i>done</i> /dʌn/, <i>come</i> /kʌm/, <i>love</i> /lʌv/.</p><p><b>Variante américaine</b> : /ɒ/ devient /ɑː/ (<i>hot</i> /hɑːt/) et /əʊ/ devient /oʊ/ (<i>go</i> /ɡoʊ/).</p>",
+  "french_pitfall": "Dire un « o » français pur pour /əʊ/ (« go » = « gô ») et prononcer /ɒ/ trop long ou trop fermé, donc ne pas distinguer not / note ou cost / coast.",
+  "pairs": [
+   {
+    "a": "not",
+    "a_ipa": "/nɒt/",
+    "b": "note",
+    "b_ipa": "/nəʊt/"
+   },
+   {
+    "a": "cot",
+    "a_ipa": "/kɒt/",
+    "b": "coat",
+    "b_ipa": "/kəʊt/"
+   },
+   {
+    "a": "hop",
+    "a_ipa": "/hɒp/",
+    "b": "hope",
+    "b_ipa": "/həʊp/"
+   },
+   {
+    "a": "rod",
+    "a_ipa": "/rɒd/",
+    "b": "road",
+    "b_ipa": "/rəʊd/"
+   },
+   {
+    "a": "cost",
+    "a_ipa": "/kɒst/",
+    "b": "coast",
+    "b_ipa": "/kəʊst/"
+   },
+   {
+    "a": "clock",
+    "a_ipa": "/klɒk/",
+    "b": "cloak",
+    "b_ipa": "/kləʊk/"
+   }
+  ],
+  "words": [
+   {
+    "word": "hello",
+    "ipa": "/həˈləʊ/"
+   },
+   {
+    "word": "only",
+    "ipa": "/ˈəʊnli/"
+   },
+   {
+    "word": "slowly",
+    "ipa": "/ˈsləʊli/"
+   },
+   {
+    "word": "notes",
+    "ipa": "/nəʊts/"
+   },
+   {
+    "word": "topic",
+    "ipa": "/ˈtɒpɪk/"
+   },
+   {
+    "word": "problem",
+    "ipa": "/ˈprɒbləm/"
+   },
+   {
+    "word": "office",
+    "ipa": "/ˈɒfɪs/"
+   },
+   {
+    "word": "project",
+    "ipa": "/ˈprɒdʒekt/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Joe hopes to go home on Monday.",
+    "note": "Quatre /əʊ/ : Joe, hopes, go, home. Termine chaque /əʊ/ en arrondissant les lèvres."
+   },
+   {
+    "text": "Rob got a lot of hot coffee at the office.",
+    "note": "Quatre /ɒ/ courts : Rob, got, lot, hot (et office). Bouche ouverte, voyelle brève."
+   },
+   {
+    "text": "I wrote a long note about the topic, but I don't know the whole project.",
+    "note": "Mélange : wrote, note, don't, know, whole = /əʊ/ ; long, topic, project = /ɒ/."
+   },
+   {
+    "text": "Don't stop now, go slowly over the notes.",
+    "note": "stop /ɒ/ contre don't, go, slowly, over, notes /əʊ/."
+   }
+  ],
+  "tongue_twister": {
+   "text": "Rob hopes Joan's old coat was not lost on the coast road.",
+   "tip": "Alterne /ɒ/ (Rob, not, lost, cost) et /əʊ/ (hopes, Joan's, old, coat, coast, road). Commence lentement."
+  },
+  "protocol_html": "<p>1) Lis les paires à voix haute en exagérant la différence : /ɒ/ court, /əʊ/ qui glisse vers les lèvres arrondies. 2) Enregistre-toi avec ton téléphone sur les mots et les 4 phrases. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (prononciation UK) et avec les boutons 🔊. 4) Écoute si <i>not</i> et <i>note</i> sonnent vraiment différemment dans ton enregistrement.</p>"
+ },
+ "reading": {
+  "title": "Tom's first presentation",
+  "text": "Tom had to give a presentation to his new team on Monday morning. He was nervous, so he decided to rehearse at home over the weekend. He wrote a note for each slide and practised in front of the mirror, speaking slowly and clearly.\n\nOn Monday, he opened his laptop and said, \"Hello, everyone. Let's get started.\" He pointed out the main figures and tried to engage the audience with a simple question. When a colleague interrupted to ask about the budget, Tom did not panic. He answered calmly and showed a chart on the last slide.\n\nAt the end, he summed up the three key points and gave everyone a handout. His manager said, \"Good job. You sounded confident, and your talk was very persuasive.\" Tom smiled. \"I only hope I wasn't too slow,\" he thought. Next time, he won't worry so much.",
+  "glossary": {
+   "give a presentation": "faire une présentation",
+   "presentation": {
+    "ipa": "/ˌprezənˈteɪʃn/",
+    "fr": "présentation, exposé"
+   },
+   "nervous": {
+    "ipa": "/ˈnɜːvəs/",
+    "fr": "nerveux, anxieux"
+   },
+   "rehearse": {
+    "ipa": "/rɪˈhɜːs/",
+    "fr": "répéter, s'entraîner"
+   },
+   "weekend": "week-end",
+   "over the weekend": "pendant le week-end",
+   "slide": {
+    "ipa": "/slaɪd/",
+    "fr": "diapositive"
+   },
+   "practised": {
+    "ipa": "/ˈpræktɪst/",
+    "fr": "s'est entraîné (US : practiced)"
+   },
+   "mirror": {
+    "ipa": "/ˈmɪrə/",
+    "fr": "miroir"
+   },
+   "in front of": "devant",
+   "slowly": {
+    "ipa": "/ˈsləʊli/",
+    "fr": "lentement"
+   },
+   "clearly": {
+    "ipa": "/ˈklɪəli/",
+    "fr": "clairement"
+   },
+   "laptop": {
+    "ipa": "/ˈlæptɒp/",
+    "fr": "ordinateur portable"
+   },
+   "get started": "commencer",
+   "pointed out": "a fait remarquer (point out)",
+   "figures": {
+    "ipa": "/ˈfɪɡəz/",
+    "fr": "chiffres"
+   },
+   "engage": {
+    "ipa": "/ɪnˈɡeɪdʒ/",
+    "fr": "captiver, impliquer"
+   },
+   "audience": {
+    "ipa": "/ˈɔːdiəns/",
+    "fr": "public"
+   },
+   "colleague": {
+    "ipa": "/ˈkɒliːɡ/",
+    "fr": "collègue"
+   },
+   "interrupted": {
+    "ipa": "/ˌɪntəˈrʌptɪd/",
+    "fr": "a interrompu"
+   },
+   "budget": {
+    "ipa": "/ˈbʌdʒɪt/",
+    "fr": "budget"
+   },
+   "panic": {
+    "ipa": "/ˈpænɪk/",
+    "fr": "paniquer"
+   },
+   "calmly": {
+    "ipa": "/ˈkɑːmli/",
+    "fr": "calmement"
+   },
+   "chart": {
+    "ipa": "/tʃɑːt/",
+    "fr": "graphique"
+   },
+   "summed up": "a résumé (sum up)",
+   "key points": "points clés",
+   "handout": {
+    "ipa": "/ˈhændaʊt/",
+    "fr": "document distribué"
+   },
+   "manager": {
+    "ipa": "/ˈmænɪdʒə/",
+    "fr": "responsable, chef"
+   },
+   "Good job": "Bien joué, beau travail",
+   "sounded": "avait l'air, donnait l'impression",
+   "confident": {
+    "ipa": "/ˈkɒnfɪdənt/",
+    "fr": "sûr de soi"
+   },
+   "talk": "exposé, intervention",
+   "persuasive": {
+    "ipa": "/pəˈsweɪsɪv/",
+    "fr": "convaincant"
+   },
+   "smiled": "a souri",
+   "slow": "lent",
+   "Next time": "la prochaine fois",
+   "won't": {
+    "ipa": "/wəʊnt/",
+    "fr": "ne va pas (will not)"
+   },
+   "worry": {
+    "ipa": "/ˈwʌri/",
+    "fr": "s'inquiéter"
+   },
+   "so much": "autant, tellement",
+   "Let's": "allons-y, faisons (let us)",
+   "everyone": "tout le monde",
+   "note": "note, petit mot"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Que fait Tom pour se préparer ?",
+    "options": [
+     "Il écrit tout son texte par cœur",
+     "Il s'entraîne chez lui devant le miroir",
+     "Il demande à son manager de présenter"
+    ],
+    "answer": 1,
+    "explanation": "He decided to rehearse at home and practised in front of the mirror."
+   },
+   {
+    "type": "tf",
+    "q": "Tom panique quand un collègue l'interrompt.",
+    "answer": false,
+    "explanation": "Tom did not panic: il répond calmement."
+   },
+   {
+    "type": "short",
+    "q": "Comment Tom essaie-t-il d'impliquer le public ?",
+    "answer": "Il pose une question simple au public.",
+    "explanation": "He tried to engage the audience with a simple question."
+   },
+   {
+    "type": "mcq",
+    "q": "Que dit le manager à la fin ?",
+    "options": [
+     "Que Tom a parlé trop lentement",
+     "Que Tom avait l'air confiant et convaincant",
+     "Que Tom doit refaire la présentation"
+    ],
+    "answer": 1,
+    "explanation": "You sounded confident, and your talk was very persuasive."
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Les questions indirectes : Could you tell me where… ?",
+  "explanation_html": "<p>Pour être poli (réunion, téléphone, accueil), on commence souvent par une formule : <i>Could you tell me…</i>, <i>Do you know…</i>, <i>I wonder…</i>, <i>I'd like to know…</i>.</p><p><b>Après la formule, on revient à l'ordre d'une phrase normale : sujet + verbe, sans do / does / did.</b></p><ul><li>Where is the room? → Could you tell me where <b>the room is</b>? (pas « where is the room »)</li><li>What time does it start? → Do you know what time <b>it starts</b>?</li><li>Why did he leave? → I don't know why <b>he left</b>.</li></ul><p>Pour une question en oui/non, on ajoute <b>if</b> ou <b>whether</b> : <i>Do you know if she has sent the slides?</i></p><p>Attention : la formule d'ouverture est une vraie question (<i>Could you tell me…?</i>), donc le point d'interrogation reste. Avec <i>I wonder</i> ou <i>I don't know</i>, c'est une phrase normale, sans point d'interrogation.</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "Could you tell me where ______? (the meeting room / be)",
+    "answer": [
+     "the meeting room is",
+     "the meeting room's"
+    ],
+    "explanation": "Ordre sujet + verbe : where the meeting room is."
+   },
+   {
+    "type": "fill",
+    "q": "Do you know what time ______? (the presentation / start)",
+    "answer": [
+     "the presentation starts"
+    ],
+    "explanation": "Pas de does : the presentation starts."
+   },
+   {
+    "type": "fill",
+    "q": "Do you know if ______ the slides yet? (she / send)",
+    "answer": [
+     "she has sent",
+     "she's sent"
+    ],
+    "explanation": "if + sujet + verbe : she has sent."
+   },
+   {
+    "type": "mcq",
+    "q": "Quelle phrase est correcte ?",
+    "options": [
+     "Can you tell me how much does it cost?",
+     "Can you tell me how much it costs?",
+     "Can you tell me how much it cost?"
+    ],
+    "answer": 1,
+    "explanation": "Ordre normal et présent : how much it costs."
+   },
+   {
+    "type": "fill",
+    "q": "Could you tell me ______ the budget is ready? (oui/non)",
+    "answer": [
+     "if",
+     "whether"
+    ],
+    "explanation": "Question oui/non : if ou whether."
+   },
+   {
+    "type": "fill",
+    "q": "I don't know why ______. (he / leave, past simple)",
+    "answer": [
+     "he left"
+    ],
+    "explanation": "Pas de did : why he left."
+   }
+  ]
+ },
+ "production": {
+  "type": "translate",
+  "intro": "Traduis ces 4 phrases de réunion en anglais, puis compare avec le modèle. Lis ta réponse à voix haute en soignant /ɒ/ et /əʊ/.",
+  "items": [
+   {
+    "prompt": "Je vais commencer par présenter les résultats du trimestre.",
+    "model": "I'm going to start by presenting this quarter's results."
+   },
+   {
+    "prompt": "Peux-tu me dire à quelle heure commence la réunion ?",
+    "model": "Could you tell me what time the meeting starts?"
+   },
+   {
+    "prompt": "Pardon de t'interrompre, mais je voudrais ajouter un point.",
+    "model": "Sorry to interrupt, but I'd like to add something."
+   },
+   {
+    "prompt": "Pour résumer, nous avons trois priorités.",
+    "model": "To sum up, we have three priorities."
+   }
+  ]
+ }
+}
