@@ -1,0 +1,500 @@
+{
+ "date": "2026-12-30",
+ "title": "Candidater à un poste : annonce, références, contrat ; les diphtongues /eɪ/, /aɪ/ et /aʊ/",
+ "theme": "Recherche d'emploi : annonce, dossier de candidature, références et contrat",
+ "pronunciation_focus": "Les diphtongues /eɪ/ (day) vs /e/ (pen), /aɪ/ (my) et /aʊ/ (now)",
+ "review": {
+  "intro": "5 questions sur hier (voyelles /ɒ/ et /əʊ/, questions indirectes, vocabulaire de présentation) et 2 rappels de la séance du 23 décembre.",
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Dans quel mot entend-on la diphtongue /əʊ/ ?",
+    "options": [
+     "not",
+     "note",
+     "hot"
+    ],
+    "answer": 1,
+    "explanation": "note = /nəʊt/ (diphtongue), alors que not /nɒt/ et hot /hɒt/ ont la voyelle courte /ɒ/."
+   },
+   {
+    "type": "fill",
+    "q": "Could you tell me where ______? (the station / be)",
+    "answer": [
+     "the station is",
+     "the station's"
+    ],
+    "explanation": "Après la formule, ordre sujet + verbe : where the station is."
+   },
+   {
+    "type": "mcq",
+    "q": "« Could you elaborate on that point? » signifie…",
+    "options": [
+     "Peux-tu développer ce point ?",
+     "Peux-tu supprimer ce point ?",
+     "Peux-tu répéter ce point mot pour mot ?"
+    ],
+    "answer": 0,
+    "explanation": "elaborate on = donner plus de détails."
+   },
+   {
+    "type": "tf",
+    "q": "« Rehearse » veut dire s'entraîner avant une présentation.",
+    "answer": true,
+    "explanation": "We rehearsed the talk = nous avons répété (nous nous sommes entraînés) avant."
+   },
+   {
+    "type": "fill",
+    "q": "Do you know ______ she is coming to the meeting? (oui/non)",
+    "answer": [
+     "if",
+     "whether"
+    ],
+    "explanation": "Question oui/non indirecte : if ou whether."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 23 décembre) « Please hold, I'll put you through » signifie…",
+    "options": [
+     "Ne quittez pas, je vous passe la personne",
+     "Rappelez plus tard, je suis occupé",
+     "Laissez un message, je le transmets"
+    ],
+    "answer": 0,
+    "explanation": "put someone through = passer quelqu'un au téléphone."
+   },
+   {
+    "type": "fill",
+    "q": "(Rappel du 23 décembre) If I ______ more time, I would call him back.",
+    "answer": [
+     "had"
+    ],
+    "explanation": "Deuxième conditionnel : if + past simple, would + verbe."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "job advert",
+   "ipa": "/ˈdʒɒb ˌædvɜːt/",
+   "fr": "offre d'emploi (annonce)",
+   "example": "I found the job advert on a website last night.",
+   "level": "courant"
+  },
+  {
+   "word": "closing date",
+   "ipa": "/ˈkləʊzɪŋ ˌdeɪt/",
+   "fr": "date limite de candidature",
+   "example": "The closing date for applications is the fifth of January.",
+   "level": "courant"
+  },
+  {
+   "word": "application form",
+   "ipa": "/ˌæplɪˈkeɪʃn ˌfɔːm/",
+   "fr": "formulaire de candidature",
+   "example": "You can download the application form from our website.",
+   "level": "courant"
+  },
+  {
+   "word": "recruiter",
+   "ipa": "/rɪˈkruːtə/",
+   "fr": "recruteur",
+   "example": "A recruiter called me about a job in Wellington.",
+   "level": "courant"
+  },
+  {
+   "word": "referee",
+   "ipa": "/ˌrefəˈriː/",
+   "fr": "personne qui donne une référence (aussi : arbitre)",
+   "example": "My old manager agreed to be my referee.",
+   "level": "courant"
+  },
+  {
+   "word": "stand out",
+   "ipa": "/ˌstænd ˈaʊt/",
+   "fr": "se démarquer",
+   "example": "Your CV needs to stand out from the others.",
+   "level": "courant"
+  },
+  {
+   "word": "fall through",
+   "ipa": "/ˌfɔːl ˈθruː/",
+   "fr": "tomber à l'eau, échouer",
+   "example": "The deal fell through at the last minute.",
+   "level": "courant"
+  },
+  {
+   "word": "contract",
+   "ipa": "/ˈkɒntrækt/",
+   "fr": "contrat (verbe : /kənˈtrækt/)",
+   "example": "I signed a two-year contract yesterday.",
+   "level": "courant"
+  },
+  {
+   "word": "take-home pay",
+   "ipa": "/ˈteɪk həʊm ˌpeɪ/",
+   "fr": "salaire net (après impôts)",
+   "example": "My take-home pay is about three thousand dollars a month.",
+   "level": "courant"
+  },
+  {
+   "word": "be made redundant",
+   "ipa": "/bi ˌmeɪd rɪˈdʌndənt/",
+   "fr": "être licencié (pour raison économique)",
+   "example": "Fifty people were made redundant when the factory closed.",
+   "level": "courant"
+  },
+  {
+   "word": "promotion",
+   "ipa": "/prəˈməʊʃn/",
+   "fr": "promotion, avancement",
+   "example": "She got a promotion after only a year.",
+   "level": "courant"
+  },
+  {
+   "word": "employer",
+   "ipa": "/ɪmˈplɔɪə/",
+   "fr": "employeur",
+   "example": "My employer offers flexible working hours.",
+   "level": "courant"
+  },
+  {
+   "word": "a good fit",
+   "ipa": "/ə ˌɡʊd ˈfɪt/",
+   "fr": "bien adapté (au poste, à l'équipe)",
+   "example": "I think I would be a good fit for your team.",
+   "level": "courant"
+  },
+  {
+   "word": "track record",
+   "ipa": "/ˈtræk ˌrekɔːd/",
+   "fr": "antécédents, réalisations prouvées (US : /ˈrekərd/)",
+   "example": "She has a strong track record in sales.",
+   "level": "avancé"
+  },
+  {
+   "word": "transferable skills",
+   "ipa": "/trænsˈfɜːrəbl ˈskɪlz/",
+   "fr": "compétences transférables",
+   "example": "Teaching gave me useful transferable skills.",
+   "level": "avancé"
+  },
+  {
+   "word": "overqualified",
+   "ipa": "/ˌəʊvəˈkwɒlɪfaɪd/",
+   "fr": "surqualifié",
+   "example": "They said I was overqualified for the position.",
+   "level": "avancé"
+  },
+  {
+   "word": "prospects",
+   "ipa": "/ˈprɒspekts/",
+   "fr": "perspectives (d'évolution)",
+   "example": "The company offers good career prospects.",
+   "level": "avancé"
+  },
+  {
+   "word": "remuneration",
+   "ipa": "/rɪˌmjuːnəˈreɪʃn/",
+   "fr": "rémunération",
+   "example": "The remuneration package includes a car and insurance.",
+   "level": "avancé"
+  },
+  {
+   "word": "pursue",
+   "ipa": "/pəˈsjuː/",
+   "fr": "poursuivre (un but, une carrière) (US : /pərˈsuː/)",
+   "example": "He decided to pursue a career in engineering.",
+   "level": "avancé"
+  },
+  {
+   "word": "diligent",
+   "ipa": "/ˈdɪlɪdʒənt/",
+   "fr": "appliqué, consciencieux",
+   "example": "She is a diligent worker who always meets deadlines.",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Faux-amis : « referee » = la personne qui te recommande (et aussi l'arbitre) ; « reference » = la lettre ou l'avis. Et « contract » : nom /ˈkɒntrækt/, verbe (se contracter) /kənˈtrækt/.",
+ "pronunciation": {
+  "title": "Les diphtongues /eɪ/ (day), /aɪ/ (my) et /aʊ/ (now)",
+  "explanation_html": "<p>Une diphtongue est une voyelle qui <b>glisse</b> d'un son vers un autre dans la même syllabe. Le français a surtout des voyelles stables : beaucoup de francophones disent donc une voyelle pure, ou confondent <i>pen</i> et <i>pain</i>.</p><ul><li><b>/eɪ/ (day, wait, late)</b> : pars de /e/ (comme « é » ouvert) et glisse vers /ɪ/ en refermant légèrement la mâchoire. Dure plus longtemps que /e/.</li><li><b>/e/ (pen, wet, let)</b> : voyelle <b>courte</b> et stable, comme le « è » de <i>mer</i>, sans glissement.</li><li><b>/aɪ/ (my, time, right)</b> : pars d'un « a » bien ouvert (bouche ouverte, langue basse) et glisse vers /ɪ/. Pas de « aï » raide : le glissement est rapide.</li><li><b>/aʊ/ (now, out, about)</b> : pars du même « a » ouvert, puis arrondis les lèvres vers /ʊ/. Pas « nô » ni « nao ».</li></ul><p>Le début de la diphtongue est la partie forte ; la fin est plus légère et plus brève.</p><p><b>Variante américaine</b> : les sons sont presque identiques ; /eɪ/ est parfois plus tendu. L'accent néo-zélandais, lui, ferme souvent /e/ vers /i/ (« pen » proche de « pin ») : garde la version standard pour tes révisions.</p>",
+  "french_pitfall": "Prononcer /eɪ/ comme un « é » français pur (« day » = « dé »), ou /e/ comme /eɪ/ (« pen » = « pain »), et dire /aɪ/ en deux syllabes (« a-i ») au lieu d'un seul glissement.",
+  "pairs": [
+   {
+    "a": "pen",
+    "a_ipa": "/pen/",
+    "b": "pain",
+    "b_ipa": "/peɪn/"
+   },
+   {
+    "a": "wet",
+    "a_ipa": "/wet/",
+    "b": "wait",
+    "b_ipa": "/weɪt/"
+   },
+   {
+    "a": "let",
+    "a_ipa": "/let/",
+    "b": "late",
+    "b_ipa": "/leɪt/"
+   },
+   {
+    "a": "men",
+    "a_ipa": "/men/",
+    "b": "main",
+    "b_ipa": "/meɪn/"
+   },
+   {
+    "a": "sell",
+    "a_ipa": "/sel/",
+    "b": "sale",
+    "b_ipa": "/seɪl/"
+   },
+   {
+    "a": "west",
+    "a_ipa": "/west/",
+    "b": "waist",
+    "b_ipa": "/weɪst/"
+   }
+  ],
+  "words": [
+   {
+    "word": "application",
+    "ipa": "/ˌæplɪˈkeɪʃn/"
+   },
+   {
+    "word": "deadline",
+    "ipa": "/ˈdedlaɪn/"
+   },
+   {
+    "word": "time",
+    "ipa": "/taɪm/"
+   },
+   {
+    "word": "right",
+    "ipa": "/raɪt/"
+   },
+   {
+    "word": "about",
+    "ipa": "/əˈbaʊt/"
+   },
+   {
+    "word": "now",
+    "ipa": "/naʊ/"
+   },
+   {
+    "word": "salary",
+    "ipa": "/ˈsæləri/"
+   },
+   {
+    "word": "interview",
+    "ipa": "/ˈɪntəvjuː/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "I'll wait for the email on Friday.",
+    "note": "/eɪ/ dans wait, email, Friday ; /aɪ/ dans I'll et Friday."
+   },
+   {
+    "text": "The closing date is now, so I can't wait any longer.",
+    "note": "/aʊ/ dans now ; /eɪ/ dans date et wait ; /aɪ/ dans I."
+   },
+   {
+    "text": "My time is limited, but I might apply for a different role.",
+    "note": "/aɪ/ dans my, time, might, apply, I : un seul glissement par syllabe, sans « a-i » en deux temps."
+   },
+   {
+    "text": "They made a good offer, but I'll wait and see how the day goes.",
+    "note": "/eɪ/ dans they, made, wait, day ; /aɪ/ dans I'll ; /aʊ/ dans how."
+   }
+  ],
+  "tongue_twister": {
+   "text": "Hey Kate, don't be late, wait for me at eight, I might arrive around nine.",
+   "tip": "Alterne /eɪ/ (hey, Kate, late, wait, eight), /aɪ/ (I, might, nine) et /aʊ/ (around). Commence lentement."
+  },
+  "protocol_html": "<p>1) Lis les paires à voix haute : /e/ court et stable, /eɪ/ qui glisse. 2) Enregistre-toi avec ton téléphone sur les mots et les 4 phrases. 3) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (prononciation UK) et avec les boutons 🔊. 4) Vérifie que <i>pen</i> et <i>pain</i>, <i>let</i> et <i>late</i> sonnent vraiment différemment.</p>"
+ },
+ "reading": {
+  "title": "Maya applies for a job",
+  "text": "Maya saw a job advert for a marketing assistant and decided to apply. The closing date was Friday, so she had to be quick. She spent the day on her CV, and she asked her old manager to be her referee.\n\nThe application form was long, but she took her time. She wanted to stand out, so she wrote about her track record and her transferable skills. She also explained why she would be a good fit for the team.\n\nA week later, a recruiter phoned her. \"We liked your application,\" she said. \"Can you come for an interview on Wednesday?\" Maya said yes straight away. She felt nervous, but she was ready. \"Whatever happens,\" she thought, \"I did my best, and now I'll wait and see.\"",
+  "glossary": {
+   "job advert": "offre d'emploi",
+   "advert": "annonce",
+   "marketing": {
+    "ipa": "/ˈmɑːkɪtɪŋ/",
+    "fr": "marketing"
+   },
+   "assistant": {
+    "ipa": "/əˈsɪstənt/",
+    "fr": "assistant(e)"
+   },
+   "apply": {
+    "ipa": "/əˈplaɪ/",
+    "fr": "postuler"
+   },
+   "closing date": "date limite de candidature",
+   "quick": "rapide",
+   "CV": "curriculum vitae",
+   "referee": {
+    "ipa": "/ˌrefəˈriː/",
+    "fr": "personne qui donne une référence"
+   },
+   "application form": "formulaire de candidature",
+   "application": {
+    "ipa": "/ˌæplɪˈkeɪʃn/",
+    "fr": "candidature"
+   },
+   "took her time": "a pris son temps (take your time)",
+   "stand out": "se démarquer",
+   "track record": "antécédents, réalisations prouvées",
+   "transferable skills": "compétences transférables",
+   "skills": "compétences",
+   "explained": "a expliqué",
+   "a good fit": "bien adapté (au poste, à l'équipe)",
+   "recruiter": {
+    "ipa": "/rɪˈkruːtə/",
+    "fr": "recruteur"
+   },
+   "phoned": {
+    "ipa": "/fəʊnd/",
+    "fr": "a téléphoné"
+   },
+   "interview": {
+    "ipa": "/ˈɪntəvjuː/",
+    "fr": "entretien"
+   },
+   "Wednesday": {
+    "ipa": "/ˈwenzdeɪ/",
+    "fr": "mercredi"
+   },
+   "straight away": "tout de suite",
+   "nervous": {
+    "ipa": "/ˈnɜːvəs/",
+    "fr": "nerveux"
+   },
+   "Whatever happens": "quoi qu'il arrive",
+   "I did my best": "j'ai fait de mon mieux",
+   "wait and see": "attendre de voir ce qui se passe",
+   "ready": {
+    "ipa": "/ˈredi/",
+    "fr": "prêt(e)"
+   },
+   "Friday": {
+    "ipa": "/ˈfraɪdeɪ/",
+    "fr": "vendredi"
+   }
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Qui Maya choisit-elle comme référence ?",
+    "options": [
+     "Son ancien responsable",
+     "Une amie",
+     "Son futur employeur"
+    ],
+    "answer": 0,
+    "explanation": "She asked her old manager to be her referee."
+   },
+   {
+    "type": "tf",
+    "q": "Maya doit envoyer sa candidature avant vendredi.",
+    "answer": true,
+    "explanation": "The closing date was Friday."
+   },
+   {
+    "type": "short",
+    "q": "Que met-elle en avant dans son formulaire pour se démarquer ?",
+    "answer": "Ses réalisations (track record) et ses compétences transférables.",
+    "explanation": "She wrote about her track record and her transferable skills."
+   },
+   {
+    "type": "mcq",
+    "q": "Que propose la recruteuse une semaine plus tard ?",
+    "options": [
+     "Un contrat tout de suite",
+     "Un entretien mercredi",
+     "Un autre poste"
+    ],
+    "answer": 1,
+    "explanation": "Can you come for an interview on Wednesday?"
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Adjectif + préposition : interested in, good at, responsible for…",
+  "explanation_html": "<p>En anglais, beaucoup d'adjectifs sont suivis d'une <b>préposition fixe</b>, souvent différente du français. Il faut les apprendre ensemble.</p><ul><li><b>interested in</b> : I'm interested in this vacancy.</li><li><b>good / bad at</b> : She's good at solving problems.</li><li><b>responsible for</b> : He's responsible for the budget.</li><li><b>worried / nervous about</b> : I'm worried about the interview.</li><li><b>familiar with</b> : Are you familiar with this software?</li><li><b>similar to</b> / <b>different from</b> : Your CV is similar to mine.</li><li><b>proud of, afraid of, keen on</b></li></ul><p>Après la préposition, on met un <b>nom</b> ou un verbe en <b>-ing</b> (jamais l'infinitif) : <i>I'm interested in working abroad.</i> (pas « interested to work »)</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "I'm very interested ______ the marketing role.",
+    "answer": [
+     "in"
+    ],
+    "explanation": "interested in."
+   },
+   {
+    "type": "fill",
+    "q": "She is good ______ working under pressure.",
+    "answer": [
+     "at"
+    ],
+    "explanation": "good at + nom ou verbe en -ing."
+   },
+   {
+    "type": "fill",
+    "q": "He is responsible ______ the new project.",
+    "answer": [
+     "for"
+    ],
+    "explanation": "responsible for."
+   },
+   {
+    "type": "mcq",
+    "q": "Quelle phrase est correcte ?",
+    "options": [
+     "I'm worried for the interview.",
+     "I'm worried about the interview.",
+     "I'm worried of the interview."
+    ],
+    "answer": 1,
+    "explanation": "worried about."
+   },
+   {
+    "type": "fill",
+    "q": "Are you familiar ______ this software?",
+    "answer": [
+     "with"
+    ],
+    "explanation": "familiar with."
+   },
+   {
+    "type": "fill",
+    "q": "Complète : I'm keen ______ learning new skills.",
+    "answer": [
+     "on"
+    ],
+    "explanation": "keen on + nom ou verbe en -ing (aussi : keen to learn)."
+   }
+  ]
+ },
+ "production": {
+  "type": "speak",
+  "intro": "Enregistre-toi avec ton téléphone pendant environ 45 secondes. Tu es en entretien et on te dit : « Tell me about yourself and why you're interested in this job. »",
+  "seconds": 45,
+  "checklist": [
+   "Dis qui tu es et ce que tu fais (ou as fait) comme travail",
+   "Cite une compétence ou une réalisation (track record, transferable skills…)",
+   "Utilise au moins deux adjectifs + préposition (interested in, good at, responsible for…)",
+   "Soigne /eɪ/, /aɪ/ et /aʊ/ (day, my, now) sans « é » ou « ô » français"
+  ],
+  "items": [
+   {
+    "prompt": "Présente-toi et explique pourquoi ce poste t'intéresse.",
+    "model": "Hi, my name is Alex. I have five years of experience in customer service, and I have a strong track record of solving problems quickly. I'm good at working in a team, and I'm very interested in this role because it offers good career prospects. In my last job I was responsible for training new staff, so I think I'd be a good fit for your team. Now I'd like to pursue a career in this field, and I'm keen to learn more."
+   }
+  ]
+ }
+}
