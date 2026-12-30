@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-31",
+ "title": "En voyage : hôtel, location de voiture, itinéraire ; le son /l/",
+ "theme": "Voyages et vie quotidienne : hôtel, location de voiture et indications",
+ "pronunciation_focus": "Le /l/ anglais : « l » clair (light) et « l » sombre (full, milk), et l vs r",
+ "review": {
+  "intro": "5 questions sur hier (adjectif + préposition, diphtongues, vocabulaire de candidature) et 2 rappels de la séance du 24 décembre.",
+  "questions": [
+   {
+    "type": "fill",
+    "q": "She is responsible ______ the budget.",
+    "answer": [
+     "for"
+    ],
+    "explanation": "responsible for."
+   },
+   {
+    "type": "mcq",
+    "q": "Dans quel mot entend-on la diphtongue /eɪ/ ?",
+    "options": [
+     "pen",
+     "pain",
+     "men"
+    ],
+    "answer": 1,
+    "explanation": "pain = /peɪn/ (diphtongue) ; pen /pen/ et men /men/ ont la voyelle courte /e/."
+   },
+   {
+    "type": "mcq",
+    "q": "« Your CV needs to stand out » signifie…",
+    "options": [
+     "Ton CV doit se démarquer",
+     "Ton CV doit être plus court",
+     "Ton CV doit rester en dehors du dossier"
+    ],
+    "answer": 0,
+    "explanation": "stand out = se démarquer, ressortir."
+   },
+   {
+    "type": "tf",
+    "q": "Un « referee » est la lettre de recommandation elle-même.",
+    "answer": false,
+    "explanation": "referee = la personne qui te recommande ; la lettre ou l'avis = reference."
+   },
+   {
+    "type": "fill",
+    "q": "I'm a bit afraid ______ flying.",
+    "answer": [
+     "of"
+    ],
+    "explanation": "afraid of + nom ou verbe en -ing."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 24 décembre) « Fingers crossed! » signifie…",
+    "options": [
+     "Je croise les doigts, j'espère que ça va marcher",
+     "Attention, doigts coincés",
+     "Ne touche à rien"
+    ],
+    "answer": 0,
+    "explanation": "Fingers crossed = on croise les doigts pour la chance."
+   },
+   {
+    "type": "fill",
+    "q": "(Rappel du 24 décembre) On Sunday I'd love to ______ in and not set an alarm.",
+    "answer": [
+     "sleep"
+    ],
+    "explanation": "sleep in = faire la grasse matinée."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "double room",
+   "ipa": "/ˌdʌbl ˈruːm/",
+   "fr": "chambre double",
+   "example": "We booked a double room for two nights.",
+   "level": "courant"
+  },
+  {
+   "word": "car hire",
+   "ipa": "/ˈkɑː ˌhaɪə/",
+   "fr": "location de voiture (US : car rental)",
+   "example": "Car hire is cheaper if you book online.",
+   "level": "courant"
+  },
+  {
+   "word": "petrol",
+   "ipa": "/ˈpetrəl/",
+   "fr": "essence (US : gas)",
+   "example": "We need to stop and buy some petrol.",
+   "level": "courant"
+  },
+  {
+   "word": "get lost",
+   "ipa": "/ˌɡet ˈlɒst/",
+   "fr": "se perdre",
+   "example": "We got lost because the signs were unclear.",
+   "level": "courant"
+  },
+  {
+   "word": "roundabout",
+   "ipa": "/ˈraʊndəbaʊt/",
+   "fr": "rond-point",
+   "example": "Take the second exit at the roundabout.",
+   "level": "courant"
+  },
+  {
+   "word": "speed limit",
+   "ipa": "/ˈspiːd ˌlɪmɪt/",
+   "fr": "limitation de vitesse",
+   "example": "The speed limit here is fifty kilometres an hour.",
+   "level": "courant"
+  },
+  {
+   "word": "pull over",
+   "ipa": "/ˌpʊl ˈəʊvə/",
+   "fr": "se garer sur le côté",
+   "example": "Can you pull over? I need to check the map.",
+   "level": "courant"
+  },
+  {
+   "word": "fill up",
+   "ipa": "/ˌfɪl ˈʌp/",
+   "fr": "faire le plein",
+   "example": "Let's fill up before we leave the city.",
+   "level": "courant"
+  },
+  {
+   "word": "directions",
+   "ipa": "/dəˈrekʃnz/",
+   "fr": "itinéraire, indications (aussi /daɪˈrekʃnz/)",
+   "example": "Could you give me directions to the station?",
+   "level": "courant"
+  },
+  {
+   "word": "sat nav",
+   "ipa": "/ˈsæt ˌnæv/",
+   "fr": "GPS",
+   "example": "The sat nav says we arrive at four o'clock.",
+   "level": "courant"
+  },
+  {
+   "word": "check out",
+   "ipa": "/ˌtʃek ˈaʊt/",
+   "fr": "quitter l'hôtel (rendre la chambre)",
+   "example": "You have to check out before eleven.",
+   "level": "courant"
+  },
+  {
+   "word": "sightseeing",
+   "ipa": "/ˈsaɪtsiːɪŋ/",
+   "fr": "visite touristique",
+   "example": "We went sightseeing in the afternoon.",
+   "level": "courant"
+  },
+  {
+   "word": "on the way",
+   "ipa": "/ɒn ðə ˈweɪ/",
+   "fr": "en chemin",
+   "example": "I'll buy some milk on the way home.",
+   "level": "courant"
+  },
+  {
+   "word": "detour",
+   "ipa": "/ˈdiːtʊə/",
+   "fr": "détour, déviation (US : /ˈdiːtʊr/)",
+   "example": "We took a detour because the bridge was closed.",
+   "level": "avancé"
+  },
+  {
+   "word": "amenities",
+   "ipa": "/əˈmiːnətiz/",
+   "fr": "équipements, services (US : /əˈmenətiz/)",
+   "example": "The hotel has great amenities, including a pool and a gym.",
+   "level": "avancé"
+  },
+  {
+   "word": "surcharge",
+   "ipa": "/ˈsɜːtʃɑːdʒ/",
+   "fr": "supplément",
+   "example": "There is a surcharge for late check-out.",
+   "level": "avancé"
+  },
+  {
+   "word": "excursion",
+   "ipa": "/ɪkˈskɜːʃn/",
+   "fr": "excursion, sortie",
+   "example": "We booked an excursion to the glacier.",
+   "level": "avancé"
+  },
+  {
+   "word": "scenic",
+   "ipa": "/ˈsiːnɪk/",
+   "fr": "pittoresque, panoramique",
+   "example": "Let's take the scenic route along the coast.",
+   "level": "avancé"
+  },
+  {
+   "word": "unforeseen",
+   "ipa": "/ˌʌnfɔːˈsiːn/",
+   "fr": "imprévu",
+   "example": "Due to unforeseen circumstances, the flight was cancelled.",
+   "level": "avancé"
+  },
+  {
+   "word": "off-peak",
+   "ipa": "/ˌɒf ˈpiːk/",
+   "fr": "en période creuse, en heures creuses",
+   "example": "Hotels are much cheaper in the off-peak season.",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Attention : « directions » (au pluriel) = indications pour aller quelque part ; « direction » au singulier = le sens. Et « petrol » en anglais britannique ou néo-zélandais, « gas » en américain.",
+ "pronunciation": {
+  "title": "Le son /l/ : « l » clair et « l » sombre",
+  "explanation_html": "<p>Le « l » français est toujours <b>clair</b> et placé avec la <b>pointe de la langue contre les dents du haut</b>. En anglais, la pointe de la langue touche plutôt la <b>crête derrière les dents</b> (les alvéoles), un peu plus haut.</p><ul><li><b>/l/ clair</b> (devant une voyelle : <i>light, let, hello</i>) : proche du « l » français, mais langue bien posée sur les alvéoles.</li><li><b>/l/ sombre</b> (après une voyelle ou en fin de mot : <i>full, milk, hotel, feel</i>) : pointe de langue sur les alvéoles <b>et le fond de la langue qui recule</b> vers la gorge, comme un petit « ou » en arrière. Il ne faut surtout pas ajouter de « e » (pas « feule »).</li><li><b>/l/ ≠ /r/</b> : pour <i>light</i> la langue touche, pour <i>right</i> elle ne touche rien et recule (voir la séance du 17 décembre).</li></ul><p>Garde la langue en place sur le dernier /l/ : <i>hotel, little, people</i> se terminent sur la langue, pas sur une voyelle.</p>",
+  "french_pitfall": "Dire « l » français contre les dents partout, ajouter un « e » final (feel = « fîle »), et confondre /l/ et /r/ (light / right, glass / grass).",
+  "pairs": [
+   {
+    "a": "light",
+    "a_ipa": "/laɪt/",
+    "b": "right",
+    "b_ipa": "/raɪt/"
+   },
+   {
+    "a": "load",
+    "a_ipa": "/ləʊd/",
+    "b": "road",
+    "b_ipa": "/rəʊd/"
+   },
+   {
+    "a": "lock",
+    "a_ipa": "/lɒk/",
+    "b": "rock",
+    "b_ipa": "/rɒk/"
+   },
+   {
+    "a": "long",
+    "a_ipa": "/lɒŋ/",
+    "b": "wrong",
+    "b_ipa": "/rɒŋ/"
+   },
+   {
+    "a": "glass",
+    "a_ipa": "/ɡlɑːs/",
+    "b": "grass",
+    "b_ipa": "/ɡrɑːs/"
+   },
+   {
+    "a": "collect",
+    "a_ipa": "/kəˈlekt/",
+    "b": "correct",
+    "b_ipa": "/kəˈrekt/"
+   }
+  ],
+  "words": [
+   {
+    "word": "hotel",
+    "ipa": "/həʊˈtel/"
+   },
+   {
+    "word": "milk",
+    "ipa": "/mɪlk/"
+   },
+   {
+    "word": "little",
+    "ipa": "/ˈlɪtl/"
+   },
+   {
+    "word": "people",
+    "ipa": "/ˈpiːpl/"
+   },
+   {
+    "word": "feel",
+    "ipa": "/fiːl/"
+   },
+   {
+    "word": "well",
+    "ipa": "/wel/"
+   },
+   {
+    "word": "lovely",
+    "ipa": "/ˈlʌvli/"
+   },
+   {
+    "word": "Wellington",
+    "ipa": "/ˈwelɪŋtən/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Turn left at the lights, and the hotel is on the left.",
+    "note": "/l/ clair dans left, lights ; /l/ sombre dans hotel (fin sur la langue)."
+   },
+   {
+    "text": "I'll collect the little red car late this evening.",
+    "note": "Alterne /l/ et /r/ : langue qui touche pour l, qui ne touche pas pour r."
+   },
+   {
+    "text": "A glass of cold milk and a plate of salad, please.",
+    "note": "/l/ sombre dans cold, milk, plate, salad : pas de « e » à la fin."
+   },
+   {
+    "text": "Lucy will tell people the whole hotel is full.",
+    "note": "Quatre /l/ sombres (will, tell, whole, full) : garde la pointe de la langue en haut à la fin."
+   }
+  ],
+  "tongue_twister": {
+   "text": "Red lorry, yellow lorry.",
+   "tip": "Classique pour /r/ et /l/. Répète-le 5 fois, d'abord lentement. Le « l » de yellow et lorry touche, le « r » non."
+  },
+  "protocol_html": "<p>1) Pose la pointe de ta langue derrière tes dents du haut et dis <i>full, feel, milk</i> en laissant la langue en place à la fin. 2) Lis les paires <i>light / right</i> à voix haute. 3) Enregistre-toi avec ton téléphone sur les mots et les 4 phrases. 4) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (prononciation UK) et avec les boutons 🔊 : entends-tu la différence entre ton « l » et le leur ?</p>"
+ },
+ "reading": {
+  "title": "A little trip by the lake",
+  "text": "Leo and his wife Lucy booked a double room in a small hotel by a lake. On the first morning, they collected their hire car and decided to drive along the coast.\n\n\"Let's fill up with petrol before we leave,\" said Lucy. At the roundabout, Leo took the wrong exit, and soon they were lost. The sat nav was not working, so they pulled over and asked a local woman for directions. She smiled and said, \"Turn left at the lights, then keep going straight.\" There was a detour because of roadworks, but the scenic road was beautiful, with green hills and a long blue lake.\n\nThey arrived a little late for lunch, but they were not worried. \"Sometimes the best moments are unexpected,\" said Leo. Later they went sightseeing, and the next day they checked out and took the long way home.",
+  "glossary": {
+   "booked": "a réservé",
+   "double room": "chambre double",
+   "hotel": {
+    "ipa": "/həʊˈtel/",
+    "fr": "hôtel"
+   },
+   "lake": "lac",
+   "collected": "ont récupéré",
+   "hire car": "voiture de location",
+   "decided": "ont décidé",
+   "coast": {
+    "ipa": "/kəʊst/",
+    "fr": "côte, littoral"
+   },
+   "along": "le long de",
+   "fill up": "faire le plein",
+   "petrol": {
+    "ipa": "/ˈpetrəl/",
+    "fr": "essence"
+   },
+   "leave": "partir",
+   "roundabout": {
+    "ipa": "/ˈraʊndəbaʊt/",
+    "fr": "rond-point"
+   },
+   "wrong": {
+    "ipa": "/rɒŋ/",
+    "fr": "mauvais, faux"
+   },
+   "exit": {
+    "ipa": "/ˈeksɪt/",
+    "fr": "sortie"
+   },
+   "lost": "perdus",
+   "sat nav": "GPS",
+   "working": "qui fonctionne",
+   "pulled over": "se sont garés sur le côté",
+   "local": {
+    "ipa": "/ˈləʊkl/",
+    "fr": "du coin, local"
+   },
+   "directions": {
+    "ipa": "/dəˈrekʃnz/",
+    "fr": "indications, itinéraire"
+   },
+   "smiled": {
+    "ipa": "/smaɪld/",
+    "fr": "a souri"
+   },
+   "lights": "feux (de circulation)",
+   "straight": {
+    "ipa": "/streɪt/",
+    "fr": "tout droit"
+   },
+   "detour": {
+    "ipa": "/ˈdiːtʊə/",
+    "fr": "détour, déviation"
+   },
+   "roadworks": "travaux routiers",
+   "scenic": {
+    "ipa": "/ˈsiːnɪk/",
+    "fr": "pittoresque, panoramique"
+   },
+   "hills": "collines",
+   "green": "vert",
+   "arrived": "sont arrivés",
+   "late": "en retard",
+   "worried": {
+    "ipa": "/ˈwʌrid/",
+    "fr": "inquiets"
+   },
+   "Sometimes": "parfois",
+   "moments": "moments",
+   "unexpected": "inattendus",
+   "sightseeing": {
+    "ipa": "/ˈsaɪtsiːɪŋ/",
+    "fr": "visite touristique"
+   },
+   "checked out": "ont quitté l'hôtel (rendu la chambre)",
+   "took the long way home": "sont rentrés en prenant le chemin le plus long",
+   "wife": "épouse",
+   "lunch": "déjeuner",
+   "Let's": "allons (proposition : let us)",
+   "soon": "bientôt, vite"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Où Leo et Lucy ont-ils réservé une chambre ?",
+    "options": [
+     "Dans un grand hôtel en ville",
+     "Dans un petit hôtel près d'un lac",
+     "Dans une maison de location"
+    ],
+    "answer": 1,
+    "explanation": "They booked a double room in a small hotel by a lake."
+   },
+   {
+    "type": "tf",
+    "q": "Leo a pris la bonne sortie au rond-point.",
+    "answer": false,
+    "explanation": "Leo took the wrong exit."
+   },
+   {
+    "type": "short",
+    "q": "Pourquoi demandent-ils leur chemin à une habitante ?",
+    "answer": "Le GPS (sat nav) ne fonctionnait pas et ils étaient perdus.",
+    "explanation": "The sat nav was not working, so they pulled over and asked a local woman for directions."
+   },
+   {
+    "type": "mcq",
+    "q": "Comment trouvent-ils la route après la déviation ?",
+    "options": [
+     "Magnifique, avec des collines vertes et un lac",
+     "Trop longue et ennuyeuse",
+     "Fermée à cause des travaux"
+    ],
+    "answer": 0,
+    "explanation": "The scenic road was beautiful, with green hills and a long blue lake."
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Prépositions de lieu et de mouvement : at, in, to, into, across, through, along",
+  "explanation_html": "<p>Pour donner un itinéraire ou décrire un trajet, ces prépositions sont indispensables. Elles ne se traduisent pas toujours mot à mot.</p><ul><li><b>at</b> : un point précis (<i>at the lights, at the station, at the airport</i>)</li><li><b>in</b> : à l'intérieur d'un espace ou d'une ville (<i>in the hotel, in Auckland</i>)</li><li><b>to</b> : direction (<i>go to the bank</i>) ; <b>into</b> : entrer dans (<i>walk into the room</i>)</li><li><b>along</b> : le long de (<i>along the river</i>) ; <b>across</b> : de l'autre côté, en traversant (<i>across the road</i>) ; <b>through</b> : à travers (<i>through the tunnel</i>)</li><li><b>on</b> : sur une surface ou une rue (<i>on the left, on Main Street</i>)</li></ul><p>Piège : on <b>arrive at</b> un lieu précis (<i>at the airport</i>) mais <b>arrive in</b> une ville ou un pays (<i>in Wellington</i>).</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "Turn left ______ the traffic lights.",
+    "answer": [
+     "at"
+    ],
+    "explanation": "at the lights : un point précis."
+   },
+   {
+    "type": "fill",
+    "q": "We drove ______ the tunnel under the river.",
+    "answer": [
+     "through"
+    ],
+    "explanation": "through = à travers un espace fermé."
+   },
+   {
+    "type": "mcq",
+    "q": "We walked ______ the river for an hour.",
+    "options": [
+     "along",
+     "across",
+     "into"
+    ],
+    "answer": 0,
+    "explanation": "along = le long de."
+   },
+   {
+    "type": "fill",
+    "q": "She walked ______ the hotel and went to reception.",
+    "answer": [
+     "into"
+    ],
+    "explanation": "walk into = entrer dans."
+   },
+   {
+    "type": "mcq",
+    "q": "The post office is ______ the road from the bank.",
+    "options": [
+     "across",
+     "through",
+     "along"
+    ],
+    "answer": 0,
+    "explanation": "across the road from = en face, de l'autre côté de la rue."
+   },
+   {
+    "type": "fill",
+    "q": "We arrived ______ the airport at six.",
+    "answer": [
+     "at"
+    ],
+    "explanation": "arrive at + lieu précis ; arrive in + ville ou pays."
+   }
+  ]
+ },
+ "production": {
+  "type": "write",
+  "intro": "Écris un court e-mail de 3 à 5 phrases à une société de location de voitures. Tu as réservé une voiture, mais ton vol arrive avec trois heures de retard. Tu demandes si la voiture sera encore disponible, et si le prix change.",
+  "checklist": [
+   "Dis que tu as réservé une voiture et donne une date",
+   "Explique que ton vol est en retard (flight, delayed, arrive)",
+   "Demande si la voiture sera encore disponible, et s'il y a un supplément (surcharge)",
+   "Termine poliment (Could you…? / I look forward to…)",
+   "Utilise au moins une préposition de lieu (at the airport, in Auckland)"
+  ],
+  "items": [
+   {
+    "prompt": "E-mail à une société de location de voitures : vol en retard, voiture réservée.",
+    "model": "Hello, I booked a car for Friday 8 January under the name Martin. My flight to Auckland is delayed, so I will arrive at the airport about three hours late, at around 9 p.m. Could you tell me whether the car will still be available? Also, is there a surcharge for a late pick-up? I look forward to hearing from you. Kind regards, Martin."
+   }
+  ]
+ }
+}
