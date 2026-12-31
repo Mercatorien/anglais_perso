@@ -1,0 +1,528 @@
+{
+ "date": "2027-01-01",
+ "title": "Bonnes résolutions et expressions courantes ; la voyelle /ɑː/",
+ "theme": "Expressions idiomatiques courantes (4) : nouvelle année, résolutions et motivation",
+ "pronunciation_focus": "La voyelle /ɑː/ (car, start) face à /æ/ et /ʌ/",
+ "review": {
+  "intro": "5 questions sur hier (prépositions de lieu, /l/, vocabulaire de voyage) et 2 rappels de la séance du 25 décembre.",
+  "questions": [
+   {
+    "type": "fill",
+    "q": "We arrived ______ Wellington at noon.",
+    "answer": [
+     "in"
+    ],
+    "explanation": "arrive in + ville ou pays ; arrive at + lieu précis (at the airport)."
+   },
+   {
+    "type": "mcq",
+    "q": "Dans quel mot le « l » est-il « sombre » (avec le fond de la langue qui recule) ?",
+    "options": [
+     "light",
+     "milk",
+     "lovely"
+    ],
+    "answer": 1,
+    "explanation": "Après une voyelle, le /l/ est sombre : milk /mɪlk/. Dans light et lovely, le /l/ est devant une voyelle : clair."
+   },
+   {
+    "type": "mcq",
+    "q": "« Can you pull over? » signifie…",
+    "options": [
+     "Peux-tu te garer sur le côté ?",
+     "Peux-tu doubler cette voiture ?",
+     "Peux-tu faire demi-tour ?"
+    ],
+    "answer": 0,
+    "explanation": "pull over = se garer sur le côté de la route."
+   },
+   {
+    "type": "tf",
+    "q": "« Petrol » est le mot américain pour « essence ».",
+    "answer": false,
+    "explanation": "Petrol = britannique et néo-zélandais ; les Américains disent gas."
+   },
+   {
+    "type": "fill",
+    "q": "The road goes ______ a long tunnel under the mountain.",
+    "answer": [
+     "through"
+    ],
+    "explanation": "through = à travers un espace fermé."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 25 décembre) « It takes a few weeks to learn the ropes » signifie…",
+    "options": [
+     "Il faut quelques semaines pour apprendre les ficelles du métier",
+     "Il faut quelques semaines pour faire un nœud",
+     "Il faut quelques semaines pour trouver une corde"
+    ],
+    "answer": 0,
+    "explanation": "learn the ropes = apprendre comment les choses fonctionnent dans un nouveau travail."
+   },
+   {
+    "type": "fill",
+    "q": "(Rappel du 25 décembre) It takes time to ______ in at a new workplace.",
+    "answer": [
+     "settle"
+    ],
+    "explanation": "settle in = s'installer, s'habituer."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "turn over a new leaf",
+   "ipa": "/ˌtɜːn əʊvər ə ˌnjuː ˈliːf/",
+   "fr": "repartir sur de bonnes bases",
+   "example": "After the argument, he decided to turn over a new leaf.",
+   "level": "courant"
+  },
+  {
+   "word": "stick to",
+   "ipa": "/ˈstɪk tə/",
+   "fr": "s'en tenir à, respecter",
+   "example": "It's hard to stick to a diet at Christmas.",
+   "level": "courant"
+  },
+  {
+   "word": "give up",
+   "ipa": "/ˌɡɪv ˈʌp/",
+   "fr": "abandonner, arrêter",
+   "example": "I gave up coffee last month.",
+   "level": "courant"
+  },
+  {
+   "word": "take up",
+   "ipa": "/ˌteɪk ˈʌp/",
+   "fr": "se mettre à (une activité)",
+   "example": "She took up swimming after the holidays.",
+   "level": "courant"
+  },
+  {
+   "word": "cut back on",
+   "ipa": "/ˌkʌt ˈbæk ɒn/",
+   "fr": "réduire (sa consommation de)",
+   "example": "We need to cut back on spending this year.",
+   "level": "courant"
+  },
+  {
+   "word": "keep going",
+   "ipa": "/ˌkiːp ˈɡəʊɪŋ/",
+   "fr": "continuer, tenir bon",
+   "example": "It's tough, but keep going, you're nearly there.",
+   "level": "courant"
+  },
+  {
+   "word": "fresh start",
+   "ipa": "/ˌfreʃ ˈstɑːt/",
+   "fr": "nouveau départ",
+   "example": "Moving to a new city gave her a fresh start.",
+   "level": "courant"
+  },
+  {
+   "word": "once in a while",
+   "ipa": "/ˌwʌns ɪn ə ˈwaɪl/",
+   "fr": "de temps en temps",
+   "example": "We eat out once in a while, but not often.",
+   "level": "courant"
+  },
+  {
+   "word": "for good",
+   "ipa": "/fə ˈɡʊd/",
+   "fr": "pour de bon, définitivement",
+   "example": "He has left the company for good.",
+   "level": "courant"
+  },
+  {
+   "word": "from scratch",
+   "ipa": "/frəm ˈskrætʃ/",
+   "fr": "de zéro, en partant de rien",
+   "example": "She built her business from scratch.",
+   "level": "courant"
+  },
+  {
+   "word": "make an effort",
+   "ipa": "/ˌmeɪk ən ˈefət/",
+   "fr": "faire un effort",
+   "example": "Please make an effort to arrive on time.",
+   "level": "courant"
+  },
+  {
+   "word": "out of shape",
+   "ipa": "/ˌaʊt əv ˈʃeɪp/",
+   "fr": "pas en forme physique",
+   "example": "I'm really out of shape after the winter.",
+   "level": "courant"
+  },
+  {
+   "word": "make the most of",
+   "ipa": "/ˌmeɪk ðə ˈməʊst əv/",
+   "fr": "tirer le meilleur parti de",
+   "example": "Let's make the most of the sunny weather.",
+   "level": "courant"
+  },
+  {
+   "word": "momentum",
+   "ipa": "/məˈmentəm/",
+   "fr": "élan, dynamique",
+   "example": "The team lost momentum after the first month.",
+   "level": "avancé"
+  },
+  {
+   "word": "procrastinate",
+   "ipa": "/prəʊˈkræstɪneɪt/",
+   "fr": "remettre à plus tard, procrastiner",
+   "example": "I always procrastinate when I have to write reports.",
+   "level": "avancé"
+  },
+  {
+   "word": "discipline",
+   "ipa": "/ˈdɪsəplɪn/",
+   "fr": "discipline, rigueur",
+   "example": "Learning a language takes discipline.",
+   "level": "avancé"
+  },
+  {
+   "word": "mindset",
+   "ipa": "/ˈmaɪndset/",
+   "fr": "état d'esprit",
+   "example": "A positive mindset helps in a job interview.",
+   "level": "avancé"
+  },
+  {
+   "word": "overhaul",
+   "ipa": "/ˈəʊvəhɔːl/",
+   "fr": "refonte, révision complète (aussi verbe : /ˌəʊvəˈhɔːl/)",
+   "example": "The company needs a complete overhaul of its website.",
+   "level": "avancé"
+  },
+  {
+   "word": "complacent",
+   "ipa": "/kəmˈpleɪsnt/",
+   "fr": "trop sûr de soi, qui se repose sur ses lauriers",
+   "example": "We can't afford to become complacent about safety.",
+   "level": "avancé"
+  },
+  {
+   "word": "perseverance",
+   "ipa": "/ˌpɜːsəˈvɪərəns/",
+   "fr": "persévérance",
+   "example": "With perseverance, you will reach your goal.",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Attention : « resolution » (bonne résolution) ressemble au français, mais « to make a New Year's resolution » = prendre une bonne résolution. Et « to give up » + verbe se construit avec -ing : give up smoking.",
+ "pronunciation": {
+  "title": "La voyelle /ɑː/ (car, start) face à /æ/ (cat) et /ʌ/ (cut)",
+  "explanation_html": "<p>/ɑː/ est une voyelle <b>longue</b> : bouche bien <b>ouverte</b>, mâchoire basse, langue <b>à plat et en arrière</b>, lèvres non arrondies. Pense au « â » de <i>pâte</i> ou <i>bâton</i>, mais tenu plus longtemps (le symbole ː = voyelle longue).</p><ul><li><b>/ɑː/</b> : <i>car, start, park</i>. Bouche grande ouverte, son long.</li><li><b>/æ/</b> : <i>cat, hat</i>. Plus avant, bouche étirée, son court.</li><li><b>/ʌ/</b> : <i>cut, bus</i>. Court, bouche moins ouverte.</li></ul><p>En anglais britannique et néo-zélandais, le <b>r</b> après /ɑː/ ne se prononce pas : <i>car</i> = /kɑː/, <i>start</i> = /stɑːt/. On entend aussi /ɑː/ dans <i>laugh, can't, answer, dance, bath</i> en anglais britannique ; l'anglais américain dit /æ/ dans <i>bath, dance, can't</i> et prononce le r de <i>car</i> et <i>start</i>.</p>",
+  "french_pitfall": "Dire un « a » français court (car = « kar ») en prononçant le r, et confondre cart /kɑːt/, cat /kæt/ et cut /kʌt/. Allonge le son et ne roule pas de r.",
+  "pairs": [
+   {
+    "a": "cart",
+    "a_ipa": "/kɑːt/",
+    "b": "cat",
+    "b_ipa": "/kæt/"
+   },
+   {
+    "a": "heart",
+    "a_ipa": "/hɑːt/",
+    "b": "hat",
+    "b_ipa": "/hæt/"
+   },
+   {
+    "a": "park",
+    "a_ipa": "/pɑːk/",
+    "b": "pack",
+    "b_ipa": "/pæk/"
+   },
+   {
+    "a": "bark",
+    "a_ipa": "/bɑːk/",
+    "b": "back",
+    "b_ipa": "/bæk/"
+   },
+   {
+    "a": "hard",
+    "a_ipa": "/hɑːd/",
+    "b": "had",
+    "b_ipa": "/hæd/"
+   },
+   {
+    "a": "march",
+    "a_ipa": "/mɑːtʃ/",
+    "b": "match",
+    "b_ipa": "/mætʃ/"
+   }
+  ],
+  "words": [
+   {
+    "word": "car",
+    "ipa": "/kɑː/"
+   },
+   {
+    "word": "start",
+    "ipa": "/stɑːt/"
+   },
+   {
+    "word": "party",
+    "ipa": "/ˈpɑːti/"
+   },
+   {
+    "word": "large",
+    "ipa": "/lɑːdʒ/"
+   },
+   {
+    "word": "smart",
+    "ipa": "/smɑːt/"
+   },
+   {
+    "word": "answer",
+    "ipa": "/ˈɑːnsə/"
+   },
+   {
+    "word": "laugh",
+    "ipa": "/lɑːf/"
+   },
+   {
+    "word": "garden",
+    "ipa": "/ˈɡɑːdn/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Let's start the New Year with a party in the garden.",
+    "note": "/ɑː/ dans start, party, garden : long, bouche ouverte, pas de r."
+   },
+   {
+    "text": "It's hard to start a new habit, but I can't give up now.",
+    "note": "hard, start, can't : /ɑː/ (can't = /kɑːnt/ en anglais britannique)."
+   },
+   {
+    "text": "Mark's party starts after dark, so let's park the car and have a laugh.",
+    "note": "Beaucoup de /ɑː/ : after /ˈɑːftə/, laugh /lɑːf/ en anglais britannique."
+   },
+   {
+    "text": "It's a smart plan to start the day with a large glass of water.",
+    "note": "smart, start, large, glass : /ɑː/ (glass = /ɡlɑːs/) ; plan garde /æ/ court."
+   }
+  ],
+  "tongue_twister": {
+   "text": "Martha parked her large car far from the dark park.",
+   "tip": "Garde chaque /ɑː/ long et ne prononce aucun r après la voyelle (parked : /pɑːkt/)."
+  },
+  "protocol_html": "<p>1) Ouvre grand la bouche et dis <i>car, start, park</i> en tenant la voyelle. 2) Lis les 6 paires à voix haute : la première est longue, la deuxième courte. 3) Enregistre-toi avec ton téléphone sur les mots et les 4 phrases. 4) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (UK) et avec les boutons 🔊 : ton /ɑː/ est-il assez long, sans r ?</p>"
+ },
+ "reading": {
+  "title": "A fresh start",
+  "text": "Last year, Mark decided to turn over a new leaf. On New Year's Day, he wrote a list of goals: cut back on sugar, take up running and stop procrastinating. He was out of shape, so the first weeks were hard, and twice he nearly gave up. But he stuck to his plan, and a smart friend, Martha, started running with him on Saturday afternoons.\n\n\"Discipline is useful,\" she said, \"but a positive mindset gives you momentum. Make the most of small victories, and keep going.\"\n\nBy March, Mark could run to the park and back without stopping. He still eats chocolate once in a while, but he has changed his habits for good. This year, he is not starting from scratch. He is simply making an effort to continue, and he is careful not to become complacent.",
+  "glossary": {
+   "turn over a new leaf": "repartir sur de bonnes bases",
+   "New Year's Day": "le jour de l'An",
+   "goals": "objectifs",
+   "cut back on": "réduire (sa consommation de)",
+   "sugar": {
+    "ipa": "/ˈʃʊɡə/",
+    "fr": "sucre"
+   },
+   "take up": "se mettre à (une activité)",
+   "running": "la course à pied",
+   "procrastinating": {
+    "ipa": "/prəʊˈkræstɪneɪtɪŋ/",
+    "fr": "remettre à plus tard, procrastiner"
+   },
+   "out of shape": "pas en forme physique",
+   "nearly": "presque",
+   "gave up": "a abandonné",
+   "stuck to": "a respecté, s'est tenu à",
+   "plan": "plan, programme",
+   "smart": "intelligent, futé",
+   "started": "a commencé",
+   "afternoons": {
+    "ipa": "/ˌɑːftəˈnuːnz/",
+    "fr": "après-midis"
+   },
+   "Discipline": {
+    "ipa": "/ˈdɪsəplɪn/",
+    "fr": "discipline, rigueur"
+   },
+   "useful": {
+    "ipa": "/ˈjuːsfl/",
+    "fr": "utile"
+   },
+   "positive": "positif",
+   "mindset": {
+    "ipa": "/ˈmaɪndset/",
+    "fr": "état d'esprit"
+   },
+   "momentum": {
+    "ipa": "/məˈmentəm/",
+    "fr": "élan, dynamique"
+   },
+   "Make the most of": "tire le meilleur parti de",
+   "victories": {
+    "ipa": "/ˈvɪktəriz/",
+    "fr": "victoires, petites réussites"
+   },
+   "keep going": "continue, tiens bon",
+   "without stopping": "sans s'arrêter",
+   "park": "parc",
+   "once in a while": "de temps en temps",
+   "chocolate": {
+    "ipa": "/ˈtʃɒklət/",
+    "fr": "chocolat"
+   },
+   "habits": {
+    "ipa": "/ˈhæbɪts/",
+    "fr": "habitudes"
+   },
+   "for good": "pour de bon, définitivement",
+   "from scratch": "de zéro, en partant de rien",
+   "simply": "simplement",
+   "making an effort": "faire un effort",
+   "continue": "continuer",
+   "careful": {
+    "ipa": "/ˈkeəfl/",
+    "fr": "attentif, prudent"
+   },
+   "complacent": {
+    "ipa": "/kəmˈpleɪsnt/",
+    "fr": "trop sûr de soi, qui se repose sur ses lauriers"
+   },
+   "wrote": "a écrit",
+   "list": "liste",
+   "twice": {
+    "ipa": "/twaɪs/",
+    "fr": "deux fois"
+   },
+   "weeks": "semaines",
+   "stop": "arrêter",
+   "changed": "a changé",
+   "decided": "a décidé",
+   "become": "devenir",
+   "Saturday": "samedi"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Qu'est-ce que Mark a écrit le jour de l'An ?",
+    "options": [
+     "Une lettre à son chef",
+     "Une liste d'objectifs",
+     "Un programme de voyage"
+    ],
+    "answer": 1,
+    "explanation": "On New Year's Day, he wrote a list of goals."
+   },
+   {
+    "type": "tf",
+    "q": "Mark n'a jamais pensé à abandonner.",
+    "answer": false,
+    "explanation": "Twice he nearly gave up."
+   },
+   {
+    "type": "short",
+    "q": "Quel conseil Martha donne-t-elle à Mark ?",
+    "answer": "Avoir un état d'esprit positif, profiter des petites victoires et continuer.",
+    "explanation": "A positive mindset gives you momentum. Make the most of small victories, and keep going."
+   },
+   {
+    "type": "mcq",
+    "q": "Que peut faire Mark en mars ?",
+    "options": [
+     "Courir jusqu'au parc et revenir sans s'arrêter",
+     "Courir un marathon",
+     "Arrêter complètement le chocolat"
+    ],
+    "answer": 0,
+    "explanation": "By March, Mark could run to the park and back without stopping. He still eats chocolate once in a while."
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Le past perfect : had + participe passé",
+  "explanation_html": "<p>Le <b>past perfect</b> (<i>had</i> + participe passé) exprime une action <b>déjà terminée avant</b> un autre moment ou une autre action du passé. Il se traduit souvent par le plus-que-parfait français.</p><ul><li><i>When we got to the cinema, the film <b>had</b> already <b>started</b>.</i> (d'abord le film a commencé, ensuite nous sommes arrivés)</li><li>Forme : <i>I had / I'd left</i> ; négation <i>hadn't left</i> ; question <i>Had you left?</i> (même forme pour toutes les personnes).</li><li>Les adverbes <i>already, never, just, before</i> se placent entre <i>had</i> et le participe : <i>had already left</i>.</li></ul><p>Piège : avec une action puis l'autre, on garde le <b>past simple</b> pour l'événement principal et le past perfect pour ce qui s'est passé avant. Compare : <i>When I arrived, she left</i> (elle est partie après) et <i>When I arrived, she had left</i> (elle était déjà partie).</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "When we got to the cinema, the film ______ already started.",
+    "answer": [
+     "had"
+    ],
+    "explanation": "had + already + participe passé."
+   },
+   {
+    "type": "fill",
+    "q": "I wasn't hungry because I ______ (eat) a big lunch.",
+    "answer": [
+     "had eaten",
+     "'d eaten"
+    ],
+    "explanation": "Action antérieure à « I wasn't hungry » : had eaten."
+   },
+   {
+    "type": "mcq",
+    "q": "I couldn't open the door because I ______ my keys at home.",
+    "options": [
+     "left",
+     "had left",
+     "have left"
+    ],
+    "answer": 1,
+    "explanation": "Le fait de laisser les clés est antérieur au moment où on essaie d'ouvrir : had left."
+   },
+   {
+    "type": "fill",
+    "q": "By the time I called, they ______ (already / leave).",
+    "answer": [
+     "had already left",
+     "'d already left"
+    ],
+    "explanation": "By the time + past simple → had already left."
+   },
+   {
+    "type": "fill",
+    "q": "Before this year, Sam ______ never run more than five kilometres.",
+    "answer": [
+     "had",
+     "'d"
+    ],
+    "explanation": "had never run = n'avait jamais couru."
+   },
+   {
+    "type": "mcq",
+    "q": "Quelle phrase veut dire que le film était déjà fini à mon arrivée ?",
+    "options": [
+     "When I arrived, the film finished.",
+     "When I arrived, the film had finished.",
+     "When I arrived, the film was finishing."
+    ],
+    "answer": 1,
+    "explanation": "had finished = terminé avant mon arrivée."
+   }
+  ]
+ },
+ "production": {
+  "type": "translate",
+  "intro": "Traduis ces 4 phrases en anglais, puis compare avec le modèle. Essaie de réutiliser le vocabulaire du jour.",
+  "items": [
+   {
+    "prompt": "J'ai décidé de repartir sur de bonnes bases cette année.",
+    "model": "I've decided to turn over a new leaf this year."
+   },
+   {
+    "prompt": "J'ai arrêté le sucre, mais je mange du chocolat de temps en temps.",
+    "model": "I've given up sugar, but I eat chocolate once in a while."
+   },
+   {
+    "prompt": "Quand je suis arrivé à la salle de sport, elle avait déjà fermé.",
+    "model": "When I got to the gym, it had already closed."
+   },
+   {
+    "prompt": "Il faut de la discipline pour tenir ses résolutions.",
+    "model": "It takes discipline to stick to your resolutions."
+   }
+  ]
+ }
+}
