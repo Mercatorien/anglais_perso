@@ -1,0 +1,512 @@
+{
+ "date": "2027-01-02",
+ "title": "Projet en retard : réunions, désaccord poli et son /j/",
+ "theme": "Anglais professionnel : projets en retard, désaccord poli et priorités",
+ "pronunciation_focus": "Le son /j/ (yes, you, university) et l'article a / an",
+ "review": {
+  "intro": "5 questions sur hier (past perfect, /ɑː/, vocabulaire de résolutions) et 2 rappels de la séance du 26 décembre.",
+  "questions": [
+   {
+    "type": "fill",
+    "q": "When I got to the gym, it ______ already closed.",
+    "answer": [
+     "had",
+     "'d"
+    ],
+    "explanation": "Fermeture antérieure à mon arrivée : had already closed."
+   },
+   {
+    "type": "mcq",
+    "q": "Quel mot contient la voyelle longue /ɑː/ ?",
+    "options": [
+     "cat",
+     "cart",
+     "cut"
+    ],
+    "answer": 1,
+    "explanation": "cart /kɑːt/. Cat /kæt/ est plus court et plus avant ; cut /kʌt/ est court aussi."
+   },
+   {
+    "type": "tf",
+    "q": "En anglais britannique et néo-zélandais, on prononce le r de « start ».",
+    "answer": false,
+    "explanation": "Le r final ou devant consonne n'est pas prononcé : /stɑːt/."
+   },
+   {
+    "type": "mcq",
+    "q": "« It's hard to stick to a diet » signifie…",
+    "options": [
+     "Il est difficile de suivre un régime",
+     "Il est difficile de commencer un régime",
+     "Il est difficile d'arrêter un régime"
+    ],
+    "answer": 0,
+    "explanation": "stick to = respecter, s'en tenir à."
+   },
+   {
+    "type": "fill",
+    "q": "I gave ______ sugar last month. (abandonner)",
+    "answer": [
+     "up"
+    ],
+    "explanation": "give up = abandonner, arrêter."
+   },
+   {
+    "type": "mcq",
+    "q": "(Rappel du 26 décembre) Comment prononce-t-on la fin de « passes » ?",
+    "options": [
+     "/s/",
+     "/z/",
+     "/ɪz/"
+    ],
+    "answer": 2,
+    "explanation": "Après un son sifflant (/s/, /z/, /ʃ/, /tʃ/), on ajoute une syllabe /ɪz/ : passes /ˈpɑːsɪz/."
+   },
+   {
+    "type": "fill",
+    "q": "(Rappel du 26 décembre) There isn't ______ milk left. (beaucoup de)",
+    "answer": [
+     "much",
+     "a lot of"
+    ],
+    "explanation": "Avec un nom indénombrable négatif : much (ou a lot of)."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "fall behind",
+   "ipa": "/ˌfɔːl bɪˈhaɪnd/",
+   "fr": "prendre du retard",
+   "example": "If we fall behind, we will tell the client straight away.",
+   "level": "courant"
+  },
+  {
+   "word": "push back",
+   "ipa": "/ˌpʊʃ ˈbæk/",
+   "fr": "repousser (une date) ; s'opposer",
+   "example": "We had to push back the launch until March.",
+   "level": "courant"
+  },
+  {
+   "word": "get around to",
+   "ipa": "/ˌɡet əˈraʊnd tə/",
+   "fr": "trouver le temps de (faire)",
+   "example": "I finally got around to answering your email.",
+   "level": "courant"
+  },
+  {
+   "word": "hold up",
+   "ipa": "/ˌhəʊld ˈʌp/",
+   "fr": "retarder, bloquer",
+   "example": "A problem with the supplier is holding up the whole project.",
+   "level": "courant"
+  },
+  {
+   "word": "count on",
+   "ipa": "/ˈkaʊnt ɒn/",
+   "fr": "compter sur",
+   "example": "You can count on me to finish it by Friday.",
+   "level": "courant"
+  },
+  {
+   "word": "as far as I'm concerned",
+   "ipa": "/əz ˌfɑːr əz aɪm kənˈsɜːnd/",
+   "fr": "en ce qui me concerne",
+   "example": "As far as I'm concerned, the plan is fine as it is.",
+   "level": "courant"
+  },
+  {
+   "word": "see where you're coming from",
+   "ipa": "/ˌsiː weə jɔː ˈkʌmɪŋ frəm/",
+   "fr": "comprendre ton point de vue",
+   "example": "I see where you're coming from, but I disagree.",
+   "level": "courant"
+  },
+  {
+   "word": "stay on top of",
+   "ipa": "/ˌsteɪ ɒn ˈtɒp əv/",
+   "fr": "garder la maîtrise de, suivre de près",
+   "example": "It's hard to stay on top of all my emails.",
+   "level": "courant"
+  },
+  {
+   "word": "carry out",
+   "ipa": "/ˌkæri ˈaʊt/",
+   "fr": "effectuer, mener à bien",
+   "example": "The team will carry out more tests next week.",
+   "level": "courant"
+  },
+  {
+   "word": "behind schedule",
+   "ipa": "/bɪˌhaɪnd ˈʃedjuːl/",
+   "fr": "en retard sur le planning (américain : /ˈskedʒuːl/)",
+   "example": "The building work is two weeks behind schedule.",
+   "level": "courant"
+  },
+  {
+   "word": "rule out",
+   "ipa": "/ˌruːl ˈaʊt/",
+   "fr": "exclure, écarter",
+   "example": "We can't rule out a delay at this stage.",
+   "level": "courant"
+  },
+  {
+   "word": "put off",
+   "ipa": "/ˌpʊt ˈɒf/",
+   "fr": "remettre à plus tard",
+   "example": "Don't put off the decision any longer.",
+   "level": "courant"
+  },
+  {
+   "word": "sign off on",
+   "ipa": "/ˌsaɪn ˈɒf ɒn/",
+   "fr": "valider, donner son feu vert à",
+   "example": "My manager needs to sign off on the budget first.",
+   "level": "courant"
+  },
+  {
+   "word": "bottleneck",
+   "ipa": "/ˈbɒtlnek/",
+   "fr": "goulet d'étranglement",
+   "example": "Approval by one person has become a bottleneck.",
+   "level": "avancé"
+  },
+  {
+   "word": "trade-off",
+   "ipa": "/ˈtreɪd ɒf/",
+   "fr": "compromis, contrepartie",
+   "example": "There is always a trade-off between speed and quality.",
+   "level": "avancé"
+  },
+  {
+   "word": "scope",
+   "ipa": "/skəʊp/",
+   "fr": "périmètre (d'un projet)",
+   "example": "The client keeps adding things, so the scope is growing.",
+   "level": "avancé"
+  },
+  {
+   "word": "viable",
+   "ipa": "/ˈvaɪəbl/",
+   "fr": "réalisable, viable",
+   "example": "Is this deadline really viable for the team?",
+   "level": "avancé"
+  },
+  {
+   "word": "mitigate",
+   "ipa": "/ˈmɪtɪɡeɪt/",
+   "fr": "atténuer (un risque)",
+   "example": "We can mitigate the risk by testing early.",
+   "level": "avancé"
+  },
+  {
+   "word": "concede",
+   "ipa": "/kənˈsiːd/",
+   "fr": "admettre, concéder",
+   "example": "I have to concede that your idea is better.",
+   "level": "avancé"
+  },
+  {
+   "word": "rationale",
+   "ipa": "/ˌræʃəˈnɑːl/",
+   "fr": "raisonnement, justification",
+   "example": "Can you explain the rationale behind this decision?",
+   "level": "avancé"
+  }
+ ],
+ "vocab_note": "Attention : « schedule » = planning, calendrier (pas « schéma »). Et « to concede » = admettre, pas « concéder un bien ».",
+ "pronunciation": {
+  "title": "Le son /j/ (yes, you, university) et l'article a / an",
+  "explanation_html": "<p>/j/ est une <b>semi-voyelle</b> : c'est le « i » de <i>pied</i> ou <i>yaourt</i>. Le milieu de la langue monte vers le palais, les lèvres sont détendues, puis tu glisses vers la voyelle suivante : <i>yes</i> = /j/ + /es/. Le son n'est <b>pas</b> /dʒ/ (le « dj » de <i>jeans</i>) : la mâchoire ne se ferme pas.</p><ul><li><b>/j/</b> : <i>yes, you, year, yellow</i> : glissement doux, sans friction.</li><li><b>/dʒ/</b> : <i>yet</i> ≠ <i>jet</i>, <i>yes</i> ≠ <i>Jess</i>.</li><li>Sans /j/ : <i>ear</i>, <i>oak</i>, <i>east</i>. Ne supprime pas le /j/ dans <i>year</i>, <i>yeast</i>.</li></ul><p>Le /j/ se cache aussi dans l'écriture : <i>u</i> et <i>eu</i> se lisent souvent /juː/ : <i>university, use, unit, European, huge /hjuːdʒ/, review /rɪˈvjuː/</i>. Conséquence pour <b>a / an</b> : on choisit selon le <b>son</b>, pas la lettre. <i>a university</i> (son /j/ = consonne), <i>a European</i>, mais <i>an hour</i> (h muet), <i>an MBA</i> (son /e/).</p><p>Variante : en anglais britannique, <i>new</i> se dit souvent /njuː/ ; l'américain dit /nuː/.</p>",
+  "french_pitfall": "Dire « jes » pour yes (/dʒ/), ou avaler le /j/ : « ear » pour year. Et écrire « an university » parce que u est une voyelle : le son /j/ est une consonne, donc a university.",
+  "pairs": [
+   {
+    "a": "yet",
+    "a_ipa": "/jet/",
+    "b": "jet",
+    "b_ipa": "/dʒet/"
+   },
+   {
+    "a": "yes",
+    "a_ipa": "/jes/",
+    "b": "Jess",
+    "b_ipa": "/dʒes/"
+   },
+   {
+    "a": "year",
+    "a_ipa": "/jɪə/",
+    "b": "ear",
+    "b_ipa": "/ɪə/"
+   },
+   {
+    "a": "yolk",
+    "a_ipa": "/jəʊk/",
+    "b": "oak",
+    "b_ipa": "/əʊk/"
+   },
+   {
+    "a": "union",
+    "a_ipa": "/ˈjuːnjən/",
+    "b": "onion",
+    "b_ipa": "/ˈʌnjən/"
+   },
+   {
+    "a": "yeast",
+    "a_ipa": "/jiːst/",
+    "b": "east",
+    "b_ipa": "/iːst/"
+   }
+  ],
+  "words": [
+   {
+    "word": "you",
+    "ipa": "/juː/"
+   },
+   {
+    "word": "university",
+    "ipa": "/ˌjuːnɪˈvɜːsəti/"
+   },
+   {
+    "word": "yesterday",
+    "ipa": "/ˈjestədeɪ/"
+   },
+   {
+    "word": "European",
+    "ipa": "/ˌjʊərəˈpiːən/"
+   },
+   {
+    "word": "million",
+    "ipa": "/ˈmɪljən/"
+   },
+   {
+    "word": "review",
+    "ipa": "/rɪˈvjuː/"
+   },
+   {
+    "word": "huge",
+    "ipa": "/hjuːdʒ/"
+   },
+   {
+    "word": "unit",
+    "ipa": "/ˈjuːnɪt/"
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Yes, I reviewed the figures yesterday, and you were right.",
+    "note": "/j/ dans yes, yesterday, you ; review = /rɪˈvjuː/."
+   },
+   {
+    "text": "A young engineer from a European university joined us in an hour.",
+    "note": "a young, a European, a university (son /j/) mais an hour (h muet)."
+   },
+   {
+    "text": "You should use the yellow folder for the huge Yorkshire account.",
+    "note": "use /juːz/ (verbe), huge /hjuːdʒ/ : pas de /dʒ/ au début de yellow ni de Yorkshire."
+   },
+   {
+    "text": "We have a new unit, and it's useful for you and your team.",
+    "note": "new /njuː/ en anglais britannique ; a new unit : /j/ dans unit et useful."
+   }
+  ],
+  "tongue_twister": {
+   "text": "Young Yusuf used a yellow yoyo every year in York.",
+   "tip": "Glisse doucement vers chaque voyelle : aucun « dj » et aucun /j/ avalé."
+  },
+  "protocol_html": "<p>1) Dis <i>yes</i> en gardant la mâchoire ouverte, sans « dj ». 2) Lis les 6 paires : le /j/ est doux, sans friction. 3) Enregistre-toi sur les mots et les 4 phrases avec ton téléphone. 4) Compare avec <b>Cambridge Dictionary</b> ou <b>Oxford Learner's Dictionaries</b> (UK) et avec les boutons 🔊 : ton <i>year</i> est-il bien différent de <i>ear</i> ?</p>"
+ },
+ "reading": {
+  "title": "A project behind schedule",
+  "text": "Yesterday, our project team met to discuss a problem. The new software was behind schedule, and the client was unhappy. Priya, the manager, asked everyone to be honest about what was happening.\n\n\"I see where you're coming from,\" said Yusuf, \"but I can't rule out another delay. Testing is a real bottleneck, and only one person can do it.\" Priya agreed to put off the launch by two weeks. \"Let's be realistic,\" she said. \"It's better to move the date than to deliver poor work.\"\n\nAfter a useful discussion, they made a plan. Yusuf will carry out extra tests, and a young engineer from the university will help him. Priya will keep the client informed and stay on top of every task. \"You can count on me,\" said Yusuf. By the end of the meeting, the team felt calmer, because everybody knew the next steps.",
+  "glossary": {
+   "met": "a rencontré, s'est réuni",
+   "discuss": "discuter de",
+   "problem": "problème",
+   "new": {
+    "ipa": "/njuː/",
+    "fr": "nouveau"
+   },
+   "software": {
+    "ipa": "/ˈsɒftweə/",
+    "fr": "logiciel"
+   },
+   "behind schedule": "en retard sur le planning",
+   "client": {
+    "ipa": "/ˈklaɪənt/",
+    "fr": "client"
+   },
+   "unhappy": "mécontent",
+   "manager": "responsable, chef de service",
+   "asked": "a demandé",
+   "honest": {
+    "ipa": "/ˈɒnɪst/",
+    "fr": "honnête (h muet)"
+   },
+   "happening": "en train de se passer",
+   "see where you're coming from": "comprendre ton point de vue",
+   "rule out": "exclure, écarter",
+   "delay": "retard",
+   "Testing": "les tests",
+   "bottleneck": {
+    "ipa": "/ˈbɒtlnek/",
+    "fr": "goulet d'étranglement"
+   },
+   "only": "seulement",
+   "agreed": "a accepté",
+   "put off": "remettre à plus tard",
+   "launch": "lancement",
+   "realistic": "réaliste",
+   "deliver": "livrer, fournir",
+   "poor": "médiocre",
+   "useful": {
+    "ipa": "/ˈjuːsfl/",
+    "fr": "utile"
+   },
+   "discussion": "discussion",
+   "plan": "plan",
+   "carry out": "effectuer, mener à bien",
+   "extra": "supplémentaire",
+   "tests": "tests, essais",
+   "young": {
+    "ipa": "/jʌŋ/",
+    "fr": "jeune"
+   },
+   "engineer": {
+    "ipa": "/ˌendʒɪˈnɪə/",
+    "fr": "ingénieur(e)"
+   },
+   "university": {
+    "ipa": "/ˌjuːnɪˈvɜːsəti/",
+    "fr": "université"
+   },
+   "informed": "informé",
+   "stay on top of": "garder la maîtrise de, suivre de près",
+   "task": "tâche",
+   "count on": "compter sur",
+   "calmer": "plus calme",
+   "felt": "s'est senti",
+   "everybody": "tout le monde",
+   "knew": "savaient",
+   "next steps": "prochaines étapes",
+   "made": "ont fait",
+   "move the date": "changer la date",
+   "weeks": "semaines",
+   "meeting": "réunion",
+   "project team": "équipe projet",
+   "help": "aider"
+  },
+  "questions": [
+   {
+    "type": "mcq",
+    "q": "Pourquoi le client est-il mécontent ?",
+    "options": [
+     "Le logiciel coûte trop cher",
+     "Le logiciel est en retard",
+     "Le logiciel ne fonctionne pas du tout"
+    ],
+    "answer": 1,
+    "explanation": "The new software was behind schedule, and the client was unhappy."
+   },
+   {
+    "type": "tf",
+    "q": "Yusuf pense qu'un autre retard est impossible.",
+    "answer": false,
+    "explanation": "He says: I can't rule out another delay : il ne peut pas l'exclure."
+   },
+   {
+    "type": "mcq",
+    "q": "Que décide Priya ?",
+    "options": [
+     "Annuler le projet",
+     "Repousser le lancement de deux semaines",
+     "Embaucher trois personnes"
+    ],
+    "answer": 1,
+    "explanation": "Priya agreed to put off the launch by two weeks."
+   },
+   {
+    "type": "short",
+    "q": "Que va faire Priya après la réunion ?",
+    "answer": "Elle va tenir le client informé et suivre de près chaque tâche.",
+    "explanation": "Priya will keep the client informed and stay on top of every task."
+   }
+  ]
+ },
+ "grammar": {
+  "title": "Le discours indirect : said, told, asked",
+  "explanation_html": "<p>Pour rapporter des paroles, on « recule » souvent d'un temps (<b>backshift</b>) :</p><ul><li>présent → past simple : <i>« I am tired. » → She said she <b>was</b> tired.</i></li><li>past simple / present perfect → past perfect : <i>« We finished. » → They said they <b>had finished</b>.</i></li><li><i>will → would</i>, <i>can → could</i> : <i>« I will call. » → He said he <b>would</b> call.</i></li></ul><p><b>say / tell</b> : <i>She said (that)…</i> mais <i>She told <b>me</b> (that)…</i> : tell est toujours suivi de la personne. On ne dit pas « said me ».</p><p><b>Questions rapportées</b> : ordre d'une phrase affirmative, sans do ni point d'interrogation : <i>« Where do you live? » → She asked me where I <b>lived</b>.</i> Pour oui/non : <i>if</i> ou <i>whether</i> : <i>He asked if I could help.</i></p><p>Les repères de temps changent aussi : <i>tomorrow → the next day</i>, <i>yesterday → the day before</i>. Si l'information est toujours vraie, le recul n'est pas obligatoire.</p>",
+  "exercises": [
+   {
+    "type": "fill",
+    "q": "Tom said, « I am busy. » → Tom said he ______ busy.",
+    "answer": [
+     "was"
+    ],
+    "explanation": "Présent → past simple : am → was."
+   },
+   {
+    "type": "fill",
+    "q": "« I will call you tomorrow. » → She said she ______ call me the next day.",
+    "answer": [
+     "would"
+    ],
+    "explanation": "will → would."
+   },
+   {
+    "type": "mcq",
+    "q": "Quelle phrase est correcte ?",
+    "options": [
+     "He said me that he was late.",
+     "He told me that he was late.",
+     "He told that he was late."
+    ],
+    "answer": 1,
+    "explanation": "tell doit être suivi de la personne : told me."
+   },
+   {
+    "type": "fill",
+    "q": "« Where do you live? » → She asked me where I ______.",
+    "answer": [
+     "lived"
+    ],
+    "explanation": "Question rapportée : ordre affirmatif et past simple."
+   },
+   {
+    "type": "fill",
+    "q": "« We have finished the report. » → They said they ______ finished the report.",
+    "answer": [
+     "had",
+     "'d"
+    ],
+    "explanation": "Present perfect → past perfect : had finished."
+   },
+   {
+    "type": "fill",
+    "q": "« Can you help me? » → He asked me ______ I could help him.",
+    "answer": [
+     "if",
+     "whether"
+    ],
+    "explanation": "Question oui/non rapportée : if ou whether."
+   }
+  ]
+ },
+ "production": {
+  "type": "write",
+  "intro": "Écris un court e-mail de 3 à 5 phrases à ton responsable. Un projet a pris du retard à cause d'un fournisseur. Tu expliques le problème, tu proposes une nouvelle date et tu demandes son accord.",
+  "checklist": [
+   "Dis que le projet est en retard (behind schedule / fall behind)",
+   "Explique la cause (hold up, bottleneck)",
+   "Propose une nouvelle date (push back)",
+   "Demande son accord (Could you sign off on…? / Would you mind…?)",
+   "Termine poliment (Thank you / Kind regards)"
+  ],
+  "items": [
+   {
+    "prompt": "E-mail à ton responsable : projet en retard, nouvelle date proposée.",
+    "model": "Hello Sam, I'm writing to let you know that the website project is behind schedule. A delay at the supplier is holding up the final tests. I suggest we push back the launch from 15 February to 1 March. Could you sign off on the new date? Thank you for your understanding. Kind regards, Alex."
+   }
+  ]
+ }
+}
